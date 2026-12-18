@@ -11,7 +11,7 @@ from fastapi.staticfiles import StaticFiles
 
 from .graph import run
 
-app = FastAPI(title="Credit Ledger")
+app = FastAPI(title="Kredit")
 
 
 @app.get("/api/ledger")

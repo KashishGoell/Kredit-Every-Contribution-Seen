@@ -1,4 +1,4 @@
-/* Credit Ledger demo UI.
+/* Kredit demo UI.
    Data comes from the live agents (/api/ledger) when the FastAPI server runs,
    otherwise from data/ledger.js, written by `python -m backend.run`. */
 (() => {

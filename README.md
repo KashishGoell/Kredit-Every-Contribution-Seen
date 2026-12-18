@@ -1,8 +1,8 @@
-# Credit Ledger
+# Kredit
 
 **Our appraisals reward the work that is easy to see, not the work that holds teams together.**
 
-Credit Ledger is a privacy-first, multi-agent AI that each employee owns. It reads work signals
+Kredit is a privacy-first, multi-agent AI that each employee owns. It reads work signals
 (chat threads, code reviews, incidents, documents), links each act of help to the outcome it
 enabled, and writes an evidence-backed contribution statement where every claim has a source link.
 
@@ -103,7 +103,7 @@ The UI uses an EY-inspired palette (charcoal, yellow, cool greys) with no logo o
 4. **The team.** Three people give 76% of the help that leads to a shipped change. Topics that
    only one person can answer are listed as key-person risk.
 
-Close: *"Every company has an Ananya. Today we find her in her exit interview. With Credit Ledger,
+Close: *"Every company has an Ananya. Today we find her in her exit interview. With Kredit,
 we find her in time to keep her."*
 
 ---

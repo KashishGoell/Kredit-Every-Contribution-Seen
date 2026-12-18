@@ -1,7 +1,7 @@
 """Publishes the agents' tools as an MCP server.
 
 Any MCP client (Claude Desktop, an IDE, another agent) can then call the same
-tools the Credit Ledger agents use.
+tools the Kredit agents use.
 
     pip install mcp
     python -m backend.mcp_server
