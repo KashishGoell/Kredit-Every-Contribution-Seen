@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn>=0.29
+langgraph>=0.2
+# optional: publish tools over MCP
+# mcp>=1.0

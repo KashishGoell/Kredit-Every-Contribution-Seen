@@ -1,0 +1,2921 @@
+{
+ "meta": {
+  "org": "Payments Platform (synthetic)",
+  "period": "H2 2026",
+  "start": "2026-07-01T09:00",
+  "end": "2026-12-12T18:00",
+  "manager": "arjun",
+  "note": "All people and events are synthetic, generated for the demo.",
+  "engine": "LangGraph",
+  "model": "Offline rules (no model)"
+ },
+ "subject": {
+  "id": "ananya",
+  "name": "Ananya Rao",
+  "team": "Payments",
+  "manager": "Arjun Das"
+ },
+ "review_on_file": {
+  "person": "ananya",
+  "closed_items": 4,
+  "rating": "Meets expectations",
+  "manager_note": "Things were smooth this half. Would like to see more visible impact."
+ },
+ "trace": [
+  {
+   "agent": "Spotter",
+   "kind": "start",
+   "text": "Reading H2 2026 work signals for Ananya Rao's team"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "tool",
+   "text": "276 messages in 5 help channels",
+   "call": "teams.search_messages(channel=\"*-help\", since=\"2026-07-01\")"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "skip",
+   "text": "Skipped 3 social messages (\u201cHappy Diwali, everyone!\u201d and others)"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "skip",
+   "text": "Ignored 62 thank-you replies: thanks is not help"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "found",
+   "text": "58 answers by Ananya that explain a fix (107 across the whole team)"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "tool",
+   "text": "139 pull request reviews",
+   "call": "devops.reviews_by(reviewer=\"ananya\")"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "tool",
+   "text": "1 incident resolved: INC-339",
+   "call": "incidents.resolved_by(\"ananya\")"
+  },
+  {
+   "agent": "Spotter",
+   "kind": "tool",
+   "text": "1 document written",
+   "call": "sharepoint.docs_by(\"ananya\")"
+  },
+  {
+   "agent": "Linker",
+   "kind": "start",
+   "text": "Following each moment forward to see what it enabled"
+  },
+  {
+   "agent": "Linker",
+   "kind": "tool",
+   "text": "Looking for Farah's work on deep links after 26 Aug, 17:30",
+   "call": "devops.find_activity(person=\"farah\", topic=\"deep-links\", within=\"72h\")"
+  },
+  {
+   "agent": "Linker",
+   "kind": "drop",
+   "text": "Nothing followed Ananya's reply to Farah. Dropped: no proof, no credit",
+   "ref": "T-1009"
+  },
+  {
+   "agent": "Linker",
+   "kind": "tool",
+   "text": "Looking for Rohit's work on idempotency after 14 Sep, 10:12",
+   "call": "devops.find_activity(person=\"rohit\", topic=\"idempotency\", within=\"72h\")"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "Rohit merged !2201 \u201cFix refund retry idempotency\u201d 1 h 54 min after Ananya's answer",
+   "ref": "T-1002"
+  },
+  {
+   "agent": "Linker",
+   "kind": "tool",
+   "text": "Looking for Priya's work on capture after 7 Oct, 22:41",
+   "call": "devops.find_activity(person=\"priya\", topic=\"capture\", within=\"72h\")"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "Priya merged !2227 \u201cPer-BIN capture windows\u201d 1 d 5 h after Ananya's answer",
+   "ref": "T-1081"
+  },
+  {
+   "agent": "Linker",
+   "kind": "tool",
+   "text": "Looking for Tara's work on UPI intent after 20 Oct, 14:38",
+   "call": "devops.find_activity(person=\"tara\", topic=\"upi-intent\", within=\"72h\")"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "Tara merged !2219 \u201cHandle UPI intent return on Android 14\u201d 1 d 7 h after Ananya's answer",
+   "ref": "T-1051"
+  },
+  {
+   "agent": "Linker",
+   "kind": "found",
+   "text": "49 answers linked to a merged change; 9 dropped for lack of proof"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "Review on !2204 stopped a bug before release: \u201cThis retries capture without checking the earlier status. Customers payi\u2026\u201d",
+   "ref": "!2204"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "INC-339 (Sev 1) resolved at 02:51 by Ananya, 53 min after it opened",
+   "ref": "INC-339"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "\u201cPayments service: your first week\u201d opened by 5 new joiners in their first week",
+   "ref": "DOC-77"
+  },
+  {
+   "agent": "Linker",
+   "kind": "link",
+   "text": "3 of the 15 items in Rohit's \u201cRefund retry\u201d feature moved forward after Ananya's help"
+  },
+  {
+   "agent": "Impact",
+   "kind": "metric",
+   "text": "19 people unblocked across 5 teams"
+  },
+  {
+   "agent": "Impact",
+   "kind": "metric",
+   "text": "About 74 hours of colleagues' time saved (est. 1.5 h per unblock)"
+  },
+  {
+   "agent": "Impact",
+   "kind": "metric",
+   "text": "139 reviews, 1 bug stopped before customers saw it"
+  },
+  {
+   "agent": "Impact",
+   "kind": "metric",
+   "text": "12 answers given after 9 pm. Flagged privately to Ananya only"
+  },
+  {
+   "agent": "Storyteller",
+   "kind": "start",
+   "text": "Drafting Ananya's statement"
+  },
+  {
+   "agent": "Storyteller",
+   "kind": "done",
+   "text": "7 lines, every claim linked to its source. Waiting for Ananya to review before anything is shared"
+  }
+ ],
+ "entries": [
+  {
+   "id": "T-1136",
+   "date": "2026-07-01T15:17",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on UPI intent",
+   "who": "Farah Siddiqui",
+   "team": "Mobile",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1135",
+     "ts": "2026-07-01T14:48",
+     "channel": "#mobile-help",
+     "author": "Farah Siddiqui",
+     "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1136",
+     "ts": "2026-07-01T15:17",
+     "channel": "#mobile-help",
+     "author": "Ananya Rao",
+     "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1049",
+   "date": "2026-07-01T23:07",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on capture",
+   "who": "Nikhil Rao",
+   "team": "Checkout",
+   "outcome": "!2218 merged 1 d 16 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1048",
+     "ts": "2026-07-01T22:58",
+     "channel": "#checkout-help",
+     "author": "Nikhil Rao",
+     "text": "Delayed capture expires after 5 days for some cards. Can we extend it?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1049",
+     "ts": "2026-07-01T23:07",
+     "channel": "#checkout-help",
+     "author": "Ananya Rao",
+     "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies."
+    },
+    {
+     "type": "pr",
+     "id": "!2218",
+     "ts": "2026-07-03T15:07",
+     "title": "Per-BIN capture windows",
+     "author": "Nikhil Rao",
+     "work_item": "WI-4429"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1109",
+   "date": "2026-07-02T10:29",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on ledger",
+   "who": "Sana Khan",
+   "team": "Risk",
+   "outcome": "!2236 merged 1 d 9 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1108",
+     "ts": "2026-07-02T10:16",
+     "channel": "#payments-help",
+     "author": "Sana Khan",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1109",
+     "ts": "2026-07-02T10:29",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    },
+    {
+     "type": "pr",
+     "id": "!2236",
+     "ts": "2026-07-03T19:29",
+     "title": "Read balances from ledger_entries in wallet API",
+     "author": "Sana Khan",
+     "work_item": "WI-4447"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1106",
+   "date": "2026-07-09T13:28",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on capture",
+   "who": "Farah Siddiqui",
+   "team": "Mobile",
+   "outcome": "!2235 merged 16 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1105",
+     "ts": "2026-07-09T13:13",
+     "channel": "#checkout-help",
+     "author": "Farah Siddiqui",
+     "text": "Delayed capture expires after 5 days for some cards. Can we extend it?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1106",
+     "ts": "2026-07-09T13:28",
+     "channel": "#checkout-help",
+     "author": "Ananya Rao",
+     "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies."
+    },
+    {
+     "type": "pr",
+     "id": "!2235",
+     "ts": "2026-07-10T05:28",
+     "title": "Per-BIN capture windows",
+     "author": "Farah Siddiqui",
+     "work_item": "WI-4446"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1095",
+   "date": "2026-07-10T09:35",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on ledger",
+   "who": "Meera Iyer",
+   "team": "Checkout",
+   "outcome": "!2231 merged 17 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1094",
+     "ts": "2026-07-10T09:01",
+     "channel": "#payments-help",
+     "author": "Meera Iyer",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1095",
+     "ts": "2026-07-10T09:35",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    },
+    {
+     "type": "pr",
+     "id": "!2231",
+     "ts": "2026-07-11T02:35",
+     "title": "Read balances from ledger_entries in wallet API",
+     "author": "Meera Iyer",
+     "work_item": "WI-4442"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1030",
+   "date": "2026-07-14T17:26",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on capture",
+   "who": "Farah Siddiqui",
+   "team": "Mobile",
+   "outcome": "!2211 merged 1 d 9 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1029",
+     "ts": "2026-07-14T16:57",
+     "channel": "#checkout-help",
+     "author": "Farah Siddiqui",
+     "text": "Delayed capture expires after 5 days for some cards. Can we extend it?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1030",
+     "ts": "2026-07-14T17:26",
+     "channel": "#checkout-help",
+     "author": "Ananya Rao",
+     "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies."
+    },
+    {
+     "type": "pr",
+     "id": "!2211",
+     "ts": "2026-07-16T02:26",
+     "title": "Per-BIN capture windows",
+     "author": "Farah Siddiqui",
+     "work_item": "WI-4422"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1067",
+   "date": "2026-07-15T12:18",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Lakshmi Narayan",
+   "team": "Risk",
+   "outcome": "!2224 merged 1 d 12 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1066",
+     "ts": "2026-07-15T12:12",
+     "channel": "#risk-help",
+     "author": "Lakshmi Narayan",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1067",
+     "ts": "2026-07-15T12:18",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2224",
+     "ts": "2026-07-17T00:18",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Lakshmi Narayan",
+     "work_item": "WI-4435"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "DOC-77",
+   "date": "2026-07-20T18:40",
+   "kind": "doc",
+   "status": "kept",
+   "text": "Wrote \u201cPayments service: your first week\u201d",
+   "who": "5 new joiners",
+   "team": "All",
+   "outcome": "Used in their first week",
+   "proofs": [
+    {
+     "type": "doc",
+     "id": "DOC-77",
+     "ts": "2026-07-20T18:40",
+     "title": "Payments service: your first week",
+     "author": "Ananya Rao",
+     "viewers": [
+      "Priya Nair",
+      "Tara Menon",
+      "Dev Malhotra",
+      "Kabir Sethi",
+      "Ishaan Bose"
+     ]
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1139",
+   "date": "2026-07-20T23:20",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on ledger",
+   "who": "Rohit Mehta",
+   "team": "Payments",
+   "outcome": "!2247 merged 1 d 1 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1138",
+     "ts": "2026-07-20T22:59",
+     "channel": "#payments-help",
+     "author": "Rohit Mehta",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1139",
+     "ts": "2026-07-20T23:20",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    },
+    {
+     "type": "pr",
+     "id": "!2247",
+     "ts": "2026-07-22T00:20",
+     "title": "Read balances from ledger_entries in wallet API",
+     "author": "Rohit Mehta",
+     "work_item": "WI-4458"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1116",
+   "date": "2026-07-27T23:00",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Yusuf Ali",
+   "team": "Risk",
+   "outcome": "!2239 merged 1 d later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1115",
+     "ts": "2026-07-27T22:53",
+     "channel": "#payments-help",
+     "author": "Yusuf Ali",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1116",
+     "ts": "2026-07-27T23:00",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2239",
+     "ts": "2026-07-28T23:00",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Yusuf Ali",
+     "work_item": "WI-4450"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1014",
+   "date": "2026-07-31T17:51",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on capture",
+   "who": "Sana Khan",
+   "team": "Risk",
+   "outcome": "!2206 merged 5 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1013",
+     "ts": "2026-07-31T17:26",
+     "channel": "#checkout-help",
+     "author": "Sana Khan",
+     "text": "Delayed capture expires after 5 days for some cards. Can we extend it?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1014",
+     "ts": "2026-07-31T17:51",
+     "channel": "#checkout-help",
+     "author": "Ananya Rao",
+     "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies."
+    },
+    {
+     "type": "pr",
+     "id": "!2206",
+     "ts": "2026-07-31T22:51",
+     "title": "Per-BIN capture windows",
+     "author": "Sana Khan",
+     "work_item": "WI-4417"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1100",
+   "date": "2026-08-03T09:35",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on idempotency",
+   "who": "Ritu Sharma",
+   "team": "Data",
+   "outcome": "!2233 merged 4 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1099",
+     "ts": "2026-08-03T09:04",
+     "channel": "#payments-help",
+     "author": "Ritu Sharma",
+     "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1100",
+     "ts": "2026-08-03T09:35",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload."
+    },
+    {
+     "type": "pr",
+     "id": "!2233",
+     "ts": "2026-08-03T13:35",
+     "title": "Reuse idempotency key across refund retries",
+     "author": "Ritu Sharma",
+     "work_item": "WI-4444"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1022",
+   "date": "2026-08-03T13:00",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Meera Iyer",
+   "team": "Checkout",
+   "outcome": "!2209 merged 19 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1021",
+     "ts": "2026-08-03T12:25",
+     "channel": "#payments-help",
+     "author": "Meera Iyer",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1022",
+     "ts": "2026-08-03T13:00",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2209",
+     "ts": "2026-08-04T08:00",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Meera Iyer",
+     "work_item": "WI-4420"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1062",
+   "date": "2026-08-03T17:41",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on UPI intent",
+   "who": "Omar Farooq",
+   "team": "Risk",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1061",
+     "ts": "2026-08-03T17:09",
+     "channel": "#mobile-help",
+     "author": "Omar Farooq",
+     "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1062",
+     "ts": "2026-08-03T17:41",
+     "channel": "#mobile-help",
+     "author": "Ananya Rao",
+     "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1131",
+   "date": "2026-08-04T00:03",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Yusuf Ali",
+   "team": "Risk",
+   "outcome": "!2245 merged 1 d later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1130",
+     "ts": "2026-08-03T23:52",
+     "channel": "#payments-help",
+     "author": "Yusuf Ali",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1131",
+     "ts": "2026-08-04T00:03",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2245",
+     "ts": "2026-08-05T00:03",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Yusuf Ali",
+     "work_item": "WI-4456"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1133",
+   "date": "2026-08-10T10:00",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Aditi Kapoor",
+   "team": "Checkout",
+   "outcome": "!2246 merged 2 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1132",
+     "ts": "2026-08-10T09:31",
+     "channel": "#risk-help",
+     "author": "Aditi Kapoor",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1133",
+     "ts": "2026-08-10T10:00",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2246",
+     "ts": "2026-08-10T12:00",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Aditi Kapoor",
+     "work_item": "WI-4457"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1078",
+   "date": "2026-08-11T15:57",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on idempotency",
+   "who": "Sana Khan",
+   "team": "Risk",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1077",
+     "ts": "2026-08-11T15:32",
+     "channel": "#payments-help",
+     "author": "Sana Khan",
+     "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1078",
+     "ts": "2026-08-11T15:57",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1092",
+   "date": "2026-08-21T13:57",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Aditi Kapoor",
+   "team": "Checkout",
+   "outcome": "!2230 merged 12 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1091",
+     "ts": "2026-08-21T13:40",
+     "channel": "#payments-help",
+     "author": "Aditi Kapoor",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1092",
+     "ts": "2026-08-21T13:57",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2230",
+     "ts": "2026-08-22T01:57",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Aditi Kapoor",
+     "work_item": "WI-4441"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1072",
+   "date": "2026-08-21T16:19",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on webhooks",
+   "who": "Omar Farooq",
+   "team": "Risk",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1071",
+     "ts": "2026-08-21T16:08",
+     "channel": "#payments-help",
+     "author": "Omar Farooq",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1072",
+     "ts": "2026-08-21T16:19",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1044",
+   "date": "2026-08-21T17:36",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Nikhil Rao",
+   "team": "Checkout",
+   "outcome": "!2216 merged 15 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1043",
+     "ts": "2026-08-21T17:31",
+     "channel": "#payments-help",
+     "author": "Nikhil Rao",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1044",
+     "ts": "2026-08-21T17:36",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2216",
+     "ts": "2026-08-22T08:36",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Nikhil Rao",
+     "work_item": "WI-4427"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1009",
+   "date": "2026-08-26T17:30",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on deep links",
+   "who": "Farah Siddiqui",
+   "team": "Mobile",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1008",
+     "ts": "2026-08-26T17:05",
+     "channel": "#mobile-help",
+     "author": "Farah Siddiqui",
+     "text": "Deep links open the browser instead of the app on iOS 18."
+    },
+    {
+     "type": "teams",
+     "id": "T-1009",
+     "ts": "2026-08-26T17:30",
+     "channel": "#mobile-help",
+     "author": "Ananya Rao",
+     "text": "Not my area, but it might be the association file. Worth checking with Neha."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1141",
+   "date": "2026-09-02T22:43",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Harsh Vardhan",
+   "team": "Checkout",
+   "outcome": "!2248 merged 10 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1140",
+     "ts": "2026-09-02T22:27",
+     "channel": "#payments-help",
+     "author": "Harsh Vardhan",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1141",
+     "ts": "2026-09-02T22:43",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2248",
+     "ts": "2026-09-03T08:43",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Harsh Vardhan",
+     "work_item": "WI-4459"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1087",
+   "date": "2026-09-07T10:00",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Yusuf Ali",
+   "team": "Risk",
+   "outcome": "!2228 merged 4 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1086",
+     "ts": "2026-09-07T09:40",
+     "channel": "#risk-help",
+     "author": "Yusuf Ali",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1087",
+     "ts": "2026-09-07T10:00",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2228",
+     "ts": "2026-09-07T14:00",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Yusuf Ali",
+     "work_item": "WI-4439"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1084",
+   "date": "2026-09-08T22:12",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on ledger",
+   "who": "Priya Nair",
+   "team": "Payments",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1083",
+     "ts": "2026-09-08T21:52",
+     "channel": "#payments-help",
+     "author": "Priya Nair",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1084",
+     "ts": "2026-09-08T22:12",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1103",
+   "date": "2026-09-14T09:43",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on reconciliation",
+   "who": "Rahul Pillai",
+   "team": "Mobile",
+   "outcome": "!2234 merged 16 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1102",
+     "ts": "2026-09-14T09:29",
+     "channel": "#data-help",
+     "author": "Rahul Pillai",
+     "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1103",
+     "ts": "2026-09-14T09:43",
+     "channel": "#data-help",
+     "author": "Ananya Rao",
+     "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5."
+    },
+    {
+     "type": "pr",
+     "id": "!2234",
+     "ts": "2026-09-15T01:43",
+     "title": "Match recon on settlement_date",
+     "author": "Rahul Pillai",
+     "work_item": "WI-4445"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1002",
+   "date": "2026-09-14T10:12",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on idempotency",
+   "who": "Rohit Mehta",
+   "team": "Payments",
+   "outcome": "!2201 merged 1 h 54 min later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1001",
+     "ts": "2026-09-14T10:02",
+     "channel": "#payments-help",
+     "author": "Rohit Mehta",
+     "text": "Refund retries are failing with 409 after the gateway upgrade. Any idea why?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1002",
+     "ts": "2026-09-14T10:12",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload."
+    },
+    {
+     "type": "pr",
+     "id": "!2201",
+     "ts": "2026-09-14T12:06",
+     "title": "Fix refund retry idempotency",
+     "author": "Rohit Mehta",
+     "work_item": "WI-4401"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1123",
+   "date": "2026-09-16T23:40",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Vikram Joshi",
+   "team": "Data",
+   "outcome": "!2242 merged 17 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1122",
+     "ts": "2026-09-16T23:36",
+     "channel": "#payments-help",
+     "author": "Vikram Joshi",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1123",
+     "ts": "2026-09-16T23:40",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2242",
+     "ts": "2026-09-17T16:40",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Vikram Joshi",
+     "work_item": "WI-4453"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1098",
+   "date": "2026-09-17T12:30",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on UPI intent",
+   "who": "Siddharth Rao",
+   "team": "Data",
+   "outcome": "!2232 merged 1 d 2 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1097",
+     "ts": "2026-09-17T12:14",
+     "channel": "#mobile-help",
+     "author": "Siddharth Rao",
+     "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1098",
+     "ts": "2026-09-17T12:30",
+     "channel": "#mobile-help",
+     "author": "Ananya Rao",
+     "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result."
+    },
+    {
+     "type": "pr",
+     "id": "!2232",
+     "ts": "2026-09-18T14:30",
+     "title": "Handle UPI intent return on Android 14",
+     "author": "Siddharth Rao",
+     "work_item": "WI-4443"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1038",
+   "date": "2026-09-18T21:34",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Sana Khan",
+   "team": "Risk",
+   "outcome": "!2214 merged 1 d 6 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1037",
+     "ts": "2026-09-18T21:09",
+     "channel": "#payments-help",
+     "author": "Sana Khan",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1038",
+     "ts": "2026-09-18T21:34",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2214",
+     "ts": "2026-09-20T03:34",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Sana Khan",
+     "work_item": "WI-4425"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1005",
+   "date": "2026-09-22T15:39",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on refunds",
+   "who": "Rohit Mehta",
+   "team": "Payments",
+   "outcome": "!2202 merged 13 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1004",
+     "ts": "2026-09-22T15:10",
+     "channel": "#payments-help",
+     "author": "Rohit Mehta",
+     "text": "Partial refunds are showing twice in the merchant report. Is that expected?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1005",
+     "ts": "2026-09-22T15:39",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook."
+    },
+    {
+     "type": "pr",
+     "id": "!2202",
+     "ts": "2026-09-23T04:39",
+     "title": "Fix duplicate partial refund rows in merchant report",
+     "author": "Rohit Mehta",
+     "work_item": "WI-4402"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1017",
+   "date": "2026-09-28T18:39",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Zoya Sheikh",
+   "team": "Payments",
+   "outcome": "!2207 merged 21 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1016",
+     "ts": "2026-09-28T18:31",
+     "channel": "#payments-help",
+     "author": "Zoya Sheikh",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1017",
+     "ts": "2026-09-28T18:39",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2207",
+     "ts": "2026-09-29T15:39",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Zoya Sheikh",
+     "work_item": "WI-4418"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1042",
+   "date": "2026-09-30T12:52",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on ledger",
+   "who": "Priya Nair",
+   "team": "Payments",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1041",
+     "ts": "2026-09-30T12:34",
+     "channel": "#payments-help",
+     "author": "Priya Nair",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1042",
+     "ts": "2026-09-30T12:52",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1040",
+   "date": "2026-10-01T12:07",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on idempotency",
+   "who": "Sana Khan",
+   "team": "Risk",
+   "outcome": "!2215 merged 1 d 10 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1039",
+     "ts": "2026-10-01T11:44",
+     "channel": "#payments-help",
+     "author": "Sana Khan",
+     "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1040",
+     "ts": "2026-10-01T12:07",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload."
+    },
+    {
+     "type": "pr",
+     "id": "!2215",
+     "ts": "2026-10-02T22:07",
+     "title": "Reuse idempotency key across refund retries",
+     "author": "Sana Khan",
+     "work_item": "WI-4426"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1011",
+   "date": "2026-10-01T13:34",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on reconciliation",
+   "who": "Siddharth Rao",
+   "team": "Data",
+   "outcome": "!2205 merged 1 d 14 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1010",
+     "ts": "2026-10-01T13:15",
+     "channel": "#data-help",
+     "author": "Siddharth Rao",
+     "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1011",
+     "ts": "2026-10-01T13:34",
+     "channel": "#data-help",
+     "author": "Ananya Rao",
+     "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5."
+    },
+    {
+     "type": "pr",
+     "id": "!2205",
+     "ts": "2026-10-03T03:34",
+     "title": "Match recon on settlement_date",
+     "author": "Siddharth Rao",
+     "work_item": "WI-4416"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1075",
+   "date": "2026-10-02T11:49",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Siddharth Rao",
+   "team": "Data",
+   "outcome": "!2226 merged 20 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1074",
+     "ts": "2026-10-02T11:16",
+     "channel": "#payments-help",
+     "author": "Siddharth Rao",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1075",
+     "ts": "2026-10-02T11:49",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2226",
+     "ts": "2026-10-03T07:49",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Siddharth Rao",
+     "work_item": "WI-4437"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1036",
+   "date": "2026-10-05T12:06",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Lakshmi Narayan",
+   "team": "Risk",
+   "outcome": "!2213 merged 5 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1035",
+     "ts": "2026-10-05T11:40",
+     "channel": "#payments-help",
+     "author": "Lakshmi Narayan",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1036",
+     "ts": "2026-10-05T12:06",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2213",
+     "ts": "2026-10-05T17:06",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Lakshmi Narayan",
+     "work_item": "WI-4424"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1007",
+   "date": "2026-10-06T11:52",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Rohit Mehta",
+   "team": "Payments",
+   "outcome": "!2203 merged 5 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1006",
+     "ts": "2026-10-06T11:25",
+     "channel": "#payments-help",
+     "author": "Rohit Mehta",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1007",
+     "ts": "2026-10-06T11:52",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2203",
+     "ts": "2026-10-06T16:52",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Rohit Mehta",
+     "work_item": "WI-4403"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1081",
+   "date": "2026-10-07T22:41",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on capture",
+   "who": "Priya Nair",
+   "team": "Payments",
+   "outcome": "!2227 merged 1 d 5 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1080",
+     "ts": "2026-10-07T22:33",
+     "channel": "#checkout-help",
+     "author": "Priya Nair",
+     "text": "Delayed capture expires after 5 days for some cards. Can we extend it?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1081",
+     "ts": "2026-10-07T22:41",
+     "channel": "#checkout-help",
+     "author": "Ananya Rao",
+     "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies."
+    },
+    {
+     "type": "pr",
+     "id": "!2227",
+     "ts": "2026-10-09T03:41",
+     "title": "Per-BIN capture windows",
+     "author": "Priya Nair",
+     "work_item": "WI-4438"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1148",
+   "date": "2026-10-12T12:48",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on ledger",
+   "who": "Dev Malhotra",
+   "team": "Checkout",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1147",
+     "ts": "2026-10-12T12:19",
+     "channel": "#payments-help",
+     "author": "Dev Malhotra",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1148",
+     "ts": "2026-10-12T12:48",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1090",
+   "date": "2026-10-15T13:45",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Harsh Vardhan",
+   "team": "Checkout",
+   "outcome": "!2229 merged 1 d 12 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1089",
+     "ts": "2026-10-15T13:39",
+     "channel": "#payments-help",
+     "author": "Harsh Vardhan",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1090",
+     "ts": "2026-10-15T13:45",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2229",
+     "ts": "2026-10-17T01:45",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Harsh Vardhan",
+     "work_item": "WI-4440"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1060",
+   "date": "2026-10-16T11:36",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Omar Farooq",
+   "team": "Risk",
+   "outcome": "!2222 merged 1 d 11 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1059",
+     "ts": "2026-10-16T11:03",
+     "channel": "#payments-help",
+     "author": "Omar Farooq",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1060",
+     "ts": "2026-10-16T11:36",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2222",
+     "ts": "2026-10-17T22:36",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Omar Farooq",
+     "work_item": "WI-4433"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1051",
+   "date": "2026-10-20T14:38",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on UPI intent",
+   "who": "Tara Menon",
+   "team": "Payments",
+   "outcome": "!2219 merged 1 d 7 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1050",
+     "ts": "2026-10-20T14:05",
+     "channel": "#mobile-help",
+     "author": "Tara Menon",
+     "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1051",
+     "ts": "2026-10-20T14:38",
+     "channel": "#mobile-help",
+     "author": "Ananya Rao",
+     "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result."
+    },
+    {
+     "type": "pr",
+     "id": "!2219",
+     "ts": "2026-10-21T21:38",
+     "title": "Handle UPI intent return on Android 14",
+     "author": "Tara Menon",
+     "work_item": "WI-4430"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "!2204",
+   "date": "2026-10-21T18:30",
+   "kind": "review",
+   "status": "kept",
+   "text": "Stopped a double-charge bug in review",
+   "who": "Karthik Subramanian",
+   "team": "Checkout",
+   "outcome": "Fixed before release",
+   "proofs": [
+    {
+     "type": "review",
+     "id": "!2204",
+     "ts": "2026-10-21T18:30",
+     "title": "Parallel capture for split payments",
+     "author": "Karthik Subramanian",
+     "text": "This retries capture without checking the earlier status. Customers paying with a split tender would be charged twice."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1033",
+   "date": "2026-10-21T21:14",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on UPI intent",
+   "who": "Pooja Hegde",
+   "team": "Data",
+   "outcome": "!2212 merged 14 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1032",
+     "ts": "2026-10-21T21:07",
+     "channel": "#mobile-help",
+     "author": "Pooja Hegde",
+     "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1033",
+     "ts": "2026-10-21T21:14",
+     "channel": "#mobile-help",
+     "author": "Ananya Rao",
+     "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result."
+    },
+    {
+     "type": "pr",
+     "id": "!2212",
+     "ts": "2026-10-22T11:14",
+     "title": "Handle UPI intent return on Android 14",
+     "author": "Pooja Hegde",
+     "work_item": "WI-4423"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1069",
+   "date": "2026-10-22T15:00",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Omar Farooq",
+   "team": "Risk",
+   "outcome": "!2225 merged 5 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1068",
+     "ts": "2026-10-22T14:39",
+     "channel": "#risk-help",
+     "author": "Omar Farooq",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1069",
+     "ts": "2026-10-22T15:00",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2225",
+     "ts": "2026-10-22T20:00",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Omar Farooq",
+     "work_item": "WI-4436"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1046",
+   "date": "2026-10-23T23:31",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Harsh Vardhan",
+   "team": "Checkout",
+   "outcome": "!2217 merged 23 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1045",
+     "ts": "2026-10-23T23:22",
+     "channel": "#risk-help",
+     "author": "Harsh Vardhan",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1046",
+     "ts": "2026-10-23T23:31",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2217",
+     "ts": "2026-10-24T22:31",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Harsh Vardhan",
+     "work_item": "WI-4428"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1128",
+   "date": "2026-10-26T11:13",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Lakshmi Narayan",
+   "team": "Risk",
+   "outcome": "!2244 merged 1 d 7 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1127",
+     "ts": "2026-10-26T10:52",
+     "channel": "#payments-help",
+     "author": "Lakshmi Narayan",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1128",
+     "ts": "2026-10-26T11:13",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2244",
+     "ts": "2026-10-27T18:13",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Lakshmi Narayan",
+     "work_item": "WI-4455"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1054",
+   "date": "2026-10-28T12:05",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on idempotency",
+   "who": "Meera Iyer",
+   "team": "Checkout",
+   "outcome": "!2220 merged 1 d 14 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1053",
+     "ts": "2026-10-28T11:39",
+     "channel": "#payments-help",
+     "author": "Meera Iyer",
+     "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1054",
+     "ts": "2026-10-28T12:05",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload."
+    },
+    {
+     "type": "pr",
+     "id": "!2220",
+     "ts": "2026-10-30T02:05",
+     "title": "Reuse idempotency key across refund retries",
+     "author": "Meera Iyer",
+     "work_item": "WI-4431"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1064",
+   "date": "2026-10-30T18:53",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on refunds",
+   "who": "Vikram Joshi",
+   "team": "Data",
+   "outcome": "!2223 merged 10 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1063",
+     "ts": "2026-10-30T18:46",
+     "channel": "#payments-help",
+     "author": "Vikram Joshi",
+     "text": "Partial refunds are showing twice in the merchant report. Is that expected?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1064",
+     "ts": "2026-10-30T18:53",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook."
+    },
+    {
+     "type": "pr",
+     "id": "!2223",
+     "ts": "2026-10-31T04:53",
+     "title": "Fix duplicate partial refund rows in merchant report",
+     "author": "Vikram Joshi",
+     "work_item": "WI-4434"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1145",
+   "date": "2026-11-02T10:12",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Anjali Verma",
+   "team": "Mobile",
+   "outcome": "!2250 merged 19 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1144",
+     "ts": "2026-11-02T09:58",
+     "channel": "#risk-help",
+     "author": "Anjali Verma",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1145",
+     "ts": "2026-11-02T10:12",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2250",
+     "ts": "2026-11-03T05:12",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Anjali Verma",
+     "work_item": "WI-4461"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1027",
+   "date": "2026-11-02T23:33",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Rahul Pillai",
+   "team": "Mobile",
+   "outcome": "!2210 merged 15 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1026",
+     "ts": "2026-11-02T23:11",
+     "channel": "#payments-help",
+     "author": "Rahul Pillai",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1027",
+     "ts": "2026-11-02T23:33",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2210",
+     "ts": "2026-11-03T14:33",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Rahul Pillai",
+     "work_item": "WI-4421"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1121",
+   "date": "2026-11-04T22:26",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on webhooks",
+   "who": "Aditi Kapoor",
+   "team": "Checkout",
+   "outcome": "!2241 merged 1 d 6 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1120",
+     "ts": "2026-11-04T22:04",
+     "channel": "#payments-help",
+     "author": "Aditi Kapoor",
+     "text": "Webhook signature check fails only in the Singapore region. Ideas?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1121",
+     "ts": "2026-11-04T22:26",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common."
+    },
+    {
+     "type": "pr",
+     "id": "!2241",
+     "ts": "2026-11-06T04:26",
+     "title": "Verify webhook signatures on raw body",
+     "author": "Aditi Kapoor",
+     "work_item": "WI-4452"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1118",
+   "date": "2026-11-06T17:39",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on reconciliation",
+   "who": "Pooja Hegde",
+   "team": "Data",
+   "outcome": "!2240 merged 1 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1117",
+     "ts": "2026-11-06T17:05",
+     "channel": "#data-help",
+     "author": "Pooja Hegde",
+     "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1118",
+     "ts": "2026-11-06T17:39",
+     "channel": "#data-help",
+     "author": "Ananya Rao",
+     "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5."
+    },
+    {
+     "type": "pr",
+     "id": "!2240",
+     "ts": "2026-11-06T18:39",
+     "title": "Match recon on settlement_date",
+     "author": "Pooja Hegde",
+     "work_item": "WI-4451"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "INC-339",
+   "date": "2026-11-08T01:58",
+   "kind": "incident",
+   "status": "kept",
+   "text": "Resolved INC-339: Checkout p95 latency at 9s during the Diwali sale",
+   "who": "Every customer at checkout",
+   "team": "All",
+   "outcome": "Sev 1, fixed at 02:51",
+   "late": true,
+   "proofs": [
+    {
+     "type": "incident",
+     "id": "INC-339",
+     "ts": "2026-11-08T02:51",
+     "title": "Checkout p95 latency at 9s during the Diwali sale",
+     "text": "Added a composite index on ledger_entries(merchant_id, created_at); p95 back to 380 ms.",
+     "author": "Ananya Rao",
+     "acknowledged_by": "Karthik Subramanian"
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1114",
+   "date": "2026-11-09T23:32",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on idempotency",
+   "who": "Sana Khan",
+   "team": "Risk",
+   "outcome": "!2238 merged 10 h later",
+   "late": true,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1113",
+     "ts": "2026-11-09T23:27",
+     "channel": "#payments-help",
+     "author": "Sana Khan",
+     "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1114",
+     "ts": "2026-11-09T23:32",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload."
+    },
+    {
+     "type": "pr",
+     "id": "!2238",
+     "ts": "2026-11-10T09:32",
+     "title": "Reuse idempotency key across refund retries",
+     "author": "Sana Khan",
+     "work_item": "WI-4449"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1126",
+   "date": "2026-11-10T14:02",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on settlement",
+   "who": "Siddharth Rao",
+   "team": "Data",
+   "outcome": "!2243 merged 19 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1125",
+     "ts": "2026-11-10T13:29",
+     "channel": "#payments-help",
+     "author": "Siddharth Rao",
+     "text": "Why do T+1 settlements skip this year's public holidays in staging?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1126",
+     "ts": "2026-11-10T14:02",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one."
+    },
+    {
+     "type": "pr",
+     "id": "!2243",
+     "ts": "2026-11-11T09:02",
+     "title": "Load 2026 holiday calendar for settlement cutoffs",
+     "author": "Siddharth Rao",
+     "work_item": "WI-4454"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1057",
+   "date": "2026-11-12T11:44",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on refunds",
+   "who": "Rohit Mehta",
+   "team": "Payments",
+   "outcome": "!2221 merged 7 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1056",
+     "ts": "2026-11-12T11:27",
+     "channel": "#payments-help",
+     "author": "Rohit Mehta",
+     "text": "Partial refunds are showing twice in the merchant report. Is that expected?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1057",
+     "ts": "2026-11-12T11:44",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook."
+    },
+    {
+     "type": "pr",
+     "id": "!2221",
+     "ts": "2026-11-12T18:44",
+     "title": "Fix duplicate partial refund rows in merchant report",
+     "author": "Rohit Mehta",
+     "work_item": "WI-4432"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1112",
+   "date": "2026-11-13T12:06",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on ledger",
+   "who": "Rohit Mehta",
+   "team": "Payments",
+   "outcome": "!2237 merged 1 d 14 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1111",
+     "ts": "2026-11-13T11:42",
+     "channel": "#payments-help",
+     "author": "Rohit Mehta",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1112",
+     "ts": "2026-11-13T12:06",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    },
+    {
+     "type": "pr",
+     "id": "!2237",
+     "ts": "2026-11-15T02:06",
+     "title": "Read balances from ledger_entries in wallet API",
+     "author": "Rohit Mehta",
+     "work_item": "WI-4448"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1143",
+   "date": "2026-11-18T12:53",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on refunds",
+   "who": "Anjali Verma",
+   "team": "Mobile",
+   "outcome": "!2249 merged 1 d 12 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1142",
+     "ts": "2026-11-18T12:46",
+     "channel": "#payments-help",
+     "author": "Anjali Verma",
+     "text": "Partial refunds are showing twice in the merchant report. Is that expected?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1143",
+     "ts": "2026-11-18T12:53",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook."
+    },
+    {
+     "type": "pr",
+     "id": "!2249",
+     "ts": "2026-11-20T00:53",
+     "title": "Fix duplicate partial refund rows in merchant report",
+     "author": "Anjali Verma",
+     "work_item": "WI-4460"
+    }
+   ],
+   "value": 1
+  },
+  {
+   "id": "T-1025",
+   "date": "2026-11-18T14:11",
+   "kind": "answer",
+   "status": "dropped",
+   "text": "Replied to a question on ledger",
+   "who": "Lakshmi Narayan",
+   "team": "Risk",
+   "outcome": "No outcome found within 72 h",
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1024",
+     "ts": "2026-11-18T13:45",
+     "channel": "#payments-help",
+     "author": "Lakshmi Narayan",
+     "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1025",
+     "ts": "2026-11-18T14:11",
+     "channel": "#payments-help",
+     "author": "Ananya Rao",
+     "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries."
+    }
+   ],
+   "value": 0
+  },
+  {
+   "id": "T-1019",
+   "date": "2026-11-25T16:44",
+   "kind": "answer",
+   "status": "kept",
+   "text": "Answered a question on chargebacks",
+   "who": "Harsh Vardhan",
+   "team": "Checkout",
+   "outcome": "!2208 merged 20 h later",
+   "late": false,
+   "proofs": [
+    {
+     "type": "teams",
+     "id": "T-1018",
+     "ts": "2026-11-25T16:18",
+     "channel": "#risk-help",
+     "author": "Harsh Vardhan",
+     "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?"
+    },
+    {
+     "type": "teams",
+     "id": "T-1019",
+     "ts": "2026-11-25T16:44",
+     "channel": "#risk-help",
+     "author": "Ananya Rao",
+     "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml."
+    },
+    {
+     "type": "pr",
+     "id": "!2208",
+     "ts": "2026-11-26T12:44",
+     "title": "Auto-contest low-value chargebacks",
+     "author": "Harsh Vardhan",
+     "work_item": "WI-4419"
+    }
+   ],
+   "value": 1
+  }
+ ],
+ "totals": {
+  "people_unblocked": 19,
+  "teams_helped": 5,
+  "answers_linked": 49,
+  "answers_dropped": 9,
+  "hours_saved_est": 74,
+  "reviews": 139,
+  "bugs_stopped": 1,
+  "incidents_resolved": 1,
+  "joiners_onboarded": 5,
+  "late_night_answers": 12,
+  "closed_items_on_file": 4
+ },
+ "feature": {
+  "name": "Refund retry",
+  "owner": "rohit",
+  "items": 15,
+  "moved_after_help": 3
+ },
+ "statement": [
+  {
+   "id": "unblocked",
+   "text": "Unblocked 19 colleagues across 5 teams, saving them about 74 hours.",
+   "proofs": [
+    "T-1049",
+    "T-1109",
+    "T-1106"
+   ]
+  },
+  {
+   "id": "bug",
+   "text": "Stopped a double-charge bug in review before it reached customers.",
+   "proofs": [
+    "!2204"
+   ]
+  },
+  {
+   "id": "incident",
+   "text": "Resolved INC-339, the Sev 1 checkout slowdown during the Diwali sale, at 02:51 am.",
+   "proofs": [
+    "INC-339"
+   ]
+  },
+  {
+   "id": "doc",
+   "text": "Wrote \u201cPayments service: your first week\u201d, used by all 5 new joiners in their first week.",
+   "proofs": [
+    "DOC-77"
+   ]
+  },
+  {
+   "id": "feature",
+   "text": "Moved 3 of the 15 items in Rohit's \u201cRefund retry\u201d feature forward with her answers.",
+   "proofs": [
+    "T-1139",
+    "!2247"
+   ]
+  },
+  {
+   "id": "reviews",
+   "text": "Reviewed 139 pull requests from 5 teams.",
+   "proofs": [
+    "!2201",
+    "!2204"
+   ]
+  },
+  {
+   "id": "late",
+   "text": "Answered 12 questions after 9 pm. Private to Ananya: worth rebalancing.",
+   "proofs": [],
+   "private": true
+  }
+ ],
+ "team": {
+  "nodes": [
+   {
+    "id": "ananya",
+    "name": "Ananya Rao",
+    "team": "Payments",
+    "given": 49
+   },
+   {
+    "id": "rohit",
+    "name": "Rohit Mehta",
+    "team": "Payments",
+    "given": 2
+   },
+   {
+    "id": "zoya",
+    "name": "Zoya Sheikh",
+    "team": "Payments",
+    "given": 2
+   },
+   {
+    "id": "priya",
+    "name": "Priya Nair",
+    "team": "Payments",
+    "given": 0
+   },
+   {
+    "id": "tara",
+    "name": "Tara Menon",
+    "team": "Payments",
+    "given": 0
+   },
+   {
+    "id": "arjun",
+    "name": "Arjun Das",
+    "team": "Payments",
+    "given": 0
+   },
+   {
+    "id": "karthik",
+    "name": "Karthik Subramanian",
+    "team": "Checkout",
+    "given": 11
+   },
+   {
+    "id": "meera",
+    "name": "Meera Iyer",
+    "team": "Checkout",
+    "given": 7
+   },
+   {
+    "id": "nikhil",
+    "name": "Nikhil Rao",
+    "team": "Checkout",
+    "given": 0
+   },
+   {
+    "id": "aditi",
+    "name": "Aditi Kapoor",
+    "team": "Checkout",
+    "given": 0
+   },
+   {
+    "id": "harsh",
+    "name": "Harsh Vardhan",
+    "team": "Checkout",
+    "given": 0
+   },
+   {
+    "id": "dev",
+    "name": "Dev Malhotra",
+    "team": "Checkout",
+    "given": 0
+   },
+   {
+    "id": "neha",
+    "name": "Neha Kulkarni",
+    "team": "Mobile",
+    "given": 3
+   },
+   {
+    "id": "farah",
+    "name": "Farah Siddiqui",
+    "team": "Mobile",
+    "given": 0
+   },
+   {
+    "id": "rahul",
+    "name": "Rahul Pillai",
+    "team": "Mobile",
+    "given": 0
+   },
+   {
+    "id": "anjali",
+    "name": "Anjali Verma",
+    "team": "Mobile",
+    "given": 0
+   },
+   {
+    "id": "kabir",
+    "name": "Kabir Sethi",
+    "team": "Mobile",
+    "given": 0
+   },
+   {
+    "id": "sana",
+    "name": "Sana Khan",
+    "team": "Risk",
+    "given": 7
+   },
+   {
+    "id": "omar",
+    "name": "Omar Farooq",
+    "team": "Risk",
+    "given": 1
+   },
+   {
+    "id": "lakshmi",
+    "name": "Lakshmi Narayan",
+    "team": "Risk",
+    "given": 0
+   },
+   {
+    "id": "yusuf",
+    "name": "Yusuf Ali",
+    "team": "Risk",
+    "given": 0
+   },
+   {
+    "id": "vikram",
+    "name": "Vikram Joshi",
+    "team": "Data",
+    "given": 5
+   },
+   {
+    "id": "pooja",
+    "name": "Pooja Hegde",
+    "team": "Data",
+    "given": 1
+   },
+   {
+    "id": "siddharth",
+    "name": "Siddharth Rao",
+    "team": "Data",
+    "given": 0
+   },
+   {
+    "id": "ritu",
+    "name": "Ritu Sharma",
+    "team": "Data",
+    "given": 0
+   },
+   {
+    "id": "ishaan",
+    "name": "Ishaan Bose",
+    "team": "Data",
+    "given": 0
+   }
+  ],
+  "edges": [
+   {
+    "from": "ananya",
+    "to": "nikhil",
+    "n": 2
+   },
+   {
+    "from": "ananya",
+    "to": "sana",
+    "n": 5
+   },
+   {
+    "from": "vikram",
+    "to": "farah",
+    "n": 1
+   },
+   {
+    "from": "karthik",
+    "to": "anjali",
+    "n": 2
+   },
+   {
+    "from": "ananya",
+    "to": "farah",
+    "n": 2
+   },
+   {
+    "from": "ananya",
+    "to": "meera",
+    "n": 3
+   },
+   {
+    "from": "sana",
+    "to": "lakshmi",
+    "n": 1
+   },
+   {
+    "from": "zoya",
+    "to": "sana",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "lakshmi",
+    "n": 3
+   },
+   {
+    "from": "ananya",
+    "to": "rohit",
+    "n": 6
+   },
+   {
+    "from": "karthik",
+    "to": "harsh",
+    "n": 2
+   },
+   {
+    "from": "ananya",
+    "to": "yusuf",
+    "n": 3
+   },
+   {
+    "from": "omar",
+    "to": "harsh",
+    "n": 1
+   },
+   {
+    "from": "sana",
+    "to": "farah",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "ritu",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "aditi",
+    "n": 3
+   },
+   {
+    "from": "vikram",
+    "to": "lakshmi",
+    "n": 1
+   },
+   {
+    "from": "vikram",
+    "to": "rahul",
+    "n": 1
+   },
+   {
+    "from": "karthik",
+    "to": "aditi",
+    "n": 1
+   },
+   {
+    "from": "karthik",
+    "to": "siddharth",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "harsh",
+    "n": 4
+   },
+   {
+    "from": "meera",
+    "to": "tara",
+    "n": 1
+   },
+   {
+    "from": "meera",
+    "to": "farah",
+    "n": 2
+   },
+   {
+    "from": "karthik",
+    "to": "rohit",
+    "n": 1
+   },
+   {
+    "from": "sana",
+    "to": "kabir",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "rahul",
+    "n": 2
+   },
+   {
+    "from": "sana",
+    "to": "aditi",
+    "n": 1
+   },
+   {
+    "from": "vikram",
+    "to": "priya",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "vikram",
+    "n": 2
+   },
+   {
+    "from": "karthik",
+    "to": "yusuf",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "siddharth",
+    "n": 4
+   },
+   {
+    "from": "meera",
+    "to": "rahul",
+    "n": 1
+   },
+   {
+    "from": "meera",
+    "to": "sana",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "zoya",
+    "n": 1
+   },
+   {
+    "from": "zoya",
+    "to": "nikhil",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "priya",
+    "n": 1
+   },
+   {
+    "from": "meera",
+    "to": "lakshmi",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "omar",
+    "n": 2
+   },
+   {
+    "from": "ananya",
+    "to": "tara",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "pooja",
+    "n": 2
+   },
+   {
+    "from": "neha",
+    "to": "dev",
+    "n": 1
+   },
+   {
+    "from": "karthik",
+    "to": "omar",
+    "n": 1
+   },
+   {
+    "from": "rohit",
+    "to": "harsh",
+    "n": 1
+   },
+   {
+    "from": "ananya",
+    "to": "anjali",
+    "n": 2
+   },
+   {
+    "from": "sana",
+    "to": "pooja",
+    "n": 2
+   },
+   {
+    "from": "karthik",
+    "to": "dev",
+    "n": 1
+   },
+   {
+    "from": "neha",
+    "to": "meera",
+    "n": 1
+   },
+   {
+    "from": "vikram",
+    "to": "ritu",
+    "n": 1
+   },
+   {
+    "from": "karthik",
+    "to": "tara",
+    "n": 1
+   },
+   {
+    "from": "sana",
+    "to": "zoya",
+    "n": 1
+   },
+   {
+    "from": "meera",
+    "to": "nikhil",
+    "n": 1
+   },
+   {
+    "from": "pooja",
+    "to": "yusuf",
+    "n": 1
+   },
+   {
+    "from": "rohit",
+    "to": "sana",
+    "n": 1
+   },
+   {
+    "from": "neha",
+    "to": "anjali",
+    "n": 1
+   }
+  ],
+  "total": 88,
+  "top3_share": 76,
+  "top3": [
+   "ananya",
+   "karthik",
+   "sana"
+  ],
+  "risks": [
+   {
+    "topic": "settlement",
+    "person": "ananya",
+    "share": 82,
+    "answers": 11
+   },
+   {
+    "topic": "webhooks",
+    "person": "ananya",
+    "share": 82,
+    "answers": 11
+   },
+   {
+    "topic": "idempotency",
+    "person": "ananya",
+    "share": 100,
+    "answers": 5
+   },
+   {
+    "topic": "ledger",
+    "person": "ananya",
+    "share": 100,
+    "answers": 4
+   },
+   {
+    "topic": "refunds",
+    "person": "ananya",
+    "share": 100,
+    "answers": 4
+   }
+  ]
+ }
+}

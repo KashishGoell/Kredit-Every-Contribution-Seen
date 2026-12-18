@@ -1,0 +1,8130 @@
+{
+ "meta": {
+  "org": "Payments Platform (synthetic)",
+  "period": "H2 2026",
+  "start": "2026-07-01T09:00",
+  "end": "2026-12-12T18:00",
+  "manager": "arjun",
+  "note": "All people and events are synthetic, generated for the demo."
+ },
+ "people": [
+  {
+   "id": "ananya",
+   "name": "Ananya Rao",
+   "team": "Payments",
+   "joined": null
+  },
+  {
+   "id": "rohit",
+   "name": "Rohit Mehta",
+   "team": "Payments",
+   "joined": null
+  },
+  {
+   "id": "zoya",
+   "name": "Zoya Sheikh",
+   "team": "Payments",
+   "joined": null
+  },
+  {
+   "id": "priya",
+   "name": "Priya Nair",
+   "team": "Payments",
+   "joined": "2026-08-03"
+  },
+  {
+   "id": "tara",
+   "name": "Tara Menon",
+   "team": "Payments",
+   "joined": "2026-10-05"
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Das",
+   "team": "Payments",
+   "joined": null
+  },
+  {
+   "id": "karthik",
+   "name": "Karthik Subramanian",
+   "team": "Checkout",
+   "joined": null
+  },
+  {
+   "id": "meera",
+   "name": "Meera Iyer",
+   "team": "Checkout",
+   "joined": null
+  },
+  {
+   "id": "nikhil",
+   "name": "Nikhil Rao",
+   "team": "Checkout",
+   "joined": null
+  },
+  {
+   "id": "aditi",
+   "name": "Aditi Kapoor",
+   "team": "Checkout",
+   "joined": null
+  },
+  {
+   "id": "harsh",
+   "name": "Harsh Vardhan",
+   "team": "Checkout",
+   "joined": null
+  },
+  {
+   "id": "dev",
+   "name": "Dev Malhotra",
+   "team": "Checkout",
+   "joined": "2026-09-07"
+  },
+  {
+   "id": "neha",
+   "name": "Neha Kulkarni",
+   "team": "Mobile",
+   "joined": null
+  },
+  {
+   "id": "farah",
+   "name": "Farah Siddiqui",
+   "team": "Mobile",
+   "joined": null
+  },
+  {
+   "id": "rahul",
+   "name": "Rahul Pillai",
+   "team": "Mobile",
+   "joined": null
+  },
+  {
+   "id": "anjali",
+   "name": "Anjali Verma",
+   "team": "Mobile",
+   "joined": null
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir Sethi",
+   "team": "Mobile",
+   "joined": "2026-11-02"
+  },
+  {
+   "id": "sana",
+   "name": "Sana Khan",
+   "team": "Risk",
+   "joined": null
+  },
+  {
+   "id": "omar",
+   "name": "Omar Farooq",
+   "team": "Risk",
+   "joined": null
+  },
+  {
+   "id": "lakshmi",
+   "name": "Lakshmi Narayan",
+   "team": "Risk",
+   "joined": null
+  },
+  {
+   "id": "yusuf",
+   "name": "Yusuf Ali",
+   "team": "Risk",
+   "joined": null
+  },
+  {
+   "id": "vikram",
+   "name": "Vikram Joshi",
+   "team": "Data",
+   "joined": null
+  },
+  {
+   "id": "pooja",
+   "name": "Pooja Hegde",
+   "team": "Data",
+   "joined": null
+  },
+  {
+   "id": "siddharth",
+   "name": "Siddharth Rao",
+   "team": "Data",
+   "joined": null
+  },
+  {
+   "id": "ritu",
+   "name": "Ritu Sharma",
+   "team": "Data",
+   "joined": null
+  },
+  {
+   "id": "ishaan",
+   "name": "Ishaan Bose",
+   "team": "Data",
+   "joined": "2026-08-17"
+  }
+ ],
+ "messages": [
+  {
+   "id": "T-1135",
+   "ts": "2026-07-01T14:48",
+   "channel": "#mobile-help",
+   "author": "farah",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1136",
+   "ts": "2026-07-01T15:17",
+   "channel": "#mobile-help",
+   "author": "ananya",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1135",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1137",
+   "ts": "2026-07-01T15:24",
+   "channel": "#mobile-help",
+   "author": "farah",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1135",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1048",
+   "ts": "2026-07-01T22:58",
+   "channel": "#checkout-help",
+   "author": "nikhil",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1049",
+   "ts": "2026-07-01T23:07",
+   "channel": "#checkout-help",
+   "author": "ananya",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1048",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1108",
+   "ts": "2026-07-02T10:16",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1109",
+   "ts": "2026-07-02T10:29",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1108",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1110",
+   "ts": "2026-07-02T10:31",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "That was it, thank you",
+   "reply_to": "T-1108",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1238",
+   "ts": "2026-07-02T15:57",
+   "channel": "#data-help",
+   "author": "farah",
+   "text": "Which dashboard shows authorisation rate by bank?",
+   "reply_to": null,
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1239",
+   "ts": "2026-07-02T16:28",
+   "channel": "#data-help",
+   "author": "vikram",
+   "text": "It's 'Auth by issuer' in the Payments workspace. Filter by acquirer to split it.",
+   "reply_to": "T-1238",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1240",
+   "ts": "2026-07-02T16:31",
+   "channel": "#data-help",
+   "author": "farah",
+   "text": "That was it, thank you",
+   "reply_to": "T-1238",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1161",
+   "ts": "2026-07-06T11:02",
+   "channel": "#checkout-help",
+   "author": "anjali",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1162",
+   "ts": "2026-07-06T11:36",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1161",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1264",
+   "ts": "2026-07-07T10:39",
+   "channel": "#payments-help",
+   "author": "siddharth",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1265",
+   "ts": "2026-07-07T10:55",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1264",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1266",
+   "ts": "2026-07-07T11:11",
+   "channel": "#payments-help",
+   "author": "siddharth",
+   "text": "That was it, thank you",
+   "reply_to": "T-1264",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1105",
+   "ts": "2026-07-09T13:13",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1106",
+   "ts": "2026-07-09T13:28",
+   "channel": "#checkout-help",
+   "author": "ananya",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1105",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1107",
+   "ts": "2026-07-09T13:41",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "thanks!",
+   "reply_to": "T-1105",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1094",
+   "ts": "2026-07-10T09:01",
+   "channel": "#payments-help",
+   "author": "meera",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1095",
+   "ts": "2026-07-10T09:35",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1094",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1096",
+   "ts": "2026-07-10T09:50",
+   "channel": "#payments-help",
+   "author": "meera",
+   "text": "thanks!",
+   "reply_to": "T-1094",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1220",
+   "ts": "2026-07-10T10:00",
+   "channel": "#risk-help",
+   "author": "lakshmi",
+   "text": "Can a fraud rule be tested in shadow mode first?",
+   "reply_to": null,
+   "topic": "fraud-rules"
+  },
+  {
+   "id": "T-1221",
+   "ts": "2026-07-10T10:18",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Yes. Set mode: shadow in the rule file and it logs decisions without blocking.",
+   "reply_to": "T-1220",
+   "topic": "fraud-rules"
+  },
+  {
+   "id": "T-1270",
+   "ts": "2026-07-10T12:11",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1271",
+   "ts": "2026-07-10T12:25",
+   "channel": "#payments-help",
+   "author": "zoya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1270",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1279",
+   "ts": "2026-07-13T13:52",
+   "channel": "#payments-general",
+   "author": "omar",
+   "text": "Happy Diwali, everyone!",
+   "reply_to": null,
+   "topic": null
+  },
+  {
+   "id": "T-1029",
+   "ts": "2026-07-14T16:57",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1030",
+   "ts": "2026-07-14T17:26",
+   "channel": "#checkout-help",
+   "author": "ananya",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1029",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1031",
+   "ts": "2026-07-14T17:30",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "That was it, thank you",
+   "reply_to": "T-1029",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1066",
+   "ts": "2026-07-15T12:12",
+   "channel": "#risk-help",
+   "author": "lakshmi",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1067",
+   "ts": "2026-07-15T12:18",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1066",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1138",
+   "ts": "2026-07-20T22:59",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1139",
+   "ts": "2026-07-20T23:20",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1138",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1278",
+   "ts": "2026-07-21T16:14",
+   "channel": "#payments-general",
+   "author": "meera",
+   "text": "Reminder: town hall moved to Thursday",
+   "reply_to": null,
+   "topic": null
+  },
+  {
+   "id": "T-1153",
+   "ts": "2026-07-24T14:15",
+   "channel": "#checkout-help",
+   "author": "harsh",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1154",
+   "ts": "2026-07-24T14:35",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1153",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1115",
+   "ts": "2026-07-27T22:53",
+   "channel": "#payments-help",
+   "author": "yusuf",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1116",
+   "ts": "2026-07-27T23:00",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1115",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1188",
+   "ts": "2026-07-29T10:59",
+   "channel": "#checkout-help",
+   "author": "anjali",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1189",
+   "ts": "2026-07-29T11:24",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1188",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1190",
+   "ts": "2026-07-29T11:41",
+   "channel": "#checkout-help",
+   "author": "anjali",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1188",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1272",
+   "ts": "2026-07-30T17:03",
+   "channel": "#risk-help",
+   "author": "harsh",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1273",
+   "ts": "2026-07-30T17:35",
+   "channel": "#risk-help",
+   "author": "omar",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1272",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1222",
+   "ts": "2026-07-31T09:12",
+   "channel": "#risk-help",
+   "author": "farah",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1223",
+   "ts": "2026-07-31T09:20",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1222",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1224",
+   "ts": "2026-07-31T09:26",
+   "channel": "#risk-help",
+   "author": "farah",
+   "text": "That was it, thank you",
+   "reply_to": "T-1222",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1013",
+   "ts": "2026-07-31T17:26",
+   "channel": "#checkout-help",
+   "author": "sana",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1014",
+   "ts": "2026-07-31T17:51",
+   "channel": "#checkout-help",
+   "author": "ananya",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1013",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1015",
+   "ts": "2026-07-31T18:07",
+   "channel": "#checkout-help",
+   "author": "sana",
+   "text": "That was it, thank you",
+   "reply_to": "T-1013",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1099",
+   "ts": "2026-08-03T09:04",
+   "channel": "#payments-help",
+   "author": "ritu",
+   "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?",
+   "reply_to": null,
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1100",
+   "ts": "2026-08-03T09:35",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload.",
+   "reply_to": "T-1099",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1101",
+   "ts": "2026-08-03T09:38",
+   "channel": "#payments-help",
+   "author": "ritu",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1099",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1021",
+   "ts": "2026-08-03T12:25",
+   "channel": "#payments-help",
+   "author": "meera",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1022",
+   "ts": "2026-08-03T13:00",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1021",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1023",
+   "ts": "2026-08-03T13:15",
+   "channel": "#payments-help",
+   "author": "meera",
+   "text": "That was it, thank you",
+   "reply_to": "T-1021",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1061",
+   "ts": "2026-08-03T17:09",
+   "channel": "#mobile-help",
+   "author": "omar",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1062",
+   "ts": "2026-08-03T17:41",
+   "channel": "#mobile-help",
+   "author": "ananya",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1061",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1130",
+   "ts": "2026-08-03T23:52",
+   "channel": "#payments-help",
+   "author": "yusuf",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1131",
+   "ts": "2026-08-04T00:03",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1130",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1277",
+   "ts": "2026-08-07T14:21",
+   "channel": "#payments-general",
+   "author": "ananya",
+   "text": "Anyone up for chai at 4?",
+   "reply_to": null,
+   "topic": null
+  },
+  {
+   "id": "T-1132",
+   "ts": "2026-08-10T09:31",
+   "channel": "#risk-help",
+   "author": "aditi",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1133",
+   "ts": "2026-08-10T10:00",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1132",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1134",
+   "ts": "2026-08-10T10:05",
+   "channel": "#risk-help",
+   "author": "aditi",
+   "text": "That was it, thank you",
+   "reply_to": "T-1132",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1241",
+   "ts": "2026-08-11T11:00",
+   "channel": "#data-help",
+   "author": "yusuf",
+   "text": "Which dashboard shows authorisation rate by bank?",
+   "reply_to": null,
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1242",
+   "ts": "2026-08-11T11:13",
+   "channel": "#data-help",
+   "author": "vikram",
+   "text": "It's 'Auth by issuer' in the Payments workspace. Filter by acquirer to split it.",
+   "reply_to": "T-1241",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1077",
+   "ts": "2026-08-11T15:32",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?",
+   "reply_to": null,
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1234",
+   "ts": "2026-08-11T15:44",
+   "channel": "#data-help",
+   "author": "lakshmi",
+   "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?",
+   "reply_to": null,
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1078",
+   "ts": "2026-08-11T15:57",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload.",
+   "reply_to": "T-1077",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1079",
+   "ts": "2026-08-11T16:09",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "That was it, thank you",
+   "reply_to": "T-1077",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1235",
+   "ts": "2026-08-11T16:14",
+   "channel": "#data-help",
+   "author": "vikram",
+   "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5.",
+   "reply_to": "T-1234",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1243",
+   "ts": "2026-08-13T11:22",
+   "channel": "#data-help",
+   "author": "rahul",
+   "text": "Which dashboard shows authorisation rate by bank?",
+   "reply_to": null,
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1244",
+   "ts": "2026-08-13T11:36",
+   "channel": "#data-help",
+   "author": "vikram",
+   "text": "It's 'Auth by issuer' in the Payments workspace. Filter by acquirer to split it.",
+   "reply_to": "T-1243",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1091",
+   "ts": "2026-08-21T13:40",
+   "channel": "#payments-help",
+   "author": "aditi",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1092",
+   "ts": "2026-08-21T13:57",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1091",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1093",
+   "ts": "2026-08-21T14:14",
+   "channel": "#payments-help",
+   "author": "aditi",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1091",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1071",
+   "ts": "2026-08-21T16:08",
+   "channel": "#payments-help",
+   "author": "omar",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1072",
+   "ts": "2026-08-21T16:19",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1071",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1073",
+   "ts": "2026-08-21T16:30",
+   "channel": "#payments-help",
+   "author": "omar",
+   "text": "thanks!",
+   "reply_to": "T-1071",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1043",
+   "ts": "2026-08-21T17:31",
+   "channel": "#payments-help",
+   "author": "nikhil",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1044",
+   "ts": "2026-08-21T17:36",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1043",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1185",
+   "ts": "2026-08-24T09:38",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1186",
+   "ts": "2026-08-24T10:08",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1185",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1187",
+   "ts": "2026-08-24T10:10",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "thanks!",
+   "reply_to": "T-1185",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1150",
+   "ts": "2026-08-26T16:58",
+   "channel": "#checkout-help",
+   "author": "aditi",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1008",
+   "ts": "2026-08-26T17:05",
+   "channel": "#mobile-help",
+   "author": "farah",
+   "text": "Deep links open the browser instead of the app on iOS 18.",
+   "reply_to": null,
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1009",
+   "ts": "2026-08-26T17:30",
+   "channel": "#mobile-help",
+   "author": "ananya",
+   "text": "Not my area, but it might be the association file. Worth checking with Neha.",
+   "reply_to": "T-1008",
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1151",
+   "ts": "2026-08-26T17:30",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1150",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1152",
+   "ts": "2026-08-26T17:48",
+   "channel": "#checkout-help",
+   "author": "aditi",
+   "text": "thanks!",
+   "reply_to": "T-1150",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1176",
+   "ts": "2026-08-28T16:02",
+   "channel": "#checkout-help",
+   "author": "siddharth",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1177",
+   "ts": "2026-08-28T16:32",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1176",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1178",
+   "ts": "2026-08-28T16:45",
+   "channel": "#checkout-help",
+   "author": "siddharth",
+   "text": "thanks!",
+   "reply_to": "T-1176",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1140",
+   "ts": "2026-09-02T22:27",
+   "channel": "#payments-help",
+   "author": "harsh",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1141",
+   "ts": "2026-09-02T22:43",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1140",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1204",
+   "ts": "2026-09-03T15:52",
+   "channel": "#checkout-help",
+   "author": "tara",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1205",
+   "ts": "2026-09-03T16:04",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1204",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1086",
+   "ts": "2026-09-07T09:40",
+   "channel": "#risk-help",
+   "author": "yusuf",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1087",
+   "ts": "2026-09-07T10:00",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1086",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1088",
+   "ts": "2026-09-07T10:08",
+   "channel": "#risk-help",
+   "author": "yusuf",
+   "text": "thanks!",
+   "reply_to": "T-1086",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1083",
+   "ts": "2026-09-08T21:52",
+   "channel": "#payments-help",
+   "author": "priya",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1084",
+   "ts": "2026-09-08T22:12",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1083",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1085",
+   "ts": "2026-09-08T22:30",
+   "channel": "#payments-help",
+   "author": "priya",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1083",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1202",
+   "ts": "2026-09-09T13:00",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1203",
+   "ts": "2026-09-09T13:05",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1202",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1172",
+   "ts": "2026-09-10T14:41",
+   "channel": "#checkout-help",
+   "author": "rohit",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1173",
+   "ts": "2026-09-10T15:15",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1172",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1217",
+   "ts": "2026-09-11T18:12",
+   "channel": "#risk-help",
+   "author": "kabir",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1218",
+   "ts": "2026-09-11T18:20",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1217",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1219",
+   "ts": "2026-09-11T18:28",
+   "channel": "#risk-help",
+   "author": "kabir",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1217",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1102",
+   "ts": "2026-09-14T09:29",
+   "channel": "#data-help",
+   "author": "rahul",
+   "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?",
+   "reply_to": null,
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1103",
+   "ts": "2026-09-14T09:43",
+   "channel": "#data-help",
+   "author": "ananya",
+   "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5.",
+   "reply_to": "T-1102",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1104",
+   "ts": "2026-09-14T09:44",
+   "channel": "#data-help",
+   "author": "rahul",
+   "text": "That was it, thank you",
+   "reply_to": "T-1102",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1001",
+   "ts": "2026-09-14T10:02",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Refund retries are failing with 409 after the gateway upgrade. Any idea why?",
+   "reply_to": null,
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1002",
+   "ts": "2026-09-14T10:12",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload.",
+   "reply_to": "T-1001",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1003",
+   "ts": "2026-09-14T10:15",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "That was it, thank you",
+   "reply_to": "T-1001",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1214",
+   "ts": "2026-09-14T13:17",
+   "channel": "#risk-help",
+   "author": "aditi",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1215",
+   "ts": "2026-09-14T13:44",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1214",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1216",
+   "ts": "2026-09-14T13:53",
+   "channel": "#risk-help",
+   "author": "aditi",
+   "text": "thanks!",
+   "reply_to": "T-1214",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1168",
+   "ts": "2026-09-16T11:40",
+   "channel": "#checkout-help",
+   "author": "harsh",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1245",
+   "ts": "2026-09-16T11:53",
+   "channel": "#data-help",
+   "author": "priya",
+   "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?",
+   "reply_to": null,
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1169",
+   "ts": "2026-09-16T12:11",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1168",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1246",
+   "ts": "2026-09-16T12:27",
+   "channel": "#data-help",
+   "author": "vikram",
+   "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5.",
+   "reply_to": "T-1245",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1247",
+   "ts": "2026-09-16T12:47",
+   "channel": "#data-help",
+   "author": "priya",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1245",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1122",
+   "ts": "2026-09-16T23:36",
+   "channel": "#payments-help",
+   "author": "vikram",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1123",
+   "ts": "2026-09-16T23:40",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1122",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1124",
+   "ts": "2026-09-16T23:56",
+   "channel": "#payments-help",
+   "author": "vikram",
+   "text": "That was it, thank you",
+   "reply_to": "T-1122",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1174",
+   "ts": "2026-09-17T09:01",
+   "channel": "#checkout-help",
+   "author": "yusuf",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1175",
+   "ts": "2026-09-17T09:36",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1174",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1097",
+   "ts": "2026-09-17T12:14",
+   "channel": "#mobile-help",
+   "author": "siddharth",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1098",
+   "ts": "2026-09-17T12:30",
+   "channel": "#mobile-help",
+   "author": "ananya",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1097",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1037",
+   "ts": "2026-09-18T21:09",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1038",
+   "ts": "2026-09-18T21:34",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1037",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1253",
+   "ts": "2026-09-21T10:24",
+   "channel": "#mobile-help",
+   "author": "yusuf",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1254",
+   "ts": "2026-09-21T10:47",
+   "channel": "#mobile-help",
+   "author": "neha",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1253",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1197",
+   "ts": "2026-09-21T14:47",
+   "channel": "#checkout-help",
+   "author": "rahul",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1198",
+   "ts": "2026-09-21T14:52",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1197",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1004",
+   "ts": "2026-09-22T15:10",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Partial refunds are showing twice in the merchant report. Is that expected?",
+   "reply_to": null,
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1005",
+   "ts": "2026-09-22T15:39",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook.",
+   "reply_to": "T-1004",
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1191",
+   "ts": "2026-09-23T16:10",
+   "channel": "#checkout-help",
+   "author": "sana",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1192",
+   "ts": "2026-09-23T16:14",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1191",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1193",
+   "ts": "2026-09-23T16:17",
+   "channel": "#checkout-help",
+   "author": "sana",
+   "text": "That was it, thank you",
+   "reply_to": "T-1191",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1016",
+   "ts": "2026-09-28T18:31",
+   "channel": "#payments-help",
+   "author": "zoya",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1017",
+   "ts": "2026-09-28T18:39",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1016",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1267",
+   "ts": "2026-09-28T18:48",
+   "channel": "#payments-help",
+   "author": "nikhil",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1268",
+   "ts": "2026-09-28T19:02",
+   "channel": "#payments-help",
+   "author": "zoya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1267",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1269",
+   "ts": "2026-09-28T19:22",
+   "channel": "#payments-help",
+   "author": "nikhil",
+   "text": "That was it, thank you",
+   "reply_to": "T-1267",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1041",
+   "ts": "2026-09-30T12:34",
+   "channel": "#payments-help",
+   "author": "priya",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1042",
+   "ts": "2026-09-30T12:52",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1041",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1039",
+   "ts": "2026-10-01T11:44",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?",
+   "reply_to": null,
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1040",
+   "ts": "2026-10-01T12:07",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload.",
+   "reply_to": "T-1039",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1010",
+   "ts": "2026-10-01T13:15",
+   "channel": "#data-help",
+   "author": "siddharth",
+   "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?",
+   "reply_to": null,
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1011",
+   "ts": "2026-10-01T13:34",
+   "channel": "#data-help",
+   "author": "ananya",
+   "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5.",
+   "reply_to": "T-1010",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1012",
+   "ts": "2026-10-01T13:44",
+   "channel": "#data-help",
+   "author": "siddharth",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1010",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1074",
+   "ts": "2026-10-02T11:16",
+   "channel": "#payments-help",
+   "author": "siddharth",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1075",
+   "ts": "2026-10-02T11:49",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1074",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1076",
+   "ts": "2026-10-02T11:53",
+   "channel": "#payments-help",
+   "author": "siddharth",
+   "text": "That was it, thank you",
+   "reply_to": "T-1074",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1199",
+   "ts": "2026-10-05T09:29",
+   "channel": "#checkout-help",
+   "author": "harsh",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1200",
+   "ts": "2026-10-05T09:36",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1199",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1201",
+   "ts": "2026-10-05T09:39",
+   "channel": "#checkout-help",
+   "author": "harsh",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1199",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1035",
+   "ts": "2026-10-05T11:40",
+   "channel": "#payments-help",
+   "author": "lakshmi",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1036",
+   "ts": "2026-10-05T12:06",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1035",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1006",
+   "ts": "2026-10-06T11:25",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1007",
+   "ts": "2026-10-06T11:52",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1006",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1194",
+   "ts": "2026-10-06T14:49",
+   "channel": "#checkout-help",
+   "author": "kabir",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1195",
+   "ts": "2026-10-06T15:20",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1194",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1196",
+   "ts": "2026-10-06T15:36",
+   "channel": "#checkout-help",
+   "author": "kabir",
+   "text": "thanks!",
+   "reply_to": "T-1194",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1080",
+   "ts": "2026-10-07T22:33",
+   "channel": "#checkout-help",
+   "author": "priya",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1081",
+   "ts": "2026-10-07T22:41",
+   "channel": "#checkout-help",
+   "author": "ananya",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1080",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1082",
+   "ts": "2026-10-07T22:49",
+   "channel": "#checkout-help",
+   "author": "priya",
+   "text": "thanks!",
+   "reply_to": "T-1080",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1147",
+   "ts": "2026-10-12T12:19",
+   "channel": "#payments-help",
+   "author": "dev",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1148",
+   "ts": "2026-10-12T12:48",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1147",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1149",
+   "ts": "2026-10-12T12:54",
+   "channel": "#payments-help",
+   "author": "dev",
+   "text": "thanks!",
+   "reply_to": "T-1147",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1209",
+   "ts": "2026-10-13T10:41",
+   "channel": "#checkout-help",
+   "author": "lakshmi",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1210",
+   "ts": "2026-10-13T11:15",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1209",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1155",
+   "ts": "2026-10-14T15:26",
+   "channel": "#checkout-help",
+   "author": "aditi",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1156",
+   "ts": "2026-10-14T15:54",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1155",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1157",
+   "ts": "2026-10-14T15:56",
+   "channel": "#checkout-help",
+   "author": "aditi",
+   "text": "That was it, thank you",
+   "reply_to": "T-1155",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1089",
+   "ts": "2026-10-15T13:39",
+   "channel": "#payments-help",
+   "author": "harsh",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1090",
+   "ts": "2026-10-15T13:45",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1089",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1059",
+   "ts": "2026-10-16T11:03",
+   "channel": "#payments-help",
+   "author": "omar",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1060",
+   "ts": "2026-10-16T11:36",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1059",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1050",
+   "ts": "2026-10-20T14:05",
+   "channel": "#mobile-help",
+   "author": "tara",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1051",
+   "ts": "2026-10-20T14:38",
+   "channel": "#mobile-help",
+   "author": "ananya",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1050",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1052",
+   "ts": "2026-10-20T14:41",
+   "channel": "#mobile-help",
+   "author": "tara",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1050",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1032",
+   "ts": "2026-10-21T21:07",
+   "channel": "#mobile-help",
+   "author": "pooja",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1033",
+   "ts": "2026-10-21T21:14",
+   "channel": "#mobile-help",
+   "author": "ananya",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1032",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1034",
+   "ts": "2026-10-21T21:33",
+   "channel": "#mobile-help",
+   "author": "pooja",
+   "text": "thanks!",
+   "reply_to": "T-1032",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1068",
+   "ts": "2026-10-22T14:39",
+   "channel": "#risk-help",
+   "author": "omar",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1069",
+   "ts": "2026-10-22T15:00",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1068",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1070",
+   "ts": "2026-10-22T15:18",
+   "channel": "#risk-help",
+   "author": "omar",
+   "text": "That was it, thank you",
+   "reply_to": "T-1068",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1255",
+   "ts": "2026-10-23T17:28",
+   "channel": "#mobile-help",
+   "author": "dev",
+   "text": "Deep links open the browser instead of the app on iOS 18.",
+   "reply_to": null,
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1256",
+   "ts": "2026-10-23T17:33",
+   "channel": "#mobile-help",
+   "author": "neha",
+   "text": "The apple-app-site-association file is cached with the old paths. Bump it and wait for the CDN to refresh.",
+   "reply_to": "T-1255",
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1257",
+   "ts": "2026-10-23T17:49",
+   "channel": "#mobile-help",
+   "author": "dev",
+   "text": "That was it, thank you",
+   "reply_to": "T-1255",
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1045",
+   "ts": "2026-10-23T23:22",
+   "channel": "#risk-help",
+   "author": "harsh",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1046",
+   "ts": "2026-10-23T23:31",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1045",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1047",
+   "ts": "2026-10-23T23:39",
+   "channel": "#risk-help",
+   "author": "harsh",
+   "text": "That was it, thank you",
+   "reply_to": "T-1045",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1166",
+   "ts": "2026-10-26T10:35",
+   "channel": "#checkout-help",
+   "author": "tara",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1167",
+   "ts": "2026-10-26T10:39",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1166",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1127",
+   "ts": "2026-10-26T10:52",
+   "channel": "#payments-help",
+   "author": "lakshmi",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1128",
+   "ts": "2026-10-26T11:13",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1127",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1129",
+   "ts": "2026-10-26T11:20",
+   "channel": "#payments-help",
+   "author": "lakshmi",
+   "text": "thanks!",
+   "reply_to": "T-1127",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1053",
+   "ts": "2026-10-28T11:39",
+   "channel": "#payments-help",
+   "author": "meera",
+   "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?",
+   "reply_to": null,
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1054",
+   "ts": "2026-10-28T12:05",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload.",
+   "reply_to": "T-1053",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1055",
+   "ts": "2026-10-28T12:23",
+   "channel": "#payments-help",
+   "author": "meera",
+   "text": "thanks!",
+   "reply_to": "T-1053",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1163",
+   "ts": "2026-10-28T16:15",
+   "channel": "#checkout-help",
+   "author": "omar",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1164",
+   "ts": "2026-10-28T16:33",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1163",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1165",
+   "ts": "2026-10-28T16:50",
+   "channel": "#checkout-help",
+   "author": "omar",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1163",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1258",
+   "ts": "2026-10-30T15:06",
+   "channel": "#payments-help",
+   "author": "harsh",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1259",
+   "ts": "2026-10-30T15:18",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1258",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1260",
+   "ts": "2026-10-30T15:30",
+   "channel": "#payments-help",
+   "author": "harsh",
+   "text": "thanks!",
+   "reply_to": "T-1258",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1063",
+   "ts": "2026-10-30T18:46",
+   "channel": "#payments-help",
+   "author": "vikram",
+   "text": "Partial refunds are showing twice in the merchant report. Is that expected?",
+   "reply_to": null,
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1064",
+   "ts": "2026-10-30T18:53",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook.",
+   "reply_to": "T-1063",
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1065",
+   "ts": "2026-10-30T19:10",
+   "channel": "#payments-help",
+   "author": "vikram",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1063",
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1144",
+   "ts": "2026-11-02T09:58",
+   "channel": "#risk-help",
+   "author": "anjali",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1145",
+   "ts": "2026-11-02T10:12",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1144",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1146",
+   "ts": "2026-11-02T10:23",
+   "channel": "#risk-help",
+   "author": "anjali",
+   "text": "That was it, thank you",
+   "reply_to": "T-1144",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1026",
+   "ts": "2026-11-02T23:11",
+   "channel": "#payments-help",
+   "author": "rahul",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1027",
+   "ts": "2026-11-02T23:33",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1026",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1028",
+   "ts": "2026-11-02T23:47",
+   "channel": "#payments-help",
+   "author": "rahul",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1026",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1179",
+   "ts": "2026-11-04T12:19",
+   "channel": "#checkout-help",
+   "author": "rohit",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1180",
+   "ts": "2026-11-04T12:37",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1179",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1181",
+   "ts": "2026-11-04T12:46",
+   "channel": "#checkout-help",
+   "author": "rohit",
+   "text": "That was it, thank you",
+   "reply_to": "T-1179",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1231",
+   "ts": "2026-11-04T17:30",
+   "channel": "#risk-help",
+   "author": "pooja",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1232",
+   "ts": "2026-11-04T18:00",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1231",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1233",
+   "ts": "2026-11-04T18:13",
+   "channel": "#risk-help",
+   "author": "pooja",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1231",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1120",
+   "ts": "2026-11-04T22:04",
+   "channel": "#payments-help",
+   "author": "aditi",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1121",
+   "ts": "2026-11-04T22:26",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1120",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1117",
+   "ts": "2026-11-06T17:05",
+   "channel": "#data-help",
+   "author": "pooja",
+   "text": "Recon job flags 300 mismatches every Monday. Is that a real problem?",
+   "reply_to": null,
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1118",
+   "ts": "2026-11-06T17:39",
+   "channel": "#data-help",
+   "author": "ananya",
+   "text": "Most of those are weekend settlements landing Monday. Match on settlement_date, not txn_date, and the count drops to about 5.",
+   "reply_to": "T-1117",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1158",
+   "ts": "2026-11-06T17:40",
+   "channel": "#checkout-help",
+   "author": "dev",
+   "text": "Delayed capture expires after 5 days for some cards. Can we extend it?",
+   "reply_to": null,
+   "topic": "capture"
+  },
+  {
+   "id": "T-1119",
+   "ts": "2026-11-06T17:42",
+   "channel": "#data-help",
+   "author": "pooja",
+   "text": "That was it, thank you",
+   "reply_to": "T-1117",
+   "topic": "reconciliation"
+  },
+  {
+   "id": "T-1159",
+   "ts": "2026-11-06T17:49",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Network rules allow 7 days for most cards. Set capture_window per BIN range, not globally. The config lives in capture_policies.",
+   "reply_to": "T-1158",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1160",
+   "ts": "2026-11-06T17:57",
+   "channel": "#checkout-help",
+   "author": "dev",
+   "text": "That was it, thank you",
+   "reply_to": "T-1158",
+   "topic": "capture"
+  },
+  {
+   "id": "T-1113",
+   "ts": "2026-11-09T23:27",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "We get 409s on retry after the gateway upgrade. Anyone seen this?",
+   "reply_to": null,
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1114",
+   "ts": "2026-11-09T23:32",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The gateway now hashes the request body into the key. Generate the key once per refund attempt and reuse it on retry; don't rebuild it from the payload.",
+   "reply_to": "T-1113",
+   "topic": "idempotency"
+  },
+  {
+   "id": "T-1250",
+   "ts": "2026-11-10T11:24",
+   "channel": "#mobile-help",
+   "author": "meera",
+   "text": "Deep links open the browser instead of the app on iOS 18.",
+   "reply_to": null,
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1251",
+   "ts": "2026-11-10T11:35",
+   "channel": "#mobile-help",
+   "author": "neha",
+   "text": "The apple-app-site-association file is cached with the old paths. Bump it and wait for the CDN to refresh.",
+   "reply_to": "T-1250",
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1252",
+   "ts": "2026-11-10T11:42",
+   "channel": "#mobile-help",
+   "author": "meera",
+   "text": "thanks!",
+   "reply_to": "T-1250",
+   "topic": "deep-links"
+  },
+  {
+   "id": "T-1125",
+   "ts": "2026-11-10T13:29",
+   "channel": "#payments-help",
+   "author": "siddharth",
+   "text": "Why do T+1 settlements skip this year's public holidays in staging?",
+   "reply_to": null,
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1126",
+   "ts": "2026-11-10T14:02",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "The cutoff is in settlement_calendar, not in code. Staging still has the 2025 holiday list, so I've raised a PR to load the 2026 one.",
+   "reply_to": "T-1125",
+   "topic": "settlement"
+  },
+  {
+   "id": "T-1056",
+   "ts": "2026-11-12T11:27",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Partial refunds are showing twice in the merchant report. Is that expected?",
+   "reply_to": null,
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1057",
+   "ts": "2026-11-12T11:44",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook.",
+   "reply_to": "T-1056",
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1058",
+   "ts": "2026-11-12T11:51",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "That was it, thank you",
+   "reply_to": "T-1056",
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1111",
+   "ts": "2026-11-13T11:42",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1112",
+   "ts": "2026-11-13T12:06",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1111",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1142",
+   "ts": "2026-11-18T12:46",
+   "channel": "#payments-help",
+   "author": "anjali",
+   "text": "Partial refunds are showing twice in the merchant report. Is that expected?",
+   "reply_to": null,
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1143",
+   "ts": "2026-11-18T12:53",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "They're two ledger rows for one refund: the reversal and the fee adjustment. Filter on entry_type='refund' and group by refund_id. I've added the query to the runbook.",
+   "reply_to": "T-1142",
+   "topic": "refunds"
+  },
+  {
+   "id": "T-1024",
+   "ts": "2026-11-18T13:45",
+   "channel": "#payments-help",
+   "author": "lakshmi",
+   "text": "Ledger entries and the wallet balance disagree by a few paise. Where do I look?",
+   "reply_to": null,
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1025",
+   "ts": "2026-11-18T14:11",
+   "channel": "#payments-help",
+   "author": "ananya",
+   "text": "Rounding happens in the FX step. The source of truth is ledger_entries; wallet_balance is a cache that's rebuilt nightly. Compare against ledger_entries.",
+   "reply_to": "T-1024",
+   "topic": "ledger"
+  },
+  {
+   "id": "T-1236",
+   "ts": "2026-11-23T14:26",
+   "channel": "#data-help",
+   "author": "ritu",
+   "text": "Which dashboard shows authorisation rate by bank?",
+   "reply_to": null,
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1237",
+   "ts": "2026-11-23T14:31",
+   "channel": "#data-help",
+   "author": "vikram",
+   "text": "It's 'Auth by issuer' in the Payments workspace. Filter by acquirer to split it.",
+   "reply_to": "T-1236",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1018",
+   "ts": "2026-11-25T16:18",
+   "channel": "#risk-help",
+   "author": "harsh",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1019",
+   "ts": "2026-11-25T16:44",
+   "channel": "#risk-help",
+   "author": "ananya",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1018",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1020",
+   "ts": "2026-11-25T16:59",
+   "channel": "#risk-help",
+   "author": "harsh",
+   "text": "That was it, thank you",
+   "reply_to": "T-1018",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1170",
+   "ts": "2026-11-27T12:24",
+   "channel": "#checkout-help",
+   "author": "tara",
+   "text": "p95 on /checkout jumped after Tuesday's deploy. Where would you start?",
+   "reply_to": null,
+   "topic": "latency"
+  },
+  {
+   "id": "T-1171",
+   "ts": "2026-11-27T12:42",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Check the new N+1 query on order_items. The deploy dropped a prefetch. A trace from Tuesday shows it.",
+   "reply_to": "T-1170",
+   "topic": "latency"
+  },
+  {
+   "id": "T-1228",
+   "ts": "2026-12-01T12:52",
+   "channel": "#risk-help",
+   "author": "zoya",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1229",
+   "ts": "2026-12-01T13:16",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1228",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1230",
+   "ts": "2026-12-01T13:28",
+   "channel": "#risk-help",
+   "author": "zoya",
+   "text": "thanks!",
+   "reply_to": "T-1228",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1206",
+   "ts": "2026-12-03T12:20",
+   "channel": "#checkout-help",
+   "author": "nikhil",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1207",
+   "ts": "2026-12-03T12:53",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1206",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1208",
+   "ts": "2026-12-03T13:13",
+   "channel": "#checkout-help",
+   "author": "nikhil",
+   "text": "thanks!",
+   "reply_to": "T-1206",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1182",
+   "ts": "2026-12-04T11:57",
+   "channel": "#checkout-help",
+   "author": "tara",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1183",
+   "ts": "2026-12-04T12:32",
+   "channel": "#checkout-help",
+   "author": "karthik",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1182",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1184",
+   "ts": "2026-12-04T12:34",
+   "channel": "#checkout-help",
+   "author": "tara",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1182",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1211",
+   "ts": "2026-12-07T10:13",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "Cart totals round differently on web and app. Which one is right?",
+   "reply_to": null,
+   "topic": "cart"
+  },
+  {
+   "id": "T-1212",
+   "ts": "2026-12-07T10:43",
+   "channel": "#checkout-help",
+   "author": "meera",
+   "text": "Web is right. The app rounds each line item; it should round only the total. The fix is in CartTotals.kt.",
+   "reply_to": "T-1211",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1213",
+   "ts": "2026-12-07T10:58",
+   "channel": "#checkout-help",
+   "author": "farah",
+   "text": "thanks!",
+   "reply_to": "T-1211",
+   "topic": "cart"
+  },
+  {
+   "id": "T-1274",
+   "ts": "2026-12-09T15:47",
+   "channel": "#data-help",
+   "author": "yusuf",
+   "text": "Which dashboard shows authorisation rate by bank?",
+   "reply_to": null,
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1275",
+   "ts": "2026-12-09T16:07",
+   "channel": "#data-help",
+   "author": "pooja",
+   "text": "It's 'Auth by issuer' in the Payments workspace. Filter by acquirer to split it.",
+   "reply_to": "T-1274",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1276",
+   "ts": "2026-12-09T16:19",
+   "channel": "#data-help",
+   "author": "yusuf",
+   "text": "Perfect, thanks",
+   "reply_to": "T-1274",
+   "topic": "dashboards"
+  },
+  {
+   "id": "T-1261",
+   "ts": "2026-12-10T11:05",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "Webhook signature check fails only in the Singapore region. Ideas?",
+   "reply_to": null,
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1262",
+   "ts": "2026-12-10T11:14",
+   "channel": "#payments-help",
+   "author": "rohit",
+   "text": "Singapore runs behind a proxy that rewrites the body encoding. Verify the signature on the raw bytes before parsing. There's a helper in payments-common.",
+   "reply_to": "T-1261",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1263",
+   "ts": "2026-12-10T11:31",
+   "channel": "#payments-help",
+   "author": "sana",
+   "text": "That was it, thank you",
+   "reply_to": "T-1261",
+   "topic": "webhooks"
+  },
+  {
+   "id": "T-1248",
+   "ts": "2026-12-11T12:39",
+   "channel": "#mobile-help",
+   "author": "anjali",
+   "text": "UPI intent flow hangs on some Android 14 phones. Any known workaround?",
+   "reply_to": null,
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1249",
+   "ts": "2026-12-11T12:55",
+   "channel": "#mobile-help",
+   "author": "neha",
+   "text": "Android 14 kills the activity while it waits. Use the result API and poll status for 30 seconds when you come back with no result.",
+   "reply_to": "T-1248",
+   "topic": "upi-intent"
+  },
+  {
+   "id": "T-1225",
+   "ts": "2026-12-11T18:45",
+   "channel": "#risk-help",
+   "author": "pooja",
+   "text": "What evidence do we need to auto-contest a chargeback under 2,000 rupees?",
+   "reply_to": null,
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1226",
+   "ts": "2026-12-11T19:02",
+   "channel": "#risk-help",
+   "author": "sana",
+   "text": "Below 2,000 rupees, the order record plus delivery proof is enough. The template is in disputes/auto_contest.yaml.",
+   "reply_to": "T-1225",
+   "topic": "chargebacks"
+  },
+  {
+   "id": "T-1227",
+   "ts": "2026-12-11T19:13",
+   "channel": "#risk-help",
+   "author": "pooja",
+   "text": "thanks!",
+   "reply_to": "T-1225",
+   "topic": "chargebacks"
+  }
+ ],
+ "pull_requests": [
+  {
+   "id": "!2201",
+   "title": "Fix refund retry idempotency",
+   "author": "rohit",
+   "topic": "idempotency",
+   "created": "2026-09-14T10:52",
+   "merged": "2026-09-14T12:06",
+   "work_item": "WI-4401",
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-14T11:42",
+     "comment": "Looks right. Add a test for the second retry too.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2202",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "author": "rohit",
+   "topic": "refunds",
+   "created": "2026-09-22T16:19",
+   "merged": "2026-09-23T04:39",
+   "work_item": "WI-4402",
+   "reviews": []
+  },
+  {
+   "id": "!2203",
+   "title": "Verify webhook signatures on raw body",
+   "author": "rohit",
+   "topic": "webhooks",
+   "created": "2026-10-06T12:32",
+   "merged": "2026-10-06T16:52",
+   "work_item": "WI-4403",
+   "reviews": []
+  },
+  {
+   "id": "!2204",
+   "title": "Parallel capture for split payments",
+   "author": "karthik",
+   "topic": "capture",
+   "created": "2026-10-21T16:30",
+   "merged": "2026-10-23T16:30",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-21T18:30",
+     "comment": "This retries capture without checking the earlier status. Customers paying with a split tender would be charged twice.",
+     "caught": true
+    }
+   ]
+  },
+  {
+   "id": "!2205",
+   "title": "Match recon on settlement_date",
+   "author": "siddharth",
+   "topic": "reconciliation",
+   "created": "2026-10-01T14:14",
+   "merged": "2026-10-03T03:34",
+   "work_item": "WI-4416",
+   "reviews": []
+  },
+  {
+   "id": "!2206",
+   "title": "Per-BIN capture windows",
+   "author": "sana",
+   "topic": "capture",
+   "created": "2026-07-31T18:31",
+   "merged": "2026-07-31T22:51",
+   "work_item": "WI-4417",
+   "reviews": []
+  },
+  {
+   "id": "!2207",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "zoya",
+   "topic": "settlement",
+   "created": "2026-09-28T19:19",
+   "merged": "2026-09-29T15:39",
+   "work_item": "WI-4418",
+   "reviews": []
+  },
+  {
+   "id": "!2208",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "harsh",
+   "topic": "chargebacks",
+   "created": "2026-11-25T17:24",
+   "merged": "2026-11-26T12:44",
+   "work_item": "WI-4419",
+   "reviews": []
+  },
+  {
+   "id": "!2209",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "meera",
+   "topic": "settlement",
+   "created": "2026-08-03T13:40",
+   "merged": "2026-08-04T08:00",
+   "work_item": "WI-4420",
+   "reviews": []
+  },
+  {
+   "id": "!2210",
+   "title": "Verify webhook signatures on raw body",
+   "author": "rahul",
+   "topic": "webhooks",
+   "created": "2026-11-03T00:13",
+   "merged": "2026-11-03T14:33",
+   "work_item": "WI-4421",
+   "reviews": []
+  },
+  {
+   "id": "!2211",
+   "title": "Per-BIN capture windows",
+   "author": "farah",
+   "topic": "capture",
+   "created": "2026-07-14T18:06",
+   "merged": "2026-07-16T02:26",
+   "work_item": "WI-4422",
+   "reviews": []
+  },
+  {
+   "id": "!2212",
+   "title": "Handle UPI intent return on Android 14",
+   "author": "pooja",
+   "topic": "upi-intent",
+   "created": "2026-10-21T21:54",
+   "merged": "2026-10-22T11:14",
+   "work_item": "WI-4423",
+   "reviews": []
+  },
+  {
+   "id": "!2213",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "lakshmi",
+   "topic": "settlement",
+   "created": "2026-10-05T12:46",
+   "merged": "2026-10-05T17:06",
+   "work_item": "WI-4424",
+   "reviews": []
+  },
+  {
+   "id": "!2214",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "sana",
+   "topic": "settlement",
+   "created": "2026-09-18T22:14",
+   "merged": "2026-09-20T03:34",
+   "work_item": "WI-4425",
+   "reviews": []
+  },
+  {
+   "id": "!2215",
+   "title": "Reuse idempotency key across refund retries",
+   "author": "sana",
+   "topic": "idempotency",
+   "created": "2026-10-01T12:47",
+   "merged": "2026-10-02T22:07",
+   "work_item": "WI-4426",
+   "reviews": []
+  },
+  {
+   "id": "!2216",
+   "title": "Verify webhook signatures on raw body",
+   "author": "nikhil",
+   "topic": "webhooks",
+   "created": "2026-08-21T18:16",
+   "merged": "2026-08-22T08:36",
+   "work_item": "WI-4427",
+   "reviews": []
+  },
+  {
+   "id": "!2217",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "harsh",
+   "topic": "chargebacks",
+   "created": "2026-10-24T00:11",
+   "merged": "2026-10-24T22:31",
+   "work_item": "WI-4428",
+   "reviews": []
+  },
+  {
+   "id": "!2218",
+   "title": "Per-BIN capture windows",
+   "author": "nikhil",
+   "topic": "capture",
+   "created": "2026-07-01T23:47",
+   "merged": "2026-07-03T15:07",
+   "work_item": "WI-4429",
+   "reviews": []
+  },
+  {
+   "id": "!2219",
+   "title": "Handle UPI intent return on Android 14",
+   "author": "tara",
+   "topic": "upi-intent",
+   "created": "2026-10-20T15:18",
+   "merged": "2026-10-21T21:38",
+   "work_item": "WI-4430",
+   "reviews": []
+  },
+  {
+   "id": "!2220",
+   "title": "Reuse idempotency key across refund retries",
+   "author": "meera",
+   "topic": "idempotency",
+   "created": "2026-10-28T12:45",
+   "merged": "2026-10-30T02:05",
+   "work_item": "WI-4431",
+   "reviews": []
+  },
+  {
+   "id": "!2221",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "author": "rohit",
+   "topic": "refunds",
+   "created": "2026-11-12T12:24",
+   "merged": "2026-11-12T18:44",
+   "work_item": "WI-4432",
+   "reviews": []
+  },
+  {
+   "id": "!2222",
+   "title": "Verify webhook signatures on raw body",
+   "author": "omar",
+   "topic": "webhooks",
+   "created": "2026-10-16T12:16",
+   "merged": "2026-10-17T22:36",
+   "work_item": "WI-4433",
+   "reviews": []
+  },
+  {
+   "id": "!2223",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "author": "vikram",
+   "topic": "refunds",
+   "created": "2026-10-30T19:33",
+   "merged": "2026-10-31T04:53",
+   "work_item": "WI-4434",
+   "reviews": []
+  },
+  {
+   "id": "!2224",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "lakshmi",
+   "topic": "chargebacks",
+   "created": "2026-07-15T12:58",
+   "merged": "2026-07-17T00:18",
+   "work_item": "WI-4435",
+   "reviews": []
+  },
+  {
+   "id": "!2225",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "omar",
+   "topic": "chargebacks",
+   "created": "2026-10-22T15:40",
+   "merged": "2026-10-22T20:00",
+   "work_item": "WI-4436",
+   "reviews": []
+  },
+  {
+   "id": "!2226",
+   "title": "Verify webhook signatures on raw body",
+   "author": "siddharth",
+   "topic": "webhooks",
+   "created": "2026-10-02T12:29",
+   "merged": "2026-10-03T07:49",
+   "work_item": "WI-4437",
+   "reviews": []
+  },
+  {
+   "id": "!2227",
+   "title": "Per-BIN capture windows",
+   "author": "priya",
+   "topic": "capture",
+   "created": "2026-10-07T23:21",
+   "merged": "2026-10-09T03:41",
+   "work_item": "WI-4438",
+   "reviews": []
+  },
+  {
+   "id": "!2228",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "yusuf",
+   "topic": "chargebacks",
+   "created": "2026-09-07T10:40",
+   "merged": "2026-09-07T14:00",
+   "work_item": "WI-4439",
+   "reviews": []
+  },
+  {
+   "id": "!2229",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "harsh",
+   "topic": "settlement",
+   "created": "2026-10-15T14:25",
+   "merged": "2026-10-17T01:45",
+   "work_item": "WI-4440",
+   "reviews": []
+  },
+  {
+   "id": "!2230",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "aditi",
+   "topic": "settlement",
+   "created": "2026-08-21T14:37",
+   "merged": "2026-08-22T01:57",
+   "work_item": "WI-4441",
+   "reviews": []
+  },
+  {
+   "id": "!2231",
+   "title": "Read balances from ledger_entries in wallet API",
+   "author": "meera",
+   "topic": "ledger",
+   "created": "2026-07-10T10:15",
+   "merged": "2026-07-11T02:35",
+   "work_item": "WI-4442",
+   "reviews": []
+  },
+  {
+   "id": "!2232",
+   "title": "Handle UPI intent return on Android 14",
+   "author": "siddharth",
+   "topic": "upi-intent",
+   "created": "2026-09-17T13:10",
+   "merged": "2026-09-18T14:30",
+   "work_item": "WI-4443",
+   "reviews": []
+  },
+  {
+   "id": "!2233",
+   "title": "Reuse idempotency key across refund retries",
+   "author": "ritu",
+   "topic": "idempotency",
+   "created": "2026-08-03T10:15",
+   "merged": "2026-08-03T13:35",
+   "work_item": "WI-4444",
+   "reviews": []
+  },
+  {
+   "id": "!2234",
+   "title": "Match recon on settlement_date",
+   "author": "rahul",
+   "topic": "reconciliation",
+   "created": "2026-09-14T10:23",
+   "merged": "2026-09-15T01:43",
+   "work_item": "WI-4445",
+   "reviews": []
+  },
+  {
+   "id": "!2235",
+   "title": "Per-BIN capture windows",
+   "author": "farah",
+   "topic": "capture",
+   "created": "2026-07-09T14:08",
+   "merged": "2026-07-10T05:28",
+   "work_item": "WI-4446",
+   "reviews": []
+  },
+  {
+   "id": "!2236",
+   "title": "Read balances from ledger_entries in wallet API",
+   "author": "sana",
+   "topic": "ledger",
+   "created": "2026-07-02T11:09",
+   "merged": "2026-07-03T19:29",
+   "work_item": "WI-4447",
+   "reviews": []
+  },
+  {
+   "id": "!2237",
+   "title": "Read balances from ledger_entries in wallet API",
+   "author": "rohit",
+   "topic": "ledger",
+   "created": "2026-11-13T12:46",
+   "merged": "2026-11-15T02:06",
+   "work_item": "WI-4448",
+   "reviews": []
+  },
+  {
+   "id": "!2238",
+   "title": "Reuse idempotency key across refund retries",
+   "author": "sana",
+   "topic": "idempotency",
+   "created": "2026-11-10T00:12",
+   "merged": "2026-11-10T09:32",
+   "work_item": "WI-4449",
+   "reviews": []
+  },
+  {
+   "id": "!2239",
+   "title": "Verify webhook signatures on raw body",
+   "author": "yusuf",
+   "topic": "webhooks",
+   "created": "2026-07-27T23:40",
+   "merged": "2026-07-28T23:00",
+   "work_item": "WI-4450",
+   "reviews": []
+  },
+  {
+   "id": "!2240",
+   "title": "Match recon on settlement_date",
+   "author": "pooja",
+   "topic": "reconciliation",
+   "created": "2026-11-06T18:19",
+   "merged": "2026-11-06T18:39",
+   "work_item": "WI-4451",
+   "reviews": []
+  },
+  {
+   "id": "!2241",
+   "title": "Verify webhook signatures on raw body",
+   "author": "aditi",
+   "topic": "webhooks",
+   "created": "2026-11-04T23:06",
+   "merged": "2026-11-06T04:26",
+   "work_item": "WI-4452",
+   "reviews": []
+  },
+  {
+   "id": "!2242",
+   "title": "Verify webhook signatures on raw body",
+   "author": "vikram",
+   "topic": "webhooks",
+   "created": "2026-09-17T00:20",
+   "merged": "2026-09-17T16:40",
+   "work_item": "WI-4453",
+   "reviews": []
+  },
+  {
+   "id": "!2243",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "siddharth",
+   "topic": "settlement",
+   "created": "2026-11-10T14:42",
+   "merged": "2026-11-11T09:02",
+   "work_item": "WI-4454",
+   "reviews": []
+  },
+  {
+   "id": "!2244",
+   "title": "Verify webhook signatures on raw body",
+   "author": "lakshmi",
+   "topic": "webhooks",
+   "created": "2026-10-26T11:53",
+   "merged": "2026-10-27T18:13",
+   "work_item": "WI-4455",
+   "reviews": []
+  },
+  {
+   "id": "!2245",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "yusuf",
+   "topic": "settlement",
+   "created": "2026-08-04T00:43",
+   "merged": "2026-08-05T00:03",
+   "work_item": "WI-4456",
+   "reviews": []
+  },
+  {
+   "id": "!2246",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "aditi",
+   "topic": "chargebacks",
+   "created": "2026-08-10T10:40",
+   "merged": "2026-08-10T12:00",
+   "work_item": "WI-4457",
+   "reviews": []
+  },
+  {
+   "id": "!2247",
+   "title": "Read balances from ledger_entries in wallet API",
+   "author": "rohit",
+   "topic": "ledger",
+   "created": "2026-07-21T00:00",
+   "merged": "2026-07-22T00:20",
+   "work_item": "WI-4458",
+   "reviews": []
+  },
+  {
+   "id": "!2248",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "harsh",
+   "topic": "settlement",
+   "created": "2026-09-02T23:23",
+   "merged": "2026-09-03T08:43",
+   "work_item": "WI-4459",
+   "reviews": []
+  },
+  {
+   "id": "!2249",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "author": "anjali",
+   "topic": "refunds",
+   "created": "2026-11-18T13:33",
+   "merged": "2026-11-20T00:53",
+   "work_item": "WI-4460",
+   "reviews": []
+  },
+  {
+   "id": "!2250",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "anjali",
+   "topic": "chargebacks",
+   "created": "2026-11-02T10:52",
+   "merged": "2026-11-03T05:12",
+   "work_item": "WI-4461",
+   "reviews": []
+  },
+  {
+   "id": "!2251",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "aditi",
+   "topic": "latency",
+   "created": "2026-08-26T18:10",
+   "merged": "2026-08-28T01:30",
+   "work_item": "WI-4462",
+   "reviews": []
+  },
+  {
+   "id": "!2252",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "harsh",
+   "topic": "latency",
+   "created": "2026-07-24T15:15",
+   "merged": "2026-07-25T12:35",
+   "work_item": "WI-4463",
+   "reviews": []
+  },
+  {
+   "id": "!2253",
+   "title": "Per-BIN capture windows",
+   "author": "dev",
+   "topic": "capture",
+   "created": "2026-11-06T18:29",
+   "merged": "2026-11-07T17:49",
+   "work_item": "WI-4464",
+   "reviews": []
+  },
+  {
+   "id": "!2254",
+   "title": "Round cart totals once on mobile",
+   "author": "anjali",
+   "topic": "cart",
+   "created": "2026-07-06T12:16",
+   "merged": "2026-07-07T15:36",
+   "work_item": "WI-4465",
+   "reviews": []
+  },
+  {
+   "id": "!2255",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "omar",
+   "topic": "latency",
+   "created": "2026-10-28T17:13",
+   "merged": "2026-10-29T18:33",
+   "work_item": "WI-4466",
+   "reviews": []
+  },
+  {
+   "id": "!2256",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "harsh",
+   "topic": "latency",
+   "created": "2026-09-16T12:51",
+   "merged": "2026-09-16T15:11",
+   "work_item": "WI-4467",
+   "reviews": []
+  },
+  {
+   "id": "!2257",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "tara",
+   "topic": "latency",
+   "created": "2026-11-27T13:22",
+   "merged": "2026-11-28T08:42",
+   "work_item": "WI-4468",
+   "reviews": []
+  },
+  {
+   "id": "!2258",
+   "title": "Round cart totals once on mobile",
+   "author": "rohit",
+   "topic": "cart",
+   "created": "2026-09-10T15:55",
+   "merged": "2026-09-11T11:15",
+   "work_item": "WI-4469",
+   "reviews": []
+  },
+  {
+   "id": "!2259",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "yusuf",
+   "topic": "latency",
+   "created": "2026-09-17T10:16",
+   "merged": "2026-09-18T12:36",
+   "work_item": "WI-4470",
+   "reviews": []
+  },
+  {
+   "id": "!2260",
+   "title": "Per-BIN capture windows",
+   "author": "siddharth",
+   "topic": "capture",
+   "created": "2026-08-28T17:12",
+   "merged": "2026-08-29T09:32",
+   "work_item": "WI-4471",
+   "reviews": []
+  },
+  {
+   "id": "!2261",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "anjali",
+   "topic": "latency",
+   "created": "2026-07-29T12:04",
+   "merged": "2026-07-30T08:24",
+   "work_item": "WI-4472",
+   "reviews": []
+  },
+  {
+   "id": "!2262",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "sana",
+   "topic": "latency",
+   "created": "2026-09-23T16:54",
+   "merged": "2026-09-24T17:14",
+   "work_item": "WI-4473",
+   "reviews": []
+  },
+  {
+   "id": "!2263",
+   "title": "Round cart totals once on mobile",
+   "author": "rahul",
+   "topic": "cart",
+   "created": "2026-09-21T15:32",
+   "merged": "2026-09-22T19:52",
+   "work_item": "WI-4474",
+   "reviews": []
+  },
+  {
+   "id": "!2264",
+   "title": "Round cart totals once on mobile",
+   "author": "farah",
+   "topic": "cart",
+   "created": "2026-09-09T13:45",
+   "merged": "2026-09-10T11:05",
+   "work_item": "WI-4475",
+   "reviews": []
+  },
+  {
+   "id": "!2265",
+   "title": "Restore order_items prefetch on checkout",
+   "author": "tara",
+   "topic": "latency",
+   "created": "2026-09-03T16:44",
+   "merged": "2026-09-04T22:04",
+   "work_item": "WI-4476",
+   "reviews": []
+  },
+  {
+   "id": "!2266",
+   "title": "Round cart totals once on mobile",
+   "author": "nikhil",
+   "topic": "cart",
+   "created": "2026-12-03T13:33",
+   "merged": "2026-12-04T08:53",
+   "work_item": "WI-4477",
+   "reviews": []
+  },
+  {
+   "id": "!2267",
+   "title": "Round cart totals once on mobile",
+   "author": "lakshmi",
+   "topic": "cart",
+   "created": "2026-10-13T11:55",
+   "merged": "2026-10-13T22:15",
+   "work_item": "WI-4478",
+   "reviews": []
+  },
+  {
+   "id": "!2268",
+   "title": "Round cart totals once on mobile",
+   "author": "farah",
+   "topic": "cart",
+   "created": "2026-12-07T11:23",
+   "merged": "2026-12-08T14:43",
+   "work_item": "WI-4479",
+   "reviews": []
+  },
+  {
+   "id": "!2269",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "aditi",
+   "topic": "chargebacks",
+   "created": "2026-09-14T14:24",
+   "merged": "2026-09-15T19:44",
+   "work_item": "WI-4480",
+   "reviews": []
+  },
+  {
+   "id": "!2270",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "kabir",
+   "topic": "chargebacks",
+   "created": "2026-09-11T19:00",
+   "merged": "2026-09-12T10:20",
+   "work_item": "WI-4481",
+   "reviews": []
+  },
+  {
+   "id": "!2271",
+   "title": "Ship velocity rule in shadow mode",
+   "author": "lakshmi",
+   "topic": "fraud-rules",
+   "created": "2026-07-10T10:58",
+   "merged": "2026-07-10T17:18",
+   "work_item": "WI-4482",
+   "reviews": []
+  },
+  {
+   "id": "!2272",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "farah",
+   "topic": "chargebacks",
+   "created": "2026-07-31T10:00",
+   "merged": "2026-08-01T04:20",
+   "work_item": "WI-4483",
+   "reviews": []
+  },
+  {
+   "id": "!2273",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "pooja",
+   "topic": "chargebacks",
+   "created": "2026-12-11T19:42",
+   "merged": "2026-12-11T20:02",
+   "work_item": "WI-4484",
+   "reviews": []
+  },
+  {
+   "id": "!2274",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "zoya",
+   "topic": "chargebacks",
+   "created": "2026-12-01T13:56",
+   "merged": "2026-12-02T06:16",
+   "work_item": "WI-4485",
+   "reviews": []
+  },
+  {
+   "id": "!2275",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "pooja",
+   "topic": "chargebacks",
+   "created": "2026-11-04T18:40",
+   "merged": "2026-11-05T08:00",
+   "work_item": "WI-4486",
+   "reviews": []
+  },
+  {
+   "id": "!2276",
+   "title": "Match recon on settlement_date",
+   "author": "lakshmi",
+   "topic": "reconciliation",
+   "created": "2026-08-11T16:54",
+   "merged": "2026-08-13T03:14",
+   "work_item": "WI-4487",
+   "reviews": []
+  },
+  {
+   "id": "!2277",
+   "title": "Add issuer split to auth dashboard",
+   "author": "ritu",
+   "topic": "dashboards",
+   "created": "2026-11-23T15:11",
+   "merged": "2026-11-23T18:31",
+   "work_item": "WI-4488",
+   "reviews": []
+  },
+  {
+   "id": "!2278",
+   "title": "Add issuer split to auth dashboard",
+   "author": "farah",
+   "topic": "dashboards",
+   "created": "2026-07-02T17:08",
+   "merged": "2026-07-03T18:28",
+   "work_item": "WI-4489",
+   "reviews": []
+  },
+  {
+   "id": "!2279",
+   "title": "Add issuer split to auth dashboard",
+   "author": "rahul",
+   "topic": "dashboards",
+   "created": "2026-08-13T12:16",
+   "merged": "2026-08-15T03:36",
+   "work_item": "WI-4490",
+   "reviews": []
+  },
+  {
+   "id": "!2280",
+   "title": "Match recon on settlement_date",
+   "author": "priya",
+   "topic": "reconciliation",
+   "created": "2026-09-16T13:07",
+   "merged": "2026-09-17T20:27",
+   "work_item": "WI-4491",
+   "reviews": []
+  },
+  {
+   "id": "!2281",
+   "title": "Handle UPI intent return on Android 14",
+   "author": "anjali",
+   "topic": "upi-intent",
+   "created": "2026-12-11T13:35",
+   "merged": "2026-12-13T04:55",
+   "work_item": "WI-4492",
+   "reviews": []
+  },
+  {
+   "id": "!2282",
+   "title": "Refresh apple-app-site-association paths",
+   "author": "meera",
+   "topic": "deep-links",
+   "created": "2026-11-10T12:15",
+   "merged": "2026-11-10T14:35",
+   "work_item": "WI-4493",
+   "reviews": []
+  },
+  {
+   "id": "!2283",
+   "title": "Refresh apple-app-site-association paths",
+   "author": "dev",
+   "topic": "deep-links",
+   "created": "2026-10-23T18:13",
+   "merged": "2026-10-24T21:33",
+   "work_item": "WI-4494",
+   "reviews": []
+  },
+  {
+   "id": "!2284",
+   "title": "Verify webhook signatures on raw body",
+   "author": "harsh",
+   "topic": "webhooks",
+   "created": "2026-10-30T15:58",
+   "merged": "2026-11-01T07:18",
+   "work_item": "WI-4495",
+   "reviews": []
+  },
+  {
+   "id": "!2285",
+   "title": "Verify webhook signatures on raw body",
+   "author": "sana",
+   "topic": "webhooks",
+   "created": "2026-12-10T11:54",
+   "merged": "2026-12-10T14:14",
+   "work_item": "WI-4496",
+   "reviews": []
+  },
+  {
+   "id": "!2286",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "nikhil",
+   "topic": "settlement",
+   "created": "2026-09-28T19:42",
+   "merged": "2026-09-29T10:02",
+   "work_item": "WI-4497",
+   "reviews": []
+  },
+  {
+   "id": "!2287",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "author": "sana",
+   "topic": "settlement",
+   "created": "2026-07-10T13:05",
+   "merged": "2026-07-11T21:25",
+   "work_item": "WI-4498",
+   "reviews": []
+  },
+  {
+   "id": "!2288",
+   "title": "Auto-contest low-value chargebacks",
+   "author": "harsh",
+   "topic": "chargebacks",
+   "created": "2026-07-30T18:15",
+   "merged": "2026-07-31T18:35",
+   "work_item": "WI-4499",
+   "reviews": []
+  },
+  {
+   "id": "!2289",
+   "title": "Add issuer split to auth dashboard",
+   "author": "yusuf",
+   "topic": "dashboards",
+   "created": "2026-12-09T16:47",
+   "merged": "2026-12-09T23:07",
+   "work_item": "WI-4500",
+   "reviews": []
+  },
+  {
+   "id": "!2290",
+   "title": "Read balances from ledger_entries in wallet API (1)",
+   "author": "dev",
+   "topic": "ledger",
+   "created": "2026-12-11T15:59",
+   "merged": "2026-12-11T18:59",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-11T07:59",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2291",
+   "title": "Reuse idempotency key across refund retries (2)",
+   "author": "harsh",
+   "topic": "idempotency",
+   "created": "2026-12-08T12:26",
+   "merged": "2026-12-08T15:26",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-07T22:26",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2292",
+   "title": "Restore order_items prefetch on checkout (3)",
+   "author": "meera",
+   "topic": "latency",
+   "created": "2026-08-28T15:41",
+   "merged": "2026-08-28T18:41",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-28T16:41",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-08-28T17:41",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2293",
+   "title": "Read balances from ledger_entries in wallet API (4)",
+   "author": "rahul",
+   "topic": "ledger",
+   "created": "2026-07-28T14:22",
+   "merged": "2026-07-28T17:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-27T23:22",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2294",
+   "title": "Refresh apple-app-site-association paths (5)",
+   "author": "neha",
+   "topic": "deep-links",
+   "created": "2026-08-04T09:23",
+   "merged": "2026-08-04T12:23",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-03T16:23",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-08-04T11:23",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2295",
+   "title": "Ship velocity rule in shadow mode (6)",
+   "author": "harsh",
+   "topic": "fraud-rules",
+   "created": "2026-07-17T08:55",
+   "merged": "2026-07-17T11:55",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-17T02:55",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2296",
+   "title": "Fix duplicate partial refund rows in merchant report (7)",
+   "author": "zoya",
+   "topic": "refunds",
+   "created": "2026-09-28T15:41",
+   "merged": "2026-09-28T18:41",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-27T23:41",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2297",
+   "title": "Ship velocity rule in shadow mode (8)",
+   "author": "lakshmi",
+   "topic": "fraud-rules",
+   "created": "2026-11-04T09:10",
+   "merged": "2026-11-04T12:10",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-04T11:10",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-11-04T11:10",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2298",
+   "title": "Reuse idempotency key across refund retries (9)",
+   "author": "anjali",
+   "topic": "idempotency",
+   "created": "2026-08-10T06:58",
+   "merged": "2026-08-10T09:58",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-10T05:58",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2299",
+   "title": "Verify webhook signatures on raw body (1)",
+   "author": "ritu",
+   "topic": "webhooks",
+   "created": "2026-08-06T12:12",
+   "merged": "2026-08-06T15:12",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-05T22:12",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2300",
+   "title": "Handle UPI intent return on Android 14 (2)",
+   "author": "nikhil",
+   "topic": "upi-intent",
+   "created": "2026-09-18T07:19",
+   "merged": "2026-09-18T10:19",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-18T08:19",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2301",
+   "title": "Round cart totals once on mobile (3)",
+   "author": "zoya",
+   "topic": "cart",
+   "created": "2026-10-20T13:05",
+   "merged": "2026-10-20T16:05",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-20T01:05",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-10-20T15:05",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2302",
+   "title": "Verify webhook signatures on raw body (4)",
+   "author": "dev",
+   "topic": "webhooks",
+   "created": "2026-07-10T07:21",
+   "merged": "2026-07-10T10:21",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-10T01:21",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-07-10T09:21",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2303",
+   "title": "Round cart totals once on mobile (5)",
+   "author": "ritu",
+   "topic": "cart",
+   "created": "2026-11-11T10:18",
+   "merged": "2026-11-11T13:18",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-11T06:18",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2304",
+   "title": "Reuse idempotency key across refund retries (6)",
+   "author": "zoya",
+   "topic": "idempotency",
+   "created": "2026-08-21T08:47",
+   "merged": "2026-08-21T11:47",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-21T00:47",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2305",
+   "title": "Refresh apple-app-site-association paths (7)",
+   "author": "farah",
+   "topic": "deep-links",
+   "created": "2026-08-31T12:58",
+   "merged": "2026-08-31T15:58",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-30T21:58",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2306",
+   "title": "Ship velocity rule in shadow mode (8)",
+   "author": "lakshmi",
+   "topic": "fraud-rules",
+   "created": "2026-07-02T06:27",
+   "merged": "2026-07-02T09:27",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-02T01:27",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2307",
+   "title": "Refresh apple-app-site-association paths (9)",
+   "author": "anjali",
+   "topic": "deep-links",
+   "created": "2026-11-27T07:36",
+   "merged": "2026-11-27T10:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-27T04:36",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-11-27T09:36",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2308",
+   "title": "Refresh apple-app-site-association paths (1)",
+   "author": "karthik",
+   "topic": "deep-links",
+   "created": "2026-08-11T11:09",
+   "merged": "2026-08-11T14:09",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-11T13:09",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-08-11T13:09",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2309",
+   "title": "Auto-contest low-value chargebacks (2)",
+   "author": "siddharth",
+   "topic": "chargebacks",
+   "created": "2026-07-17T15:48",
+   "merged": "2026-07-17T18:48",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-17T06:48",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2310",
+   "title": "Auto-contest low-value chargebacks (3)",
+   "author": "yusuf",
+   "topic": "chargebacks",
+   "created": "2026-07-17T12:06",
+   "merged": "2026-07-17T15:06",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-17T07:06",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-07-17T14:06",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2311",
+   "title": "Add issuer split to auth dashboard (4)",
+   "author": "priya",
+   "topic": "dashboards",
+   "created": "2026-12-10T07:52",
+   "merged": "2026-12-10T10:52",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-10T00:52",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-12-10T09:52",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2312",
+   "title": "Verify webhook signatures on raw body (5)",
+   "author": "siddharth",
+   "topic": "webhooks",
+   "created": "2026-09-14T11:21",
+   "merged": "2026-09-14T14:21",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-14T00:21",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-09-14T13:21",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2313",
+   "title": "Fix duplicate partial refund rows in merchant report (6)",
+   "author": "neha",
+   "topic": "refunds",
+   "created": "2026-09-21T15:32",
+   "merged": "2026-09-21T18:32",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-21T02:32",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2314",
+   "title": "Match recon on settlement_date (7)",
+   "author": "zoya",
+   "topic": "reconciliation",
+   "created": "2026-10-14T06:27",
+   "merged": "2026-10-14T09:27",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-13T16:27",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-10-14T08:27",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2315",
+   "title": "Handle UPI intent return on Android 14 (8)",
+   "author": "priya",
+   "topic": "upi-intent",
+   "created": "2026-08-25T07:36",
+   "merged": "2026-08-25T10:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-25T00:36",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2316",
+   "title": "Verify webhook signatures on raw body (9)",
+   "author": "lakshmi",
+   "topic": "webhooks",
+   "created": "2026-07-14T06:22",
+   "merged": "2026-07-14T09:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-13T17:22",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2317",
+   "title": "Restore order_items prefetch on checkout (1)",
+   "author": "nikhil",
+   "topic": "latency",
+   "created": "2026-11-09T10:36",
+   "merged": "2026-11-09T13:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-09T07:36",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2318",
+   "title": "Verify webhook signatures on raw body (2)",
+   "author": "ishaan",
+   "topic": "webhooks",
+   "created": "2026-11-05T08:07",
+   "merged": "2026-11-05T11:07",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-05T08:07",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2319",
+   "title": "Handle UPI intent return on Android 14 (3)",
+   "author": "ishaan",
+   "topic": "upi-intent",
+   "created": "2026-07-27T11:22",
+   "merged": "2026-07-27T14:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-27T10:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2320",
+   "title": "Round cart totals once on mobile (4)",
+   "author": "tara",
+   "topic": "cart",
+   "created": "2026-07-07T11:13",
+   "merged": "2026-07-07T14:13",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-07T04:13",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2321",
+   "title": "Handle UPI intent return on Android 14 (5)",
+   "author": "yusuf",
+   "topic": "upi-intent",
+   "created": "2026-08-13T12:56",
+   "merged": "2026-08-13T15:56",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-13T07:56",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-08-13T14:56",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2322",
+   "title": "Match recon on settlement_date (6)",
+   "author": "ishaan",
+   "topic": "reconciliation",
+   "created": "2026-12-02T06:22",
+   "merged": "2026-12-02T09:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-01T14:22",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2323",
+   "title": "Auto-contest low-value chargebacks (7)",
+   "author": "sana",
+   "topic": "chargebacks",
+   "created": "2026-11-19T11:10",
+   "merged": "2026-11-19T14:10",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-18T23:10",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2324",
+   "title": "Refresh apple-app-site-association paths (8)",
+   "author": "dev",
+   "topic": "deep-links",
+   "created": "2026-09-24T13:41",
+   "merged": "2026-09-24T16:41",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-24T08:41",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-09-24T15:41",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2325",
+   "title": "Reuse idempotency key across refund retries (9)",
+   "author": "pooja",
+   "topic": "idempotency",
+   "created": "2026-09-02T11:38",
+   "merged": "2026-09-02T14:38",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-01T21:38",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-09-02T13:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2326",
+   "title": "Read balances from ledger_entries in wallet API (1)",
+   "author": "aditi",
+   "topic": "ledger",
+   "created": "2026-07-27T08:42",
+   "merged": "2026-07-27T11:42",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-27T07:42",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-07-27T10:42",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2327",
+   "title": "Ship velocity rule in shadow mode (2)",
+   "author": "neha",
+   "topic": "fraud-rules",
+   "created": "2026-09-15T12:17",
+   "merged": "2026-09-15T15:17",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-15T08:17",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2328",
+   "title": "Read balances from ledger_entries in wallet API (3)",
+   "author": "karthik",
+   "topic": "ledger",
+   "created": "2026-10-08T13:02",
+   "merged": "2026-10-08T16:02",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-08T15:02",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2329",
+   "title": "Ship velocity rule in shadow mode (4)",
+   "author": "kabir",
+   "topic": "fraud-rules",
+   "created": "2026-08-26T14:40",
+   "merged": "2026-08-26T17:40",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-26T07:40",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-08-26T16:40",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2330",
+   "title": "Ship velocity rule in shadow mode (5)",
+   "author": "pooja",
+   "topic": "fraud-rules",
+   "created": "2026-10-12T06:47",
+   "merged": "2026-10-12T09:47",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-12T01:47",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2331",
+   "title": "Ship velocity rule in shadow mode (6)",
+   "author": "vikram",
+   "topic": "fraud-rules",
+   "created": "2026-10-16T09:42",
+   "merged": "2026-10-16T12:42",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-15T17:42",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2332",
+   "title": "Load 2026 holiday calendar for settlement cutoffs (7)",
+   "author": "siddharth",
+   "topic": "settlement",
+   "created": "2026-10-19T11:16",
+   "merged": "2026-10-19T14:16",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-19T10:16",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-10-19T13:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2333",
+   "title": "Ship velocity rule in shadow mode (8)",
+   "author": "ishaan",
+   "topic": "fraud-rules",
+   "created": "2026-12-09T08:16",
+   "merged": "2026-12-09T11:16",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-08T21:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2334",
+   "title": "Add issuer split to auth dashboard (9)",
+   "author": "pooja",
+   "topic": "dashboards",
+   "created": "2026-10-13T14:43",
+   "merged": "2026-10-13T17:43",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-13T11:43",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2335",
+   "title": "Add issuer split to auth dashboard (1)",
+   "author": "anjali",
+   "topic": "dashboards",
+   "created": "2026-11-03T07:02",
+   "merged": "2026-11-03T10:02",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-03T01:02",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-11-03T09:02",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2336",
+   "title": "Per-BIN capture windows (2)",
+   "author": "lakshmi",
+   "topic": "capture",
+   "created": "2026-11-25T13:34",
+   "merged": "2026-11-25T16:34",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-25T09:34",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2337",
+   "title": "Match recon on settlement_date (3)",
+   "author": "siddharth",
+   "topic": "reconciliation",
+   "created": "2026-11-11T11:26",
+   "merged": "2026-11-11T14:26",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-10T23:26",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2338",
+   "title": "Round cart totals once on mobile (4)",
+   "author": "nikhil",
+   "topic": "cart",
+   "created": "2026-11-09T07:46",
+   "merged": "2026-11-09T10:46",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-08T14:46",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2339",
+   "title": "Read balances from ledger_entries in wallet API (5)",
+   "author": "dev",
+   "topic": "ledger",
+   "created": "2026-10-06T12:03",
+   "merged": "2026-10-06T15:03",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-06T14:03",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2340",
+   "title": "Auto-contest low-value chargebacks (6)",
+   "author": "kabir",
+   "topic": "chargebacks",
+   "created": "2026-09-29T15:16",
+   "merged": "2026-09-29T18:16",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-29T14:16",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-09-29T17:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2341",
+   "title": "Verify webhook signatures on raw body (7)",
+   "author": "lakshmi",
+   "topic": "webhooks",
+   "created": "2026-10-09T13:13",
+   "merged": "2026-10-09T16:13",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-09T10:13",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2342",
+   "title": "Match recon on settlement_date (8)",
+   "author": "tara",
+   "topic": "reconciliation",
+   "created": "2026-12-10T09:30",
+   "merged": "2026-12-10T12:30",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-09T18:30",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2343",
+   "title": "Per-BIN capture windows (9)",
+   "author": "meera",
+   "topic": "capture",
+   "created": "2026-12-11T12:29",
+   "merged": "2026-12-11T15:29",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-11T05:29",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2344",
+   "title": "Per-BIN capture windows (1)",
+   "author": "omar",
+   "topic": "capture",
+   "created": "2026-08-28T10:45",
+   "merged": "2026-08-28T13:45",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-28T00:45",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2345",
+   "title": "Reuse idempotency key across refund retries (2)",
+   "author": "ritu",
+   "topic": "idempotency",
+   "created": "2026-07-01T10:22",
+   "merged": "2026-07-01T13:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-01T05:22",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-07-01T12:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2346",
+   "title": "Refresh apple-app-site-association paths (3)",
+   "author": "kabir",
+   "topic": "deep-links",
+   "created": "2026-12-11T07:42",
+   "merged": "2026-12-11T10:42",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-10T22:42",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2347",
+   "title": "Fix duplicate partial refund rows in merchant report (4)",
+   "author": "anjali",
+   "topic": "refunds",
+   "created": "2026-07-22T15:57",
+   "merged": "2026-07-22T18:57",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-22T07:57",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2348",
+   "title": "Auto-contest low-value chargebacks (5)",
+   "author": "rahul",
+   "topic": "chargebacks",
+   "created": "2026-11-27T06:42",
+   "merged": "2026-11-27T09:42",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-27T08:42",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2349",
+   "title": "Read balances from ledger_entries in wallet API (6)",
+   "author": "siddharth",
+   "topic": "ledger",
+   "created": "2026-09-03T15:06",
+   "merged": "2026-09-03T18:06",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-02T23:06",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2350",
+   "title": "Match recon on settlement_date (7)",
+   "author": "nikhil",
+   "topic": "reconciliation",
+   "created": "2026-10-12T14:10",
+   "merged": "2026-10-12T17:10",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-11T21:10",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2351",
+   "title": "Match recon on settlement_date (8)",
+   "author": "yusuf",
+   "topic": "reconciliation",
+   "created": "2026-12-10T10:12",
+   "merged": "2026-12-10T13:12",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-09T21:12",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2352",
+   "title": "Auto-contest low-value chargebacks (9)",
+   "author": "sana",
+   "topic": "chargebacks",
+   "created": "2026-07-30T14:07",
+   "merged": "2026-07-30T17:07",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-30T08:07",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-07-30T16:07",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2353",
+   "title": "Restore order_items prefetch on checkout (1)",
+   "author": "omar",
+   "topic": "latency",
+   "created": "2026-11-20T06:30",
+   "merged": "2026-11-20T09:30",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-19T18:30",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2354",
+   "title": "Restore order_items prefetch on checkout (2)",
+   "author": "harsh",
+   "topic": "latency",
+   "created": "2026-08-12T14:38",
+   "merged": "2026-08-12T17:38",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-12T16:38",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2355",
+   "title": "Ship velocity rule in shadow mode (3)",
+   "author": "sana",
+   "topic": "fraud-rules",
+   "created": "2026-11-05T10:53",
+   "merged": "2026-11-05T13:53",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-04T22:53",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2356",
+   "title": "Load 2026 holiday calendar for settlement cutoffs (4)",
+   "author": "ritu",
+   "topic": "settlement",
+   "created": "2026-12-11T11:40",
+   "merged": "2026-12-11T14:40",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-11T13:40",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2357",
+   "title": "Ship velocity rule in shadow mode (5)",
+   "author": "ritu",
+   "topic": "fraud-rules",
+   "created": "2026-09-23T07:32",
+   "merged": "2026-09-23T10:32",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-22T18:32",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2358",
+   "title": "Fix duplicate partial refund rows in merchant report (6)",
+   "author": "meera",
+   "topic": "refunds",
+   "created": "2026-08-24T12:40",
+   "merged": "2026-08-24T15:40",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-24T10:40",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-08-24T14:40",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2359",
+   "title": "Per-BIN capture windows (7)",
+   "author": "rahul",
+   "topic": "capture",
+   "created": "2026-10-30T14:35",
+   "merged": "2026-10-30T17:35",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-30T10:35",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2360",
+   "title": "Read balances from ledger_entries in wallet API (8)",
+   "author": "kabir",
+   "topic": "ledger",
+   "created": "2026-11-19T06:52",
+   "merged": "2026-11-19T09:52",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-18T23:52",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-11-19T08:52",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2361",
+   "title": "Per-BIN capture windows (9)",
+   "author": "anjali",
+   "topic": "capture",
+   "created": "2026-11-06T10:55",
+   "merged": "2026-11-06T13:55",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-05T20:55",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2362",
+   "title": "Restore order_items prefetch on checkout (1)",
+   "author": "siddharth",
+   "topic": "latency",
+   "created": "2026-07-31T11:12",
+   "merged": "2026-07-31T14:12",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-31T03:12",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-07-31T13:12",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2363",
+   "title": "Match recon on settlement_date (2)",
+   "author": "tara",
+   "topic": "reconciliation",
+   "created": "2026-11-19T12:34",
+   "merged": "2026-11-19T15:34",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-18T20:34",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-11-19T14:34",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2364",
+   "title": "Fix duplicate partial refund rows in merchant report (3)",
+   "author": "zoya",
+   "topic": "refunds",
+   "created": "2026-08-18T13:38",
+   "merged": "2026-08-18T16:38",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-18T14:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2365",
+   "title": "Auto-contest low-value chargebacks (4)",
+   "author": "siddharth",
+   "topic": "chargebacks",
+   "created": "2026-11-30T07:13",
+   "merged": "2026-11-30T10:13",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-30T08:13",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2366",
+   "title": "Load 2026 holiday calendar for settlement cutoffs (5)",
+   "author": "nikhil",
+   "topic": "settlement",
+   "created": "2026-07-10T12:49",
+   "merged": "2026-07-10T15:49",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-10T11:49",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-07-10T14:49",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2367",
+   "title": "Handle UPI intent return on Android 14 (6)",
+   "author": "neha",
+   "topic": "upi-intent",
+   "created": "2026-09-16T08:26",
+   "merged": "2026-09-16T11:26",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-16T09:26",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-09-16T10:26",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2368",
+   "title": "Refresh apple-app-site-association paths (7)",
+   "author": "siddharth",
+   "topic": "deep-links",
+   "created": "2026-07-14T13:36",
+   "merged": "2026-07-14T16:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-13T23:36",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2369",
+   "title": "Refresh apple-app-site-association paths (8)",
+   "author": "kabir",
+   "topic": "deep-links",
+   "created": "2026-10-12T13:04",
+   "merged": "2026-10-12T16:04",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-12T15:04",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2370",
+   "title": "Reuse idempotency key across refund retries (9)",
+   "author": "ritu",
+   "topic": "idempotency",
+   "created": "2026-10-30T12:35",
+   "merged": "2026-10-30T15:35",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-30T11:35",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2371",
+   "title": "Reuse idempotency key across refund retries (1)",
+   "author": "aditi",
+   "topic": "idempotency",
+   "created": "2026-12-08T06:27",
+   "merged": "2026-12-08T09:27",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-08T08:27",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2372",
+   "title": "Add issuer split to auth dashboard (2)",
+   "author": "karthik",
+   "topic": "dashboards",
+   "created": "2026-07-23T09:55",
+   "merged": "2026-07-23T12:55",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-23T08:55",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2373",
+   "title": "Ship velocity rule in shadow mode (3)",
+   "author": "dev",
+   "topic": "fraud-rules",
+   "created": "2026-11-23T09:28",
+   "merged": "2026-11-23T12:28",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-23T06:28",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-11-23T11:28",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2374",
+   "title": "Ship velocity rule in shadow mode (4)",
+   "author": "ishaan",
+   "topic": "fraud-rules",
+   "created": "2026-08-07T07:18",
+   "merged": "2026-08-07T10:18",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-06T16:18",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2375",
+   "title": "Fix duplicate partial refund rows in merchant report (5)",
+   "author": "dev",
+   "topic": "refunds",
+   "created": "2026-07-09T06:03",
+   "merged": "2026-07-09T09:03",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-09T08:03",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-07-09T08:03",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2376",
+   "title": "Reuse idempotency key across refund retries (6)",
+   "author": "pooja",
+   "topic": "idempotency",
+   "created": "2026-11-02T15:03",
+   "merged": "2026-11-02T18:03",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-02T07:03",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2377",
+   "title": "Restore order_items prefetch on checkout (7)",
+   "author": "sana",
+   "topic": "latency",
+   "created": "2026-08-12T08:51",
+   "merged": "2026-08-12T11:51",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-12T07:51",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2378",
+   "title": "Auto-contest low-value chargebacks (8)",
+   "author": "nikhil",
+   "topic": "chargebacks",
+   "created": "2026-10-15T13:24",
+   "merged": "2026-10-15T16:24",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-15T01:24",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2379",
+   "title": "Per-BIN capture windows (9)",
+   "author": "vikram",
+   "topic": "capture",
+   "created": "2026-09-10T06:39",
+   "merged": "2026-09-10T09:39",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-09T13:39",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2380",
+   "title": "Add issuer split to auth dashboard (1)",
+   "author": "zoya",
+   "topic": "dashboards",
+   "created": "2026-12-01T10:37",
+   "merged": "2026-12-01T13:37",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-30T23:37",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-12-01T12:37",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2381",
+   "title": "Refresh apple-app-site-association paths (2)",
+   "author": "anjali",
+   "topic": "deep-links",
+   "created": "2026-09-11T06:20",
+   "merged": "2026-09-11T09:20",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-11T00:20",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2382",
+   "title": "Add issuer split to auth dashboard (3)",
+   "author": "vikram",
+   "topic": "dashboards",
+   "created": "2026-08-06T15:09",
+   "merged": "2026-08-06T18:09",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-06T09:09",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-08-06T17:09",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2383",
+   "title": "Handle UPI intent return on Android 14 (4)",
+   "author": "yusuf",
+   "topic": "upi-intent",
+   "created": "2026-11-02T12:12",
+   "merged": "2026-11-02T15:12",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-02T07:12",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2384",
+   "title": "Round cart totals once on mobile (5)",
+   "author": "ritu",
+   "topic": "cart",
+   "created": "2026-10-28T09:59",
+   "merged": "2026-10-28T12:59",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-28T03:59",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2385",
+   "title": "Handle UPI intent return on Android 14 (6)",
+   "author": "sana",
+   "topic": "upi-intent",
+   "created": "2026-07-23T14:51",
+   "merged": "2026-07-23T17:51",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-23T05:51",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-07-23T16:51",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2386",
+   "title": "Read balances from ledger_entries in wallet API (7)",
+   "author": "lakshmi",
+   "topic": "ledger",
+   "created": "2026-11-11T11:30",
+   "merged": "2026-11-11T14:30",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-10T21:30",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-11-11T13:30",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2387",
+   "title": "Reuse idempotency key across refund retries (8)",
+   "author": "tara",
+   "topic": "idempotency",
+   "created": "2026-10-01T15:36",
+   "merged": "2026-10-01T18:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-01T06:36",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2388",
+   "title": "Verify webhook signatures on raw body (9)",
+   "author": "meera",
+   "topic": "webhooks",
+   "created": "2026-11-04T11:55",
+   "merged": "2026-11-04T14:55",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-04T10:55",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2389",
+   "title": "Reuse idempotency key across refund retries (1)",
+   "author": "tara",
+   "topic": "idempotency",
+   "created": "2026-11-30T06:22",
+   "merged": "2026-11-30T09:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-30T00:22",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-11-30T08:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2390",
+   "title": "Restore order_items prefetch on checkout (2)",
+   "author": "vikram",
+   "topic": "latency",
+   "created": "2026-11-23T09:16",
+   "merged": "2026-11-23T12:16",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-23T03:16",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-11-23T11:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2391",
+   "title": "Add issuer split to auth dashboard (3)",
+   "author": "vikram",
+   "topic": "dashboards",
+   "created": "2026-12-03T08:16",
+   "merged": "2026-12-03T11:16",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-03T09:16",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-12-03T10:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2392",
+   "title": "Load 2026 holiday calendar for settlement cutoffs (4)",
+   "author": "anjali",
+   "topic": "settlement",
+   "created": "2026-07-08T06:02",
+   "merged": "2026-07-08T09:02",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-07T15:02",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2393",
+   "title": "Restore order_items prefetch on checkout (5)",
+   "author": "sana",
+   "topic": "latency",
+   "created": "2026-07-17T15:40",
+   "merged": "2026-07-17T18:40",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-17T05:40",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2394",
+   "title": "Read balances from ledger_entries in wallet API (6)",
+   "author": "tara",
+   "topic": "ledger",
+   "created": "2026-07-23T14:25",
+   "merged": "2026-07-23T17:25",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-23T11:25",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2395",
+   "title": "Verify webhook signatures on raw body (7)",
+   "author": "rahul",
+   "topic": "webhooks",
+   "created": "2026-08-26T08:02",
+   "merged": "2026-08-26T11:02",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-26T02:02",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-08-26T10:02",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2396",
+   "title": "Add issuer split to auth dashboard (8)",
+   "author": "zoya",
+   "topic": "dashboards",
+   "created": "2026-07-13T10:50",
+   "merged": "2026-07-13T13:50",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-12T20:50",
+     "comment": "LGTM",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-07-13T12:50",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2397",
+   "title": "Match recon on settlement_date (9)",
+   "author": "farah",
+   "topic": "reconciliation",
+   "created": "2026-07-02T09:43",
+   "merged": "2026-07-02T12:43",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-02T02:43",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2398",
+   "title": "Restore order_items prefetch on checkout (1)",
+   "author": "karthik",
+   "topic": "latency",
+   "created": "2026-09-21T11:16",
+   "merged": "2026-09-21T14:16",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-21T01:16",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-09-21T13:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2399",
+   "title": "Restore order_items prefetch on checkout (2)",
+   "author": "nikhil",
+   "topic": "latency",
+   "created": "2026-08-31T08:58",
+   "merged": "2026-08-31T11:58",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-31T10:58",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2400",
+   "title": "Match recon on settlement_date (3)",
+   "author": "aditi",
+   "topic": "reconciliation",
+   "created": "2026-07-10T08:59",
+   "merged": "2026-07-10T11:59",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-10T03:59",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2401",
+   "title": "Ship velocity rule in shadow mode (4)",
+   "author": "rahul",
+   "topic": "fraud-rules",
+   "created": "2026-08-05T13:06",
+   "merged": "2026-08-05T16:06",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-05T03:06",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2402",
+   "title": "Per-BIN capture windows (5)",
+   "author": "sana",
+   "topic": "capture",
+   "created": "2026-09-21T09:30",
+   "merged": "2026-09-21T12:30",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-21T08:30",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-09-21T11:30",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2403",
+   "title": "Reuse idempotency key across refund retries (6)",
+   "author": "priya",
+   "topic": "idempotency",
+   "created": "2026-11-19T08:28",
+   "merged": "2026-11-19T11:28",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-19T06:28",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2404",
+   "title": "Reuse idempotency key across refund retries (7)",
+   "author": "harsh",
+   "topic": "idempotency",
+   "created": "2026-07-07T10:36",
+   "merged": "2026-07-07T13:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-07T03:36",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2405",
+   "title": "Restore order_items prefetch on checkout (8)",
+   "author": "dev",
+   "topic": "latency",
+   "created": "2026-07-28T11:29",
+   "merged": "2026-07-28T14:29",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-27T22:29",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-07-28T13:29",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2406",
+   "title": "Auto-contest low-value chargebacks (9)",
+   "author": "priya",
+   "topic": "chargebacks",
+   "created": "2026-08-24T14:30",
+   "merged": "2026-08-24T17:30",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-24T07:30",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-08-24T16:30",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2407",
+   "title": "Round cart totals once on mobile (1)",
+   "author": "rahul",
+   "topic": "cart",
+   "created": "2026-08-31T09:06",
+   "merged": "2026-08-31T12:06",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-30T23:06",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2408",
+   "title": "Fix duplicate partial refund rows in merchant report (2)",
+   "author": "nikhil",
+   "topic": "refunds",
+   "created": "2026-09-14T08:40",
+   "merged": "2026-09-14T11:40",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-14T10:40",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2409",
+   "title": "Handle UPI intent return on Android 14 (3)",
+   "author": "farah",
+   "topic": "upi-intent",
+   "created": "2026-08-05T13:00",
+   "merged": "2026-08-05T16:00",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-04T23:00",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-08-05T15:00",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2410",
+   "title": "Round cart totals once on mobile (4)",
+   "author": "priya",
+   "topic": "cart",
+   "created": "2026-08-25T10:36",
+   "merged": "2026-08-25T13:36",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-25T07:36",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2411",
+   "title": "Match recon on settlement_date (5)",
+   "author": "lakshmi",
+   "topic": "reconciliation",
+   "created": "2026-08-28T08:12",
+   "merged": "2026-08-28T11:12",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-27T15:12",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2412",
+   "title": "Ship velocity rule in shadow mode (6)",
+   "author": "pooja",
+   "topic": "fraud-rules",
+   "created": "2026-11-04T10:11",
+   "merged": "2026-11-04T13:11",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-04T06:11",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2413",
+   "title": "Auto-contest low-value chargebacks (7)",
+   "author": "ishaan",
+   "topic": "chargebacks",
+   "created": "2026-08-19T15:19",
+   "merged": "2026-08-19T18:19",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-19T11:19",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-08-19T17:19",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2414",
+   "title": "Round cart totals once on mobile (8)",
+   "author": "lakshmi",
+   "topic": "cart",
+   "created": "2026-07-15T14:51",
+   "merged": "2026-07-15T17:51",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-15T05:51",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-07-15T16:51",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2415",
+   "title": "Load 2026 holiday calendar for settlement cutoffs (9)",
+   "author": "omar",
+   "topic": "settlement",
+   "created": "2026-10-13T13:08",
+   "merged": "2026-10-13T16:08",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-13T07:08",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    },
+    {
+     "by": "meera",
+     "ts": "2026-10-13T15:08",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2416",
+   "title": "Reuse idempotency key across refund retries (1)",
+   "author": "priya",
+   "topic": "idempotency",
+   "created": "2026-11-25T15:54",
+   "merged": "2026-11-25T18:54",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-25T17:54",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2417",
+   "title": "Handle UPI intent return on Android 14 (2)",
+   "author": "sana",
+   "topic": "upi-intent",
+   "created": "2026-07-31T11:45",
+   "merged": "2026-07-31T14:45",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-31T06:45",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2418",
+   "title": "Refresh apple-app-site-association paths (3)",
+   "author": "anjali",
+   "topic": "deep-links",
+   "created": "2026-07-16T10:55",
+   "merged": "2026-07-16T13:55",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-16T09:55",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2419",
+   "title": "Handle UPI intent return on Android 14 (4)",
+   "author": "zoya",
+   "topic": "upi-intent",
+   "created": "2026-08-04T06:15",
+   "merged": "2026-08-04T09:15",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-04T06:15",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2420",
+   "title": "Load 2026 holiday calendar for settlement cutoffs (5)",
+   "author": "nikhil",
+   "topic": "settlement",
+   "created": "2026-09-18T10:35",
+   "merged": "2026-09-18T13:35",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-18T12:35",
+     "comment": "Nice. One nit inline.",
+     "caught": false
+    },
+    {
+     "by": "rohit",
+     "ts": "2026-09-18T12:35",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2421",
+   "title": "Read balances from ledger_entries in wallet API (6)",
+   "author": "aditi",
+   "topic": "ledger",
+   "created": "2026-12-01T15:29",
+   "merged": "2026-12-01T18:29",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-12-01T01:29",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2422",
+   "title": "Per-BIN capture windows (7)",
+   "author": "karthik",
+   "topic": "capture",
+   "created": "2026-09-08T07:29",
+   "merged": "2026-09-08T10:29",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-09-07T18:29",
+     "comment": "Move this constant to config.",
+     "caught": false
+    },
+    {
+     "by": "karthik",
+     "ts": "2026-09-08T09:29",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2423",
+   "title": "Reuse idempotency key across refund retries (8)",
+   "author": "anjali",
+   "topic": "idempotency",
+   "created": "2026-11-16T15:14",
+   "merged": "2026-11-16T18:14",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-11-16T10:14",
+     "comment": "Please add a test for the timeout path.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2424",
+   "title": "Ship velocity rule in shadow mode (9)",
+   "author": "sana",
+   "topic": "fraud-rules",
+   "created": "2026-08-12T06:40",
+   "merged": "2026-08-12T09:40",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-08-11T20:40",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2425",
+   "title": "Handle UPI intent return on Android 14 (1)",
+   "author": "pooja",
+   "topic": "upi-intent",
+   "created": "2026-07-10T12:03",
+   "merged": "2026-07-10T15:03",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-07-10T03:03",
+     "comment": "Move this constant to config.",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2426",
+   "title": "Ship velocity rule in shadow mode (2)",
+   "author": "farah",
+   "topic": "fraud-rules",
+   "created": "2026-10-20T15:51",
+   "merged": "2026-10-20T18:51",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "ananya",
+     "ts": "2026-10-20T07:51",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2427",
+   "title": "Per-BIN capture windows [0]",
+   "author": "priya",
+   "topic": "capture",
+   "created": "2026-11-10T08:43",
+   "merged": "2026-11-10T11:43",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-09-02T15:42",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2428",
+   "title": "Fix duplicate partial refund rows in merchant report [1]",
+   "author": "siddharth",
+   "topic": "refunds",
+   "created": "2026-10-02T07:33",
+   "merged": "2026-10-02T10:33",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-09-22T15:12",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2429",
+   "title": "Auto-contest low-value chargebacks [2]",
+   "author": "lakshmi",
+   "topic": "chargebacks",
+   "created": "2026-07-06T09:08",
+   "merged": "2026-07-06T12:08",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-12-10T09:51",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2430",
+   "title": "Fix duplicate partial refund rows in merchant report [3]",
+   "author": "priya",
+   "topic": "refunds",
+   "created": "2026-09-07T15:17",
+   "merged": "2026-09-07T18:17",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-12-07T10:16",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2431",
+   "title": "Handle UPI intent return on Android 14 [4]",
+   "author": "karthik",
+   "topic": "upi-intent",
+   "created": "2026-10-20T09:02",
+   "merged": "2026-10-20T12:02",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-07-29T13:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2432",
+   "title": "Reuse idempotency key across refund retries [5]",
+   "author": "siddharth",
+   "topic": "idempotency",
+   "created": "2026-07-31T06:38",
+   "merged": "2026-07-31T09:38",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-07-22T16:37",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2433",
+   "title": "Reuse idempotency key across refund retries [6]",
+   "author": "yusuf",
+   "topic": "idempotency",
+   "created": "2026-10-21T07:32",
+   "merged": "2026-10-21T10:32",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-09-14T15:36",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2434",
+   "title": "Read balances from ledger_entries in wallet API [7]",
+   "author": "neha",
+   "topic": "ledger",
+   "created": "2026-09-01T07:47",
+   "merged": "2026-09-01T10:47",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-12-04T18:14",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2435",
+   "title": "Round cart totals once on mobile [8]",
+   "author": "siddharth",
+   "topic": "cart",
+   "created": "2026-08-21T14:45",
+   "merged": "2026-08-21T17:45",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-10-26T17:19",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2436",
+   "title": "Restore order_items prefetch on checkout [9]",
+   "author": "pooja",
+   "topic": "latency",
+   "created": "2026-10-29T10:01",
+   "merged": "2026-10-29T13:01",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-09-24T12:12",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2437",
+   "title": "Handle UPI intent return on Android 14 [10]",
+   "author": "lakshmi",
+   "topic": "upi-intent",
+   "created": "2026-10-07T15:25",
+   "merged": "2026-10-07T18:25",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-09-29T11:55",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2438",
+   "title": "Per-BIN capture windows [11]",
+   "author": "harsh",
+   "topic": "capture",
+   "created": "2026-11-20T11:31",
+   "merged": "2026-11-20T14:31",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-09-11T12:18",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2439",
+   "title": "Match recon on settlement_date [12]",
+   "author": "priya",
+   "topic": "reconciliation",
+   "created": "2026-07-06T08:35",
+   "merged": "2026-07-06T11:35",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-12-03T14:28",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2440",
+   "title": "Fix duplicate partial refund rows in merchant report [13]",
+   "author": "ritu",
+   "topic": "refunds",
+   "created": "2026-11-10T12:53",
+   "merged": "2026-11-10T15:53",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-09-29T10:33",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2441",
+   "title": "Auto-contest low-value chargebacks [14]",
+   "author": "harsh",
+   "topic": "chargebacks",
+   "created": "2026-10-15T11:42",
+   "merged": "2026-10-15T14:42",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-08-05T12:39",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2442",
+   "title": "Add issuer split to auth dashboard [15]",
+   "author": "pooja",
+   "topic": "dashboards",
+   "created": "2026-09-09T14:06",
+   "merged": "2026-09-09T17:06",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-09-07T11:26",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2443",
+   "title": "Fix duplicate partial refund rows in merchant report [16]",
+   "author": "karthik",
+   "topic": "refunds",
+   "created": "2026-10-14T14:37",
+   "merged": "2026-10-14T17:37",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-11-05T15:36",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2444",
+   "title": "Round cart totals once on mobile [17]",
+   "author": "meera",
+   "topic": "cart",
+   "created": "2026-09-10T15:38",
+   "merged": "2026-09-10T18:38",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-10-06T16:44",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2445",
+   "title": "Read balances from ledger_entries in wallet API [18]",
+   "author": "sana",
+   "topic": "ledger",
+   "created": "2026-09-29T10:22",
+   "merged": "2026-09-29T13:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-11-12T17:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2446",
+   "title": "Auto-contest low-value chargebacks [19]",
+   "author": "anjali",
+   "topic": "chargebacks",
+   "created": "2026-09-21T06:50",
+   "merged": "2026-09-21T09:50",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-10-06T16:19",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2447",
+   "title": "Handle UPI intent return on Android 14 [20]",
+   "author": "nikhil",
+   "topic": "upi-intent",
+   "created": "2026-09-16T08:27",
+   "merged": "2026-09-16T11:27",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-11-26T12:05",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2448",
+   "title": "Per-BIN capture windows [21]",
+   "author": "farah",
+   "topic": "capture",
+   "created": "2026-12-03T09:20",
+   "merged": "2026-12-03T12:20",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-07-03T09:03",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2449",
+   "title": "Refresh apple-app-site-association paths [22]",
+   "author": "dev",
+   "topic": "deep-links",
+   "created": "2026-11-05T10:58",
+   "merged": "2026-11-05T13:58",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-10-20T17:52",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2450",
+   "title": "Ship velocity rule in shadow mode [23]",
+   "author": "lakshmi",
+   "topic": "fraud-rules",
+   "created": "2026-10-19T12:29",
+   "merged": "2026-10-19T15:29",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-11-30T14:28",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2451",
+   "title": "Auto-contest low-value chargebacks [24]",
+   "author": "zoya",
+   "topic": "chargebacks",
+   "created": "2026-11-12T09:06",
+   "merged": "2026-11-12T12:06",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-11-06T15:41",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2452",
+   "title": "Refresh apple-app-site-association paths [25]",
+   "author": "yusuf",
+   "topic": "deep-links",
+   "created": "2026-08-18T12:31",
+   "merged": "2026-08-18T15:31",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-10-21T18:57",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2453",
+   "title": "Per-BIN capture windows [26]",
+   "author": "vikram",
+   "topic": "capture",
+   "created": "2026-11-13T07:10",
+   "merged": "2026-11-13T10:10",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-10-02T10:52",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2454",
+   "title": "Handle UPI intent return on Android 14 [27]",
+   "author": "neha",
+   "topic": "upi-intent",
+   "created": "2026-08-14T07:41",
+   "merged": "2026-08-14T10:41",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-10-16T11:33",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2455",
+   "title": "Add issuer split to auth dashboard [28]",
+   "author": "neha",
+   "topic": "dashboards",
+   "created": "2026-08-18T12:11",
+   "merged": "2026-08-18T15:11",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-12-09T18:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2456",
+   "title": "Per-BIN capture windows [29]",
+   "author": "karthik",
+   "topic": "capture",
+   "created": "2026-11-23T06:44",
+   "merged": "2026-11-23T09:44",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-07-03T09:19",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2457",
+   "title": "Ship velocity rule in shadow mode [30]",
+   "author": "ishaan",
+   "topic": "fraud-rules",
+   "created": "2026-11-19T06:58",
+   "merged": "2026-11-19T09:58",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-07-08T12:11",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2458",
+   "title": "Match recon on settlement_date [31]",
+   "author": "omar",
+   "topic": "reconciliation",
+   "created": "2026-11-19T15:17",
+   "merged": "2026-11-19T18:17",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-11-25T12:26",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2459",
+   "title": "Load 2026 holiday calendar for settlement cutoffs [32]",
+   "author": "pooja",
+   "topic": "settlement",
+   "created": "2026-08-07T08:33",
+   "merged": "2026-08-07T11:33",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-07-08T10:04",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2460",
+   "title": "Handle UPI intent return on Android 14 [33]",
+   "author": "nikhil",
+   "topic": "upi-intent",
+   "created": "2026-11-03T13:39",
+   "merged": "2026-11-03T16:39",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-07-16T09:43",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2461",
+   "title": "Per-BIN capture windows [34]",
+   "author": "vikram",
+   "topic": "capture",
+   "created": "2026-08-06T09:22",
+   "merged": "2026-08-06T12:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-08-13T09:17",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2462",
+   "title": "Load 2026 holiday calendar for settlement cutoffs [35]",
+   "author": "siddharth",
+   "topic": "settlement",
+   "created": "2026-11-27T07:22",
+   "merged": "2026-11-27T10:22",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-12-07T15:01",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2463",
+   "title": "Verify webhook signatures on raw body [36]",
+   "author": "priya",
+   "topic": "webhooks",
+   "created": "2026-11-27T06:28",
+   "merged": "2026-11-27T09:28",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-08-31T12:14",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2464",
+   "title": "Reuse idempotency key across refund retries [37]",
+   "author": "priya",
+   "topic": "idempotency",
+   "created": "2026-08-14T11:00",
+   "merged": "2026-08-14T14:00",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-09-16T15:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2465",
+   "title": "Restore order_items prefetch on checkout [38]",
+   "author": "dev",
+   "topic": "latency",
+   "created": "2026-09-01T12:43",
+   "merged": "2026-09-01T15:43",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-10-14T13:25",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2466",
+   "title": "Restore order_items prefetch on checkout [39]",
+   "author": "ishaan",
+   "topic": "latency",
+   "created": "2026-07-06T09:05",
+   "merged": "2026-07-06T12:05",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-08-13T14:24",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2467",
+   "title": "Fix duplicate partial refund rows in merchant report [40]",
+   "author": "nikhil",
+   "topic": "refunds",
+   "created": "2026-10-01T07:21",
+   "merged": "2026-10-01T10:21",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-09-24T15:41",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2468",
+   "title": "Load 2026 holiday calendar for settlement cutoffs [41]",
+   "author": "tara",
+   "topic": "settlement",
+   "created": "2026-09-28T14:15",
+   "merged": "2026-09-28T17:15",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-08-18T16:18",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2469",
+   "title": "Verify webhook signatures on raw body [42]",
+   "author": "rahul",
+   "topic": "webhooks",
+   "created": "2026-10-20T06:17",
+   "merged": "2026-10-20T09:17",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-08-31T11:05",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2470",
+   "title": "Read balances from ledger_entries in wallet API [43]",
+   "author": "aditi",
+   "topic": "ledger",
+   "created": "2026-11-17T08:35",
+   "merged": "2026-11-17T11:35",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-10-28T12:10",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2471",
+   "title": "Per-BIN capture windows [44]",
+   "author": "rahul",
+   "topic": "capture",
+   "created": "2026-08-25T12:24",
+   "merged": "2026-08-25T15:24",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-09-15T16:32",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2472",
+   "title": "Verify webhook signatures on raw body [45]",
+   "author": "aditi",
+   "topic": "webhooks",
+   "created": "2026-08-03T10:38",
+   "merged": "2026-08-03T13:38",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-09-02T15:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2473",
+   "title": "Verify webhook signatures on raw body [46]",
+   "author": "lakshmi",
+   "topic": "webhooks",
+   "created": "2026-11-09T07:34",
+   "merged": "2026-11-09T10:34",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-10-07T09:42",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2474",
+   "title": "Refresh apple-app-site-association paths [47]",
+   "author": "ishaan",
+   "topic": "deep-links",
+   "created": "2026-08-07T10:00",
+   "merged": "2026-08-07T13:00",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-07-23T11:49",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2475",
+   "title": "Per-BIN capture windows [48]",
+   "author": "harsh",
+   "topic": "capture",
+   "created": "2026-08-18T07:04",
+   "merged": "2026-08-18T10:04",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-11-06T13:12",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2476",
+   "title": "Ship velocity rule in shadow mode [49]",
+   "author": "tara",
+   "topic": "fraud-rules",
+   "created": "2026-09-18T07:14",
+   "merged": "2026-09-18T10:14",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-09-11T14:25",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2477",
+   "title": "Match recon on settlement_date [50]",
+   "author": "sana",
+   "topic": "reconciliation",
+   "created": "2026-12-08T08:59",
+   "merged": "2026-12-08T11:59",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-07-08T14:43",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2478",
+   "title": "Ship velocity rule in shadow mode [51]",
+   "author": "ritu",
+   "topic": "fraud-rules",
+   "created": "2026-09-28T12:01",
+   "merged": "2026-09-28T15:01",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-09-02T15:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2479",
+   "title": "Load 2026 holiday calendar for settlement cutoffs [52]",
+   "author": "siddharth",
+   "topic": "settlement",
+   "created": "2026-07-30T10:58",
+   "merged": "2026-07-30T13:58",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "meera",
+     "ts": "2026-10-12T09:38",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2480",
+   "title": "Round cart totals once on mobile [53]",
+   "author": "nikhil",
+   "topic": "cart",
+   "created": "2026-08-20T10:09",
+   "merged": "2026-08-20T13:09",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-11-19T13:40",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2481",
+   "title": "Reuse idempotency key across refund retries [54]",
+   "author": "siddharth",
+   "topic": "idempotency",
+   "created": "2026-08-28T15:31",
+   "merged": "2026-08-28T18:31",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-10-20T18:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2482",
+   "title": "Load 2026 holiday calendar for settlement cutoffs [55]",
+   "author": "zoya",
+   "topic": "settlement",
+   "created": "2026-11-27T15:44",
+   "merged": "2026-11-27T18:44",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-09-01T10:02",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2483",
+   "title": "Verify webhook signatures on raw body [56]",
+   "author": "farah",
+   "topic": "webhooks",
+   "created": "2026-07-23T12:44",
+   "merged": "2026-07-23T15:44",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-08-26T13:33",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2484",
+   "title": "Per-BIN capture windows [57]",
+   "author": "tara",
+   "topic": "capture",
+   "created": "2026-10-22T11:44",
+   "merged": "2026-10-22T14:44",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "sana",
+     "ts": "2026-07-14T12:27",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2485",
+   "title": "Handle UPI intent return on Android 14 [58]",
+   "author": "ritu",
+   "topic": "upi-intent",
+   "created": "2026-11-03T09:02",
+   "merged": "2026-11-03T12:02",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "rohit",
+     "ts": "2026-08-14T17:10",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  },
+  {
+   "id": "!2486",
+   "title": "Verify webhook signatures on raw body [59]",
+   "author": "siddharth",
+   "topic": "webhooks",
+   "created": "2026-11-17T10:15",
+   "merged": "2026-11-17T13:15",
+   "work_item": null,
+   "reviews": [
+    {
+     "by": "karthik",
+     "ts": "2026-08-13T14:22",
+     "comment": "LGTM",
+     "caught": false
+    }
+   ]
+  }
+ ],
+ "work_items": [
+  {
+   "id": "WI-4401",
+   "title": "Refund retry: reuse idempotency key",
+   "assignee": "rohit",
+   "topic": "idempotency",
+   "closed": "2026-09-14T12:06",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4402",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-09-23T04:39",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4403",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "rohit",
+   "topic": "webhooks",
+   "closed": "2026-10-06T16:52",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4404",
+   "title": "Refund retry: part 2",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-08-24T09:05",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4405",
+   "title": "Refund retry: part 3",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-10-20T15:04",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4406",
+   "title": "Refund retry: part 4",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-08-31T10:35",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4407",
+   "title": "Refund retry: part 5",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-07-16T18:07",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4408",
+   "title": "Refund retry: part 6",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-08-27T18:03",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4409",
+   "title": "Refund retry: part 7",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-11-25T18:25",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4410",
+   "title": "Refund retry: part 8",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-07-13T12:02",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4411",
+   "title": "Refund retry: part 9",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-11-20T11:18",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4412",
+   "title": "Refund retry: part 10",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-10-16T11:34",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4413",
+   "title": "Refund retry: part 11",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-07-31T18:19",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4414",
+   "title": "Refund retry: part 12",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-07-27T18:36",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4415",
+   "title": "Refund retry: part 13",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-12-11T12:23",
+   "feature": "Refund retry"
+  },
+  {
+   "id": "WI-4416",
+   "title": "Match recon on settlement_date",
+   "assignee": "siddharth",
+   "topic": "reconciliation",
+   "closed": "2026-10-03T03:34",
+   "feature": null
+  },
+  {
+   "id": "WI-4417",
+   "title": "Per-BIN capture windows",
+   "assignee": "sana",
+   "topic": "capture",
+   "closed": "2026-07-31T22:51",
+   "feature": null
+  },
+  {
+   "id": "WI-4418",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "zoya",
+   "topic": "settlement",
+   "closed": "2026-09-29T15:39",
+   "feature": null
+  },
+  {
+   "id": "WI-4419",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "harsh",
+   "topic": "chargebacks",
+   "closed": "2026-11-26T12:44",
+   "feature": null
+  },
+  {
+   "id": "WI-4420",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "meera",
+   "topic": "settlement",
+   "closed": "2026-08-04T08:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4421",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "rahul",
+   "topic": "webhooks",
+   "closed": "2026-11-03T14:33",
+   "feature": null
+  },
+  {
+   "id": "WI-4422",
+   "title": "Per-BIN capture windows",
+   "assignee": "farah",
+   "topic": "capture",
+   "closed": "2026-07-16T02:26",
+   "feature": null
+  },
+  {
+   "id": "WI-4423",
+   "title": "Handle UPI intent return on Android 14",
+   "assignee": "pooja",
+   "topic": "upi-intent",
+   "closed": "2026-10-22T11:14",
+   "feature": null
+  },
+  {
+   "id": "WI-4424",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "lakshmi",
+   "topic": "settlement",
+   "closed": "2026-10-05T17:06",
+   "feature": null
+  },
+  {
+   "id": "WI-4425",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "sana",
+   "topic": "settlement",
+   "closed": "2026-09-20T03:34",
+   "feature": null
+  },
+  {
+   "id": "WI-4426",
+   "title": "Reuse idempotency key across refund retries",
+   "assignee": "sana",
+   "topic": "idempotency",
+   "closed": "2026-10-02T22:07",
+   "feature": null
+  },
+  {
+   "id": "WI-4427",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "nikhil",
+   "topic": "webhooks",
+   "closed": "2026-08-22T08:36",
+   "feature": null
+  },
+  {
+   "id": "WI-4428",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "harsh",
+   "topic": "chargebacks",
+   "closed": "2026-10-24T22:31",
+   "feature": null
+  },
+  {
+   "id": "WI-4429",
+   "title": "Per-BIN capture windows",
+   "assignee": "nikhil",
+   "topic": "capture",
+   "closed": "2026-07-03T15:07",
+   "feature": null
+  },
+  {
+   "id": "WI-4430",
+   "title": "Handle UPI intent return on Android 14",
+   "assignee": "tara",
+   "topic": "upi-intent",
+   "closed": "2026-10-21T21:38",
+   "feature": null
+  },
+  {
+   "id": "WI-4431",
+   "title": "Reuse idempotency key across refund retries",
+   "assignee": "meera",
+   "topic": "idempotency",
+   "closed": "2026-10-30T02:05",
+   "feature": null
+  },
+  {
+   "id": "WI-4432",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "assignee": "rohit",
+   "topic": "refunds",
+   "closed": "2026-11-12T18:44",
+   "feature": null
+  },
+  {
+   "id": "WI-4433",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "omar",
+   "topic": "webhooks",
+   "closed": "2026-10-17T22:36",
+   "feature": null
+  },
+  {
+   "id": "WI-4434",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "assignee": "vikram",
+   "topic": "refunds",
+   "closed": "2026-10-31T04:53",
+   "feature": null
+  },
+  {
+   "id": "WI-4435",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "lakshmi",
+   "topic": "chargebacks",
+   "closed": "2026-07-17T00:18",
+   "feature": null
+  },
+  {
+   "id": "WI-4436",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "omar",
+   "topic": "chargebacks",
+   "closed": "2026-10-22T20:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4437",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "siddharth",
+   "topic": "webhooks",
+   "closed": "2026-10-03T07:49",
+   "feature": null
+  },
+  {
+   "id": "WI-4438",
+   "title": "Per-BIN capture windows",
+   "assignee": "priya",
+   "topic": "capture",
+   "closed": "2026-10-09T03:41",
+   "feature": null
+  },
+  {
+   "id": "WI-4439",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "yusuf",
+   "topic": "chargebacks",
+   "closed": "2026-09-07T14:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4440",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "harsh",
+   "topic": "settlement",
+   "closed": "2026-10-17T01:45",
+   "feature": null
+  },
+  {
+   "id": "WI-4441",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "aditi",
+   "topic": "settlement",
+   "closed": "2026-08-22T01:57",
+   "feature": null
+  },
+  {
+   "id": "WI-4442",
+   "title": "Read balances from ledger_entries in wallet API",
+   "assignee": "meera",
+   "topic": "ledger",
+   "closed": "2026-07-11T02:35",
+   "feature": null
+  },
+  {
+   "id": "WI-4443",
+   "title": "Handle UPI intent return on Android 14",
+   "assignee": "siddharth",
+   "topic": "upi-intent",
+   "closed": "2026-09-18T14:30",
+   "feature": null
+  },
+  {
+   "id": "WI-4444",
+   "title": "Reuse idempotency key across refund retries",
+   "assignee": "ritu",
+   "topic": "idempotency",
+   "closed": "2026-08-03T13:35",
+   "feature": null
+  },
+  {
+   "id": "WI-4445",
+   "title": "Match recon on settlement_date",
+   "assignee": "rahul",
+   "topic": "reconciliation",
+   "closed": "2026-09-15T01:43",
+   "feature": null
+  },
+  {
+   "id": "WI-4446",
+   "title": "Per-BIN capture windows",
+   "assignee": "farah",
+   "topic": "capture",
+   "closed": "2026-07-10T05:28",
+   "feature": null
+  },
+  {
+   "id": "WI-4447",
+   "title": "Read balances from ledger_entries in wallet API",
+   "assignee": "sana",
+   "topic": "ledger",
+   "closed": "2026-07-03T19:29",
+   "feature": null
+  },
+  {
+   "id": "WI-4448",
+   "title": "Read balances from ledger_entries in wallet API",
+   "assignee": "rohit",
+   "topic": "ledger",
+   "closed": "2026-11-15T02:06",
+   "feature": null
+  },
+  {
+   "id": "WI-4449",
+   "title": "Reuse idempotency key across refund retries",
+   "assignee": "sana",
+   "topic": "idempotency",
+   "closed": "2026-11-10T09:32",
+   "feature": null
+  },
+  {
+   "id": "WI-4450",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "yusuf",
+   "topic": "webhooks",
+   "closed": "2026-07-28T23:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4451",
+   "title": "Match recon on settlement_date",
+   "assignee": "pooja",
+   "topic": "reconciliation",
+   "closed": "2026-11-06T18:39",
+   "feature": null
+  },
+  {
+   "id": "WI-4452",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "aditi",
+   "topic": "webhooks",
+   "closed": "2026-11-06T04:26",
+   "feature": null
+  },
+  {
+   "id": "WI-4453",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "vikram",
+   "topic": "webhooks",
+   "closed": "2026-09-17T16:40",
+   "feature": null
+  },
+  {
+   "id": "WI-4454",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "siddharth",
+   "topic": "settlement",
+   "closed": "2026-11-11T09:02",
+   "feature": null
+  },
+  {
+   "id": "WI-4455",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "lakshmi",
+   "topic": "webhooks",
+   "closed": "2026-10-27T18:13",
+   "feature": null
+  },
+  {
+   "id": "WI-4456",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "yusuf",
+   "topic": "settlement",
+   "closed": "2026-08-05T00:03",
+   "feature": null
+  },
+  {
+   "id": "WI-4457",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "aditi",
+   "topic": "chargebacks",
+   "closed": "2026-08-10T12:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4458",
+   "title": "Read balances from ledger_entries in wallet API",
+   "assignee": "rohit",
+   "topic": "ledger",
+   "closed": "2026-07-22T00:20",
+   "feature": null
+  },
+  {
+   "id": "WI-4459",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "harsh",
+   "topic": "settlement",
+   "closed": "2026-09-03T08:43",
+   "feature": null
+  },
+  {
+   "id": "WI-4460",
+   "title": "Fix duplicate partial refund rows in merchant report",
+   "assignee": "anjali",
+   "topic": "refunds",
+   "closed": "2026-11-20T00:53",
+   "feature": null
+  },
+  {
+   "id": "WI-4461",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "anjali",
+   "topic": "chargebacks",
+   "closed": "2026-11-03T05:12",
+   "feature": null
+  },
+  {
+   "id": "WI-4462",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "aditi",
+   "topic": "latency",
+   "closed": "2026-08-28T01:30",
+   "feature": null
+  },
+  {
+   "id": "WI-4463",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "harsh",
+   "topic": "latency",
+   "closed": "2026-07-25T12:35",
+   "feature": null
+  },
+  {
+   "id": "WI-4464",
+   "title": "Per-BIN capture windows",
+   "assignee": "dev",
+   "topic": "capture",
+   "closed": "2026-11-07T17:49",
+   "feature": null
+  },
+  {
+   "id": "WI-4465",
+   "title": "Round cart totals once on mobile",
+   "assignee": "anjali",
+   "topic": "cart",
+   "closed": "2026-07-07T15:36",
+   "feature": null
+  },
+  {
+   "id": "WI-4466",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "omar",
+   "topic": "latency",
+   "closed": "2026-10-29T18:33",
+   "feature": null
+  },
+  {
+   "id": "WI-4467",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "harsh",
+   "topic": "latency",
+   "closed": "2026-09-16T15:11",
+   "feature": null
+  },
+  {
+   "id": "WI-4468",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "tara",
+   "topic": "latency",
+   "closed": "2026-11-28T08:42",
+   "feature": null
+  },
+  {
+   "id": "WI-4469",
+   "title": "Round cart totals once on mobile",
+   "assignee": "rohit",
+   "topic": "cart",
+   "closed": "2026-09-11T11:15",
+   "feature": null
+  },
+  {
+   "id": "WI-4470",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "yusuf",
+   "topic": "latency",
+   "closed": "2026-09-18T12:36",
+   "feature": null
+  },
+  {
+   "id": "WI-4471",
+   "title": "Per-BIN capture windows",
+   "assignee": "siddharth",
+   "topic": "capture",
+   "closed": "2026-08-29T09:32",
+   "feature": null
+  },
+  {
+   "id": "WI-4472",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "anjali",
+   "topic": "latency",
+   "closed": "2026-07-30T08:24",
+   "feature": null
+  },
+  {
+   "id": "WI-4473",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "sana",
+   "topic": "latency",
+   "closed": "2026-09-24T17:14",
+   "feature": null
+  },
+  {
+   "id": "WI-4474",
+   "title": "Round cart totals once on mobile",
+   "assignee": "rahul",
+   "topic": "cart",
+   "closed": "2026-09-22T19:52",
+   "feature": null
+  },
+  {
+   "id": "WI-4475",
+   "title": "Round cart totals once on mobile",
+   "assignee": "farah",
+   "topic": "cart",
+   "closed": "2026-09-10T11:05",
+   "feature": null
+  },
+  {
+   "id": "WI-4476",
+   "title": "Restore order_items prefetch on checkout",
+   "assignee": "tara",
+   "topic": "latency",
+   "closed": "2026-09-04T22:04",
+   "feature": null
+  },
+  {
+   "id": "WI-4477",
+   "title": "Round cart totals once on mobile",
+   "assignee": "nikhil",
+   "topic": "cart",
+   "closed": "2026-12-04T08:53",
+   "feature": null
+  },
+  {
+   "id": "WI-4478",
+   "title": "Round cart totals once on mobile",
+   "assignee": "lakshmi",
+   "topic": "cart",
+   "closed": "2026-10-13T22:15",
+   "feature": null
+  },
+  {
+   "id": "WI-4479",
+   "title": "Round cart totals once on mobile",
+   "assignee": "farah",
+   "topic": "cart",
+   "closed": "2026-12-08T14:43",
+   "feature": null
+  },
+  {
+   "id": "WI-4480",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "aditi",
+   "topic": "chargebacks",
+   "closed": "2026-09-15T19:44",
+   "feature": null
+  },
+  {
+   "id": "WI-4481",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "kabir",
+   "topic": "chargebacks",
+   "closed": "2026-09-12T10:20",
+   "feature": null
+  },
+  {
+   "id": "WI-4482",
+   "title": "Ship velocity rule in shadow mode",
+   "assignee": "lakshmi",
+   "topic": "fraud-rules",
+   "closed": "2026-07-10T17:18",
+   "feature": null
+  },
+  {
+   "id": "WI-4483",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "farah",
+   "topic": "chargebacks",
+   "closed": "2026-08-01T04:20",
+   "feature": null
+  },
+  {
+   "id": "WI-4484",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "pooja",
+   "topic": "chargebacks",
+   "closed": "2026-12-11T20:02",
+   "feature": null
+  },
+  {
+   "id": "WI-4485",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "zoya",
+   "topic": "chargebacks",
+   "closed": "2026-12-02T06:16",
+   "feature": null
+  },
+  {
+   "id": "WI-4486",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "pooja",
+   "topic": "chargebacks",
+   "closed": "2026-11-05T08:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4487",
+   "title": "Match recon on settlement_date",
+   "assignee": "lakshmi",
+   "topic": "reconciliation",
+   "closed": "2026-08-13T03:14",
+   "feature": null
+  },
+  {
+   "id": "WI-4488",
+   "title": "Add issuer split to auth dashboard",
+   "assignee": "ritu",
+   "topic": "dashboards",
+   "closed": "2026-11-23T18:31",
+   "feature": null
+  },
+  {
+   "id": "WI-4489",
+   "title": "Add issuer split to auth dashboard",
+   "assignee": "farah",
+   "topic": "dashboards",
+   "closed": "2026-07-03T18:28",
+   "feature": null
+  },
+  {
+   "id": "WI-4490",
+   "title": "Add issuer split to auth dashboard",
+   "assignee": "rahul",
+   "topic": "dashboards",
+   "closed": "2026-08-15T03:36",
+   "feature": null
+  },
+  {
+   "id": "WI-4491",
+   "title": "Match recon on settlement_date",
+   "assignee": "priya",
+   "topic": "reconciliation",
+   "closed": "2026-09-17T20:27",
+   "feature": null
+  },
+  {
+   "id": "WI-4492",
+   "title": "Handle UPI intent return on Android 14",
+   "assignee": "anjali",
+   "topic": "upi-intent",
+   "closed": "2026-12-13T04:55",
+   "feature": null
+  },
+  {
+   "id": "WI-4493",
+   "title": "Refresh apple-app-site-association paths",
+   "assignee": "meera",
+   "topic": "deep-links",
+   "closed": "2026-11-10T14:35",
+   "feature": null
+  },
+  {
+   "id": "WI-4494",
+   "title": "Refresh apple-app-site-association paths",
+   "assignee": "dev",
+   "topic": "deep-links",
+   "closed": "2026-10-24T21:33",
+   "feature": null
+  },
+  {
+   "id": "WI-4495",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "harsh",
+   "topic": "webhooks",
+   "closed": "2026-11-01T07:18",
+   "feature": null
+  },
+  {
+   "id": "WI-4496",
+   "title": "Verify webhook signatures on raw body",
+   "assignee": "sana",
+   "topic": "webhooks",
+   "closed": "2026-12-10T14:14",
+   "feature": null
+  },
+  {
+   "id": "WI-4497",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "nikhil",
+   "topic": "settlement",
+   "closed": "2026-09-29T10:02",
+   "feature": null
+  },
+  {
+   "id": "WI-4498",
+   "title": "Load 2026 holiday calendar for settlement cutoffs",
+   "assignee": "sana",
+   "topic": "settlement",
+   "closed": "2026-07-11T21:25",
+   "feature": null
+  },
+  {
+   "id": "WI-4499",
+   "title": "Auto-contest low-value chargebacks",
+   "assignee": "harsh",
+   "topic": "chargebacks",
+   "closed": "2026-07-31T18:35",
+   "feature": null
+  },
+  {
+   "id": "WI-4500",
+   "title": "Add issuer split to auth dashboard",
+   "assignee": "yusuf",
+   "topic": "dashboards",
+   "closed": "2026-12-09T23:07",
+   "feature": null
+  },
+  {
+   "id": "WI-4501",
+   "title": "Settlement cutoff config",
+   "assignee": "ananya",
+   "topic": "ledger",
+   "closed": "2026-07-28T17:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4502",
+   "title": "Ledger export v2",
+   "assignee": "ananya",
+   "topic": "ledger",
+   "closed": "2026-09-02T17:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4503",
+   "title": "Payout batching",
+   "assignee": "ananya",
+   "topic": "ledger",
+   "closed": "2026-10-15T17:00",
+   "feature": null
+  },
+  {
+   "id": "WI-4504",
+   "title": "Refund report filters",
+   "assignee": "ananya",
+   "topic": "ledger",
+   "closed": "2026-11-24T17:00",
+   "feature": null
+  }
+ ],
+ "incidents": [
+  {
+   "id": "INC-339",
+   "title": "Checkout p95 latency at 9s during the Diwali sale",
+   "service": "payments-api",
+   "severity": "Sev 1",
+   "opened": "2026-11-08T01:58",
+   "resolved": "2026-11-08T02:51",
+   "acknowledged_by": "karthik",
+   "resolved_by": "ananya",
+   "fix": "Added a composite index on ledger_entries(merchant_id, created_at); p95 back to 380 ms."
+  },
+  {
+   "id": "INC-312",
+   "title": "Webhook delivery delays for one acquirer",
+   "service": "webhooks",
+   "severity": "Sev 3",
+   "opened": "2026-10-02T14:10",
+   "resolved": "2026-10-02T15:05",
+   "acknowledged_by": "rohit",
+   "resolved_by": "karthik",
+   "fix": "Raised consumer concurrency from 4 to 12."
+  }
+ ],
+ "docs": [
+  {
+   "id": "DOC-77",
+   "title": "Payments service: your first week",
+   "author": "ananya",
+   "created": "2026-07-20T18:40",
+   "views": [
+    {
+     "by": "priya",
+     "ts": "2026-08-03T11:00"
+    },
+    {
+     "by": "tara",
+     "ts": "2026-10-05T11:00"
+    },
+    {
+     "by": "dev",
+     "ts": "2026-09-07T11:00"
+    },
+    {
+     "by": "kabir",
+     "ts": "2026-11-03T11:00"
+    },
+    {
+     "by": "ishaan",
+     "ts": "2026-08-20T11:00"
+    }
+   ]
+  },
+  {
+   "id": "DOC-81",
+   "title": "Checkout on-call runbook",
+   "author": "meera",
+   "created": "2026-08-11T12:00",
+   "views": [
+    {
+     "by": "dev",
+     "ts": "2026-09-09T10:00"
+    }
+   ]
+  }
+ ],
+ "review_on_file": {
+  "person": "ananya",
+  "closed_items": 4,
+  "rating": "Meets expectations",
+  "manager_note": "Things were smooth this half. Would like to see more visible impact."
+ }
+}
