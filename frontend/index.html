@@ -4,136 +4,155 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Credit Ledger</title>
-<meta name="claude:search" content="An interactive hackathon demo of an agentic AI that finds an employee's invisible work and proves its impact. Viewers run four agents, watch contributions get entered and highlighted in a ledger, open the evidence for each entry, share a contribution statement and see an anonymous team help network. Styled like a green accounting ledger book with red margin lines. Uses synthetic data.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%23E3ECDD%22/%3E%3Cpath d=%22M4 0v16M6 0v16%22 stroke=%22%23B8322A%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="An interactive hackathon demo of an agentic AI that finds an employee's invisible work and proves its impact. Viewers run four agents, watch contributions get entered and highlighted in a ledger, open the evidence for each entry, share a contribution statement and see an anonymous team help network. Charcoal and yellow corporate styling with bold sans-serif type. Uses synthetic data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%232E2E38%22/%3E%3Crect x=%223%22 y=%227%22 width=%2210%22 height=%224%22 fill=%22%23FFE600%22/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="sheet">
-  <header class="mast">
-    <h1 class="title">Credit Ledger</h1>
-    <p class="sub">Contributions of <span data-bind="name">Ananya Rao</span>, <span data-bind="team">Payments</span> team, July to December 2026</p>
-    <p class="synthetic">A demo on synthetic data. Every person and event in it is invented.</p>
-  </header>
-
-  <nav class="tabs" aria-label="Chapters">
-    <button class="tab" data-go="1" aria-current="page"><span class="tab-n">I</span><span class="tab-t">The review on file</span></button>
-    <button class="tab" data-go="2"><span class="tab-n">II</span><span class="tab-t">The agents at work</span></button>
-    <button class="tab" data-go="3"><span class="tab-n">III</span><span class="tab-t">The statement</span></button>
-    <button class="tab" data-go="4"><span class="tab-n">IV</span><span class="tab-t">The team</span></button>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="name">Credit Ledger</span>
+    <span class="tag">Agentic AI concept, internal hackathon</span>
+  </div>
+  <nav class="steps" aria-label="Demo steps">
+    <button class="tab" data-go="1" aria-current="page"><span class="n">1</span>Review on file</button>
+    <button class="tab" data-go="2"><span class="n">2</span>Agents at work</button>
+    <button class="tab" data-go="3"><span class="n">3</span>Statement</button>
+    <button class="tab" data-go="4"><span class="n">4</span>Team view</button>
   </nav>
+</header>
 
-  <main>
-    <!-- I -->
-    <section class="chapter" data-ch="1" aria-labelledby="h1">
-      <h2 id="h1" class="ch-title">The review on file</h2>
-      <div class="form" role="group" aria-label="Performance review record">
-        <div class="form-head">
-          <span>Performance review, H2 2026</span>
-          <span>Form PR-2</span>
+<main>
+  <!-- 1 -->
+  <section class="chapter" data-ch="1" aria-labelledby="h1">
+    <div class="band">
+      <div class="wrap hero">
+        <div class="hero-text">
+          <p class="kicker"><span data-bind="name">Ananya Rao</span>, <span data-bind="team">Payments</span> team, H2 2026 review</p>
+          <h1 id="h1" class="h-xl">The review system sees <span class="y" data-bind="closed">4</span> closed items. It misses everything else.</h1>
+          <p class="lead">Six months of answering colleagues, reviewing code and fixing a 2 am outage left no ticket, so none of it is on this form. Four AI agents will now read those work signals and record only what they can prove.</p>
+          <button class="btn" data-action="run">Run the agents</button>
+          <p class="note">Synthetic data. Every person and event in this demo is invented.</p>
         </div>
-        <div class="form-grid">
-          <div class="field"><span class="lbl">Employee</span><span class="val" data-bind="name">Ananya Rao</span></div>
-          <div class="field"><span class="lbl">Reviewer</span><span class="val" data-bind="manager">Arjun Das</span></div>
-          <div class="field"><span class="lbl">Work items closed</span><span class="val big" data-bind="closed">4</span></div>
-          <div class="field"><span class="lbl">Rating</span><span class="val" data-bind="rating">Meets expectations</span></div>
-          <div class="field wide"><span class="lbl">Reviewer's note</span><span class="val note" data-bind="note"></span></div>
+        <div class="form" role="group" aria-label="Performance review record">
+          <div class="form-head"><span>Performance review</span><span>H2 2026</span></div>
+          <dl class="form-grid">
+            <div><dt>Employee</dt><dd data-bind="name">Ananya Rao</dd></div>
+            <div><dt>Reviewer</dt><dd data-bind="manager">Arjun Das</dd></div>
+            <div><dt>Work items closed</dt><dd class="big" data-bind="closed">4</dd></div>
+            <div><dt>Rating</dt><dd><span class="pill" data-bind="rating">Meets expectations</span></dd></div>
+            <div class="wide"><dt>Reviewer's note</dt><dd class="quote" data-bind="note"></dd></div>
+          </dl>
         </div>
-        <div class="stamp stamp-file" aria-hidden="true" data-bind="rating">Meets expectations</div>
       </div>
-      <p class="lede">Four closed items. That is everything the review system can see about <span data-bind="first">Ananya</span>'s six months.</p>
-      <p class="body">The rest of her work happened in chat threads, code reviews and a 2 am incident call. None of it became a ticket, so none of it is on this form. Four agents will now read those signals and enter what they can prove.</p>
-      <button class="ink-btn" data-action="run">Run the agents</button>
-    </section>
+    </div>
+  </section>
 
-    <!-- II -->
-    <section class="chapter" data-ch="2" aria-labelledby="h2" hidden>
-      <div class="ch-row">
-        <h2 id="h2" class="ch-title">The agents at work</h2>
-        <div class="ch-tools">
-          <button class="link-btn" data-action="replay">Replay</button>
-          <button class="link-btn" data-action="skip">Show the result now</button>
+  <!-- 2 -->
+  <section class="chapter" data-ch="2" aria-labelledby="h2" hidden>
+    <div class="band band-tight">
+      <div class="wrap">
+        <div class="row-between">
+          <h2 id="h2" class="h-lg">Four agents, one question: what can we prove?</h2>
+          <div class="links">
+            <button class="link" data-action="replay">Replay</button>
+            <button class="link" data-action="skip">Show the result now</button>
+          </div>
+        </div>
+        <ol class="pipeline" aria-label="Agent pipeline">
+          <li data-agent="Spotter"><b>Spotter</b><span>Finds moments of help in Teams, DevOps, incidents and docs</span></li>
+          <li data-agent="Linker"><b>Linker</b><span>Follows each one to the outcome it enabled, or drops it</span></li>
+          <li data-agent="Impact"><b>Impact</b><span>Measures people unblocked and hours saved</span></li>
+          <li data-agent="Storyteller"><b>Storyteller</b><span>Writes the statement, a source for every claim</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="wrap work">
+      <div class="book">
+        <table class="ledger">
+          <caption class="sr-only">Contributions recorded by the agents</caption>
+          <colgroup><col class="c-date"><col><col class="c-for"><col class="c-out"></colgroup>
+          <thead><tr><th scope="col">Date</th><th scope="col">Contribution</th><th scope="col">Helped</th><th scope="col">Outcome</th></tr></thead>
+          <tbody><tr class="bf"><td></td><td colspan="2">Already on file in the review system</td><td><span data-bind="closed">4</span> work items</td></tr></tbody>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="book-empty" id="bookEmpty">Contributions appear here as the Linker proves them.</p>
+      </div>
+      <aside class="log" aria-label="Agent log">
+        <div class="log-head"><h3>Agent log</h3><p data-bind="engine"></p></div>
+        <ol class="log-list" id="log" aria-live="polite"></ol>
+      </aside>
+    </div>
+    <div class="band band-kpi">
+      <div class="wrap">
+        <div class="kpis" id="totals" aria-live="polite">
+          <div class="kpi main"><span class="v" data-t="answers_linked">0</span><span class="l">contributions with proof</span></div>
+          <div class="kpi"><span class="v" data-t="people_unblocked">0</span><span class="l">people unblocked</span></div>
+          <div class="kpi"><span class="v" data-t="hours_saved_est">0</span><span class="l">hours saved for them, est.</span></div>
+          <div class="kpi"><span class="v" data-t="reviews">0</span><span class="l">pull requests reviewed</span></div>
+          <div class="kpi"><span class="v" data-t="bugs_stopped">0</span><span class="l">bug stopped in review</span></div>
+          <div class="kpi"><span class="v" data-t="incidents_resolved">0</span><span class="l">Sev 1 incident resolved</span></div>
+          <div class="kpi"><span class="v" data-t="joiners_onboarded">0</span><span class="l">new joiners onboarded</span></div>
+        </div>
+        <div class="next" id="toStatement" hidden>
+          <p>The statement is drafted. Nothing is shared until <span data-bind="first">Ananya</span> reviews it.</p>
+          <button class="btn" data-go="3">Review the statement</button>
         </div>
       </div>
-      <ol class="pipeline" aria-label="Agent pipeline">
-        <li data-agent="Spotter"><b>Spotter</b> finds moments of help</li>
-        <li data-agent="Linker"><b>Linker</b> follows each one to its outcome</li>
-        <li data-agent="Impact"><b>Impact</b> measures what it was worth</li>
-        <li data-agent="Storyteller"><b>Storyteller</b> writes the statement</li>
-      </ol>
-      <div class="work">
-        <div class="book">
-          <table class="ledger">
-            <caption class="sr-only">Contributions entered by the agents</caption>
-            <colgroup><col class="c-date"><col class="c-entry"><col class="c-for"><col class="c-out"></colgroup>
-            <thead><tr><th scope="col">Date</th><th scope="col">Entry</th><th scope="col">For</th><th scope="col">Outcome and proof</th></tr></thead>
-            <tbody id="bf"><tr class="bf"><td></td><td colspan="2">Brought forward from the review system</td><td class="num"><span data-bind="closed">4</span> items</td></tr></tbody>
-            <tbody id="rows"></tbody>
-          </table>
-          <p class="book-empty" id="bookEmpty">Entries appear here as the Linker proves them.</p>
-        </div>
-        <aside class="log" aria-label="Agent log">
-          <h3 class="log-title">Agent log</h3>
-          <p class="log-model" data-bind="engine"></p>
-          <ol class="log-list" id="log" aria-live="polite"></ol>
-        </aside>
-      </div>
-      <div class="totals" id="totals" aria-live="polite">
-        <div class="t-cf"><span>Carried forward, with proof</span><b data-t="answers_linked">0</b><span>entries</span></div>
-        <dl class="t-grid">
-          <div><dt>People unblocked</dt><dd data-t="people_unblocked">0</dd></div>
-          <div><dt>Hours saved for them, est.</dt><dd data-t="hours_saved_est">0</dd></div>
-          <div><dt>Pull requests reviewed</dt><dd data-t="reviews">0</dd></div>
-          <div><dt>Bugs stopped in review</dt><dd data-t="bugs_stopped">0</dd></div>
-          <div><dt>Incidents resolved</dt><dd data-t="incidents_resolved">0</dd></div>
-          <div><dt>New joiners onboarded</dt><dd data-t="joiners_onboarded">0</dd></div>
-        </dl>
-      </div>
-      <div class="next" id="toStatement" hidden>
-        <p>The Storyteller has drafted <span data-bind="first">Ananya</span>'s statement. Nothing is shared until she reviews it.</p>
-        <button class="ink-btn" data-go="3">Read the statement</button>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- III -->
-    <section class="chapter" data-ch="3" aria-labelledby="h3" hidden>
-      <h2 id="h3" class="ch-title">The statement</h2>
-      <div class="compare">
-        <div class="cmp cmp-file"><span class="cmp-n" data-bind="closed">4</span><span class="cmp-l">work items on file</span></div>
-        <div class="cmp cmp-proof"><span class="cmp-n" data-t2="answers_linked">0</span><span class="cmp-l">contributions with proof, helping <b data-t2="people_unblocked">0</b> people</span></div>
+  <!-- 3 -->
+  <section class="chapter" data-ch="3" aria-labelledby="h3" hidden>
+    <div class="band band-tight">
+      <div class="wrap">
+        <h2 id="h3" class="h-lg"><span data-bind="first">Ananya</span>'s statement of contribution</h2>
+        <div class="compare">
+          <div class="cmp cmp-file"><span class="cmp-n" data-bind="closed">4</span><span class="cmp-l">work items the review system saw</span></div>
+          <div class="cmp cmp-proof"><span class="cmp-n" data-t2="answers_linked">0</span><span class="cmp-l">contributions with proof, helping <b data-t2="people_unblocked">0</b> colleagues</span></div>
+        </div>
       </div>
-      <article class="letter">
-        <header class="letter-head">
-          <p class="letter-k">Statement of contribution</p>
-          <p class="letter-who"><span data-bind="name">Ananya Rao</span>, July to December 2026</p>
+    </div>
+    <div class="wrap">
+      <article class="doc">
+        <header class="doc-head">
+          <div><p class="doc-k">Statement of contribution</p><p class="doc-who"><span data-bind="name">Ananya Rao</span>, July to December 2026</p></div>
+          <p class="doc-badge">Every claim linked to its source</p>
         </header>
         <ul class="lines" id="lines"></ul>
-        <footer class="letter-foot">
+        <footer class="doc-foot">
           <p class="hint" id="shareHint">Untick any line to leave it out. Nothing leaves this ledger until you share it.</p>
-          <button class="ink-btn" data-action="share">Share with <span data-bind="manager">Arjun Das</span></button>
-          <div class="stamp stamp-shared" id="sharedStamp" aria-live="polite" hidden></div>
+          <button class="btn btn-dark" data-action="share">Share with <span data-bind="manager">Arjun Das</span></button>
+          <div class="shared" id="sharedStamp" aria-live="polite" hidden></div>
         </footer>
       </article>
-    </section>
+    </div>
+  </section>
 
-    <!-- IV -->
-    <section class="chapter" data-ch="4" aria-labelledby="h4" hidden>
-      <div class="ch-row">
-        <h2 id="h4" class="ch-title">The team</h2>
-        <label class="toggle"><input type="checkbox" id="names"> Show names of people who agreed</label>
+  <!-- 4 -->
+  <section class="chapter" data-ch="4" aria-labelledby="h4" hidden>
+    <div class="band">
+      <div class="wrap">
+        <div class="row-between">
+          <h2 id="h4" class="h-lg" ><span id="teamLede">Who holds this team together</span></h2>
+          <label class="toggle"><input type="checkbox" id="names"> Show names of people who agreed</label>
+        </div>
+        <div class="net-wrap"><svg id="net" class="net" role="img" aria-labelledby="teamLede"></svg></div>
+        <p class="net-key">Each circle is a person, sized by help that led to a shipped change. Lines show who helped whom. Yellow marks the three people who give the most.</p>
       </div>
-      <p class="lede" id="teamLede"></p>
-      <div class="net-wrap"><svg id="net" class="net" role="img" aria-labelledby="teamLede"></svg></div>
-      <p class="net-key">Each circle is a person, sized by the help they gave that led to an outcome. Lines show who helped whom.</p>
-      <h3 class="sub-h">Knowledge held by one person</h3>
+    </div>
+    <div class="wrap">
+      <h3 class="h-md">Knowledge held by one person</h3>
+      <p class="sub">If this person is away, nobody else is answering questions on these topics.</p>
       <table class="ledger risk">
         <thead><tr><th scope="col">Topic</th><th scope="col">Answered by</th><th scope="col" class="num">Share of answers</th><th scope="col" class="num">Answers</th></tr></thead>
         <tbody id="risks"></tbody>
       </table>
-      <p class="body small">Leaders see this view without names. A name appears only if that person agrees to show it.</p>
-    </section>
-  </main>
-</div>
+      <p class="sub small">Leaders see this view without names. A name appears only if that person agrees to show it.</p>
+    </div>
+  </section>
+</main>
 
 <aside class="slip" id="slip" aria-label="Evidence" hidden>
   <button class="slip-close" data-action="close" aria-label="Close evidence">Close</button>

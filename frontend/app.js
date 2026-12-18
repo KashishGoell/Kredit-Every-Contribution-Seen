@@ -222,7 +222,7 @@
     const n = $$('#lines input:checked').length;
     const today = new Date();
     const stamp = $("#sharedStamp");
-    stamp.innerHTML = `Shared with ${esc(D.subject.manager)}<br>${today.getDate()} ${MONTHS[today.getMonth()]} ${today.getFullYear()}`;
+    stamp.textContent = `Shared with ${D.subject.manager}, ${today.getDate()} ${MONTHS[today.getMonth()]} ${today.getFullYear()}`;
     stamp.hidden = false; stamp.classList.remove("go"); void stamp.offsetWidth; stamp.classList.add("go");
     btn.hidden = true;
     $$('#lines input').forEach((i) => { i.disabled = true; });
@@ -239,7 +239,7 @@
     const ranked = [...T.nodes].sort((a, b) => b.given - a.given);
     alias = {}; ranked.forEach((n, i) => { alias[n.id] = `Person ${String.fromCharCode(65 + i)}`; });
     const label = (id) => ($("#names").checked && CONSENT.has(id)) ? T.nodes.find((n) => n.id === id).name : alias[id];
-    $("#teamLede").textContent = `Three people give ${T.top3_share}% of the help on this team that leads to a shipped change.`;
+    $("#teamLede").textContent = `Three people give ${T.top3_share}% of the help that leads to a shipped change.`;
 
     const pos = {};
     Object.entries(CENTERS).forEach(([team, [cx, cy]]) => {
@@ -254,19 +254,19 @@
     const top = new Set(T.top3);
     let svg = `<title>Who helps whom</title>`;
     Object.entries(CENTERS).forEach(([team, [cx, cy]]) => {
-      svg += `<text class="team-name" x="${cx}" y="${cy - 104}" text-anchor="middle">${team}</text>`;
+      svg += `<text x="${cx}" y="${cy - 104}" text-anchor="middle" fill="#9A9AA6" font-size="15" font-weight="700">${team}</text>`;
     });
     T.edges.forEach((e) => {
       const [x1, y1] = pos[e.from], [x2, y2] = pos[e.to];
       const mx = (x1 + x2) / 2 + (y2 - y1) * .18, my = (y1 + y2) / 2 - (x2 - x1) * .18;
       const hot = top.has(e.from);
-      svg += `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="${hot ? "#1F2B45" : "#56635B"}" stroke-opacity="${hot ? .32 : .2}" stroke-width="${(0.8 + e.n * .7).toFixed(1)}"/>`;
+      svg += `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="${hot ? "#FFE600" : "#C4C4CD"}" stroke-opacity="${hot ? .38 : .16}" stroke-width="${(0.8 + e.n * .7).toFixed(1)}"/>`;
     });
     ranked.slice().reverse().forEach((n) => {
       const [x, y] = pos[n.id], r = rad(n), t = top.has(n.id);
-      if (t) svg += `<circle cx="${x}" cy="${y}" r="${r + 9}" fill="#F2E14C" style="mix-blend-mode:multiply"/>`;
-      svg += `<circle cx="${x}" cy="${y}" r="${r}" fill="${t ? "#1F2B45" : "#E3ECDD"}" stroke="#1F2B45" stroke-width="1.2"><title>${esc(label(n.id))}: ${n.given} answers that led to an outcome</title></circle>`;
-      if (n.given >= 3) svg += `<text x="${x}" y="${y + r + 20}" text-anchor="middle" font-size="${t ? 15 : 13}" font-weight="${t ? 600 : 400}">${esc(label(n.id))}</text>`;
+      if (t) svg += `<circle cx="${x}" cy="${y}" r="${r + 8}" fill="none" stroke="#FFE600" stroke-opacity=".35" stroke-width="6"/>`;
+      svg += `<circle cx="${x}" cy="${y}" r="${r}" fill="${t ? "#FFE600" : "#2E2E38"}" stroke="${t ? "#FFE600" : "#9A9AA6"}" stroke-width="1.5"><title>${esc(label(n.id))}: ${n.given} answers that led to an outcome</title></circle>`;
+      if (n.given >= 3) svg += `<text x="${x}" y="${y + r + 20}" text-anchor="middle" fill="${t ? "#FFFFFF" : "#C4C4CD"}" font-size="${t ? 15 : 13}" font-weight="${t ? 700 : 400}">${esc(label(n.id))}</text>`;
     });
     const net = $("#net");
     net.setAttribute("viewBox", "0 0 980 590");

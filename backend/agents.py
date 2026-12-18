@@ -280,7 +280,7 @@ def team_view(team_links: list[dict]) -> dict:
         helper, n = c.most_common(1)[0]
         share = n / sum(c.values())
         if share >= 0.8 and sum(c.values()) >= 3:
-            risks.append({"topic": topic, "person": helper, "share": round(share * 100), "answers": sum(c.values())})
+            risks.append({"topic": topic_label(topic).capitalize(), "person": helper, "share": round(share * 100), "answers": sum(c.values())})
     risks.sort(key=lambda r: (-r["answers"]))
     return {
         "nodes": [{"id": p["id"], "name": p["name"], "team": p["team"], "given": given.get(p["id"], 0)}

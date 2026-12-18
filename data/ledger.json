@@ -2887,31 +2887,31 @@
   ],
   "risks": [
    {
-    "topic": "settlement",
+    "topic": "Settlement",
     "person": "ananya",
     "share": 82,
     "answers": 11
    },
    {
-    "topic": "webhooks",
+    "topic": "Webhooks",
     "person": "ananya",
     "share": 82,
     "answers": 11
    },
    {
-    "topic": "idempotency",
+    "topic": "Idempotency",
     "person": "ananya",
     "share": 100,
     "answers": 5
    },
    {
-    "topic": "ledger",
+    "topic": "Ledger",
     "person": "ananya",
     "share": 100,
     "answers": 4
    },
    {
-    "topic": "refunds",
+    "topic": "Refunds",
     "person": "ananya",
     "share": 100,
     "answers": 4

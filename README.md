@@ -94,6 +94,8 @@ in production they map one-to-one to real APIs:
 
 ## The 3-minute demo
 
+The UI uses an EY-inspired palette (charcoal, yellow, cool greys) with no logo or wordmark: it is an internal concept, not an official product.
+
 1. **The review on file.** "4 closed items, Meets expectations." Ask the room: is that fair?
 2. **The agents at work.** Press *Run the agents*. Watch entries get highlighted as the Linker
    proves them, and see unproven replies struck out in red. Click any row to open its evidence.
@@ -120,7 +122,7 @@ backend/
   mcp_server.py   the same tools as an MCP server
 frontend/
   index.html, styles.css, app.js    no build step, no framework
-  fonts/          Spectral and Archivo Narrow (SIL Open Font License), bundled for offline use
+  fonts/          Overpass and Overpass Mono (SIL Open Font License), bundled for offline use
 data/             generated seed.json and ledger.json
 ```
 
